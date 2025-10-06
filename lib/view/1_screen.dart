@@ -44,6 +44,7 @@ class _PdfResumeScreenState extends State<PdfResumeScreen> {
   // ---------------- PDF Layout ----------------
   pw.Widget _buildPdfLayout(pw.MemoryImage profileImage) {
     return pw.Row(
+      mainAxisAlignment: pw.MainAxisAlignment.start,
       crossAxisAlignment: pw.CrossAxisAlignment.start,
       children: [
         // Left Sidebar
@@ -53,7 +54,7 @@ class _PdfResumeScreenState extends State<PdfResumeScreen> {
           padding: const pw.EdgeInsets.all(12),
           child: pw.Column(
             children: [
-              pw.ClipOval(
+              pw.Container(
                 child: pw.Image(profileImage, width: 100, height: 100),
               ),
               pw.SizedBox(height: 20),
@@ -96,23 +97,36 @@ class _PdfResumeScreenState extends State<PdfResumeScreen> {
             child: pw.Column(
               crossAxisAlignment: pw.CrossAxisAlignment.start,
               children: [
-                pw.Text(
-                  "SHELAH MARIE",
-                  style: pw.TextStyle(
-                    fontSize: 22,
-                    fontWeight: pw.FontWeight.bold,
-                    color: PdfColors.indigo,
+                pw.Container(
+                  height: 200,
+                  width: double.infinity,
+                  color: PdfColor.fromHex("#2B2B2B"),
+                  child: pw.Column(
+                    children: [
+                      pw.Text(
+                        "SHELAH MARIE",
+                        style: pw.TextStyle(
+                          fontSize: 22,
+                          fontWeight: pw.FontWeight.bold,
+                          color: PdfColors.indigo,
+                        ),
+                      ),
+                      pw.Text(
+                        "Web Developer",
+                        style: pw.TextStyle(
+                          fontSize: 14,
+                          color: PdfColors.grey700,
+                        ),
+                      ),
+                      pw.SizedBox(height: 10),
+                      pw.Text(
+                        "Experienced Web Developer with over 5 years of experience in IT. Excellent reputation for resolving problems, improving customer satisfaction, and driving operational improvements.",
+                        style: pw.TextStyle(fontSize: 10),
+                      ),
+                    ],
                   ),
                 ),
-                pw.Text(
-                  "Web Developer",
-                  style: pw.TextStyle(fontSize: 14, color: PdfColors.grey700),
-                ),
-                pw.SizedBox(height: 10),
-                pw.Text(
-                  "Experienced Web Developer with over 5 years of experience in IT. Excellent reputation for resolving problems, improving customer satisfaction, and driving operational improvements.",
-                  style: pw.TextStyle(fontSize: 10),
-                ),
+
                 pw.SizedBox(height: 20),
                 _pdfSectionTitle("EXPERIENCE"),
                 _pdfExperience(
@@ -232,6 +246,7 @@ class _PdfResumeScreenState extends State<PdfResumeScreen> {
   // ---------------- Flutter UI Layout ----------------
   @override
   Widget build(BuildContext context) {
+    var s = MediaQuery.of(context).size;
     return Scaffold(
       appBar: AppBar(
         title: const Text("Resume"),
@@ -246,116 +261,176 @@ class _PdfResumeScreenState extends State<PdfResumeScreen> {
             child: Container(
               width: 180,
               color: Colors.grey.shade800,
-              padding: const EdgeInsets.all(12),
-              child: Column(
-                children: [
-                  const CircleAvatar(
-                    radius: 50,
-                    backgroundImage: AssetImage("images/m.png"),
-                  ),
-                  const SizedBox(height: 20),
-                  _uiSectionTitle("CONTACT"),
-                  _uiContact("08135331603"),
-                  _uiContact("STEPHENCOL@GMAIL.COM"),
-                  _uiContact("NO 9 LUNGI STREET"),
-                  _uiContact("12/12/1990"),
-                  _uiContact("FEMALE"),
-                  _uiContact("SINGLE"),
-                  _uiContact("AMERICAN SAMOA"),
-                  const SizedBox(height: 20),
-                  _uiSectionTitle("SKILLS"),
-                  _uiSkill("Good Communication", 0.2),
-                  _uiSkill("Good In Customer Relations", 0.4),
-                  _uiSkill("Programming", 0.6),
-                  _uiSkill("Videographer", 0.8),
-                  const SizedBox(height: 20),
-                  _uiSectionTitle("SOFTWARE"),
-                  _uiSkill("Corel Draw", 0.6),
-                  _uiSkill("Photoshop", 0.6),
-                  _uiSkill("MS Word", 0.8),
-                  _uiSkill("MS Excel", 1.0),
-                  const SizedBox(height: 20),
-                  _uiSectionTitle("LANGUAGE"),
-                  _uiSkill("French", 0.2),
-                  _uiSkill("English", 0.4),
-                  _uiSkill("Yoruba", 0.6),
-                  const SizedBox(height: 20),
-                  _uiSectionTitle("HOBBIES"),
-                  _uiContact("Reading, Traveling, Coding"),
-                ],
+              padding: const EdgeInsets.only(top: 20),
+              child: Padding(
+                padding: const EdgeInsets.all(10.0),
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.start,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Container(
+                      height: 150,
+                      width: 150,
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(30),
+                        image: DecorationImage(
+                          image: AssetImage("images/m.png"),
+                        ),
+                      ),
+                    ),
+                    const SizedBox(height: 20),
+                    Column(
+                      crossAxisAlignment: CrossAxisAlignment.end,
+                      mainAxisAlignment: MainAxisAlignment.end,
+                      children: [
+                        Spacer(),
+                        _uiSectionTitle("CONTACT"),
+                        Container(
+                          height: 2,
+                          width: 20,
+                          color: Color(0xff3625B0),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 10),
+
+                    _uiContact("08135331603"),
+                    const SizedBox(height: 10),
+
+                    _uiContact("STEPHENCOL@GMAIL.COM"),
+                    const SizedBox(height: 10),
+
+                    _uiContact("NO 9 LUNGI STREET"),
+                    const SizedBox(height: 10),
+
+                    _uiContact("12/12/1990"),
+                    const SizedBox(height: 10),
+
+                    _uiContact("FEMALE"),
+                    const SizedBox(height: 10),
+                    _uiContact("SINGLE"),
+                    const SizedBox(height: 10),
+
+                    _uiContact("AMERICAN SAMOA"),
+                    const SizedBox(height: 20),
+                    _uiSectionTitle("SKILLS"),
+                    _uiSkill("Good Communication", 0.2),
+                    _uiSkill("Good In Customer Relations", 0.4),
+                    _uiSkill("Programming", 0.6),
+                    _uiSkill("Videographer", 0.8),
+                    const SizedBox(height: 20),
+                    _uiSectionTitle("SOFTWARE"),
+                    _uiSkill("Corel Draw", 0.6),
+                    _uiSkill("Photoshop", 0.6),
+                    _uiSkill("MS Word", 0.8),
+                    _uiSkill("MS Excel", 1.0),
+                    const SizedBox(height: 20),
+                    _uiSectionTitle("LANGUAGE"),
+                    _uiSkill("French", 0.2),
+                    _uiSkill("English", 0.4),
+                    _uiSkill("Yoruba", 0.6),
+                    const SizedBox(height: 20),
+                    _uiSectionTitle("HOBBIES"),
+                    _uiContact("Reading, Traveling, Coding"),
+                  ],
+                ),
               ),
             ),
           ),
 
           // Right Content
           Expanded(
-            child: Padding(
-              padding: const EdgeInsets.all(16),
-              child: SingleChildScrollView(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Text(
-                      "SHELAH MARIE",
-                      style: TextStyle(
-                        fontSize: 22,
-                        fontWeight: FontWeight.bold,
-                        color: Colors.indigo,
-                      ),
+            child: SingleChildScrollView(
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.start,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Container(
+                    height: s.width * 0.15,
+                    width: double.infinity,
+                    color: Color(0xff2B2B2B),
+                    // color: Colors.grey.shade800,
+                    padding: EdgeInsets.only(top: 20, left: 20),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      mainAxisAlignment: MainAxisAlignment.start,
+
+                      children: [
+                        const Text(
+                          "SHELAH MARIE",
+                          style: TextStyle(
+                            fontSize: 30,
+                            fontWeight: FontWeight.bold,
+                            color: Color(0xff3625B0),
+                            // color: Colors.indigo,
+                          ),
+                        ),
+
+                        const Text(
+                          "Web Developer",
+                          style: TextStyle(fontSize: 14, color: Colors.white),
+                        ),
+                        const SizedBox(height: 10),
+                        const Text(
+                          style: TextStyle(fontSize: 10, color: Colors.white),
+                          "Experienced Web Developer with over 5 years of experience in IT. Excellent reputation for resolving problems, improving customer satisfaction, and driving operational improvements.",
+                        ),
+                        const SizedBox(height: 20),
+                      ],
                     ),
-                    const Text(
-                      "Web Developer",
-                      style: TextStyle(fontSize: 14, color: Colors.black54),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.all(20.0),
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.start,
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        _uiSectionTitle("EXPERIENCE"),
+                        _uiExperience(
+                          "Jan 2020 - Dec 2020",
+                          "Shacara Technologies - Abuja",
+                          "Web Developer",
+                          "Managed documentation, audits, resolved conflicts, and negotiated agreements.",
+                        ),
+                        _uiExperience(
+                          "Apr 2020 - Jul 2020",
+                          "Cyber Technologies - Abuja",
+                          "Designer",
+                          "Resolved conflicts, created solutions, and managed quality audits.",
+                        ),
+                        const SizedBox(height: 20),
+                        _uiSectionTitle("EDUCATION"),
+                        _uiExperience(
+                          "Jan 2020 - Nov 2020",
+                          "City Royal Sec",
+                          "SSCE",
+                          "",
+                        ),
+                        _uiExperience(
+                          "Feb 2020 - Dec 2020",
+                          "Kings College",
+                          "Master's",
+                          "",
+                        ),
+                        const SizedBox(height: 20),
+                        _uiSectionTitle("CERTIFICATES"),
+                        _uiContact("FSLC - Jan 2020"),
+                        _uiContact("SSLC - Jul 2020"),
+                        _uiContact("NYSC - Jul 2020"),
+                        const SizedBox(height: 20),
+                        _uiSectionTitle("AWARDS"),
+                        _uiContact("Cisco Tech 2001"),
+                        _uiContact("Diploma in Networking 2002"),
+                        _uiContact("Best Staff of the Month 2004"),
+                        const SizedBox(height: 20),
+                        _uiSectionTitle("PUBLICATIONS"),
+                        _uiContact(
+                          "Published various IT-related research papers on software development and problem-solving strategies.",
+                        ),
+                      ],
                     ),
-                    const SizedBox(height: 10),
-                    const Text(
-                      "Experienced Web Developer with over 5 years of experience in IT. Excellent reputation for resolving problems, improving customer satisfaction, and driving operational improvements.",
-                    ),
-                    const SizedBox(height: 20),
-                    _uiSectionTitle("EXPERIENCE"),
-                    _uiExperience(
-                      "Jan 2020 - Dec 2020",
-                      "Shacara Technologies - Abuja",
-                      "Web Developer",
-                      "Managed documentation, audits, resolved conflicts, and negotiated agreements.",
-                    ),
-                    _uiExperience(
-                      "Apr 2020 - Jul 2020",
-                      "Cyber Technologies - Abuja",
-                      "Designer",
-                      "Resolved conflicts, created solutions, and managed quality audits.",
-                    ),
-                    const SizedBox(height: 20),
-                    _uiSectionTitle("EDUCATION"),
-                    _uiExperience(
-                      "Jan 2020 - Nov 2020",
-                      "City Royal Sec",
-                      "SSCE",
-                      "",
-                    ),
-                    _uiExperience(
-                      "Feb 2020 - Dec 2020",
-                      "Kings College",
-                      "Master's",
-                      "",
-                    ),
-                    const SizedBox(height: 20),
-                    _uiSectionTitle("CERTIFICATES"),
-                    _uiContact("FSLC - Jan 2020"),
-                    _uiContact("SSLC - Jul 2020"),
-                    _uiContact("NYSC - Jul 2020"),
-                    const SizedBox(height: 20),
-                    _uiSectionTitle("AWARDS"),
-                    _uiContact("Cisco Tech 2001"),
-                    _uiContact("Diploma in Networking 2002"),
-                    _uiContact("Best Staff of the Month 2004"),
-                    const SizedBox(height: 20),
-                    _uiSectionTitle("PUBLICATIONS"),
-                    _uiContact(
-                      "Published various IT-related research papers on software development and problem-solving strategies.",
-                    ),
-                  ],
-                ),
+                  ),
+                ],
               ),
             ),
           ),
@@ -365,21 +440,21 @@ class _PdfResumeScreenState extends State<PdfResumeScreen> {
   }
 
   // UI Helpers
-  Widget _uiSectionTitle(String text) => Padding(
-    padding: const EdgeInsets.symmetric(vertical: 6),
-    child: Text(
-      text,
-      style: const TextStyle(
-        color: Colors.purple,
-        fontWeight: FontWeight.bold,
-        fontSize: 12,
-      ),
+  Widget _uiSectionTitle(String text) => Text(
+    text,
+    style: const TextStyle(
+      color: Color(0xff3625B0),
+      fontWeight: FontWeight.bold,
+      fontSize: 15,
     ),
   );
 
   Widget _uiContact(String text) => Padding(
     padding: const EdgeInsets.symmetric(vertical: 2),
-    child: Text(text, style: const TextStyle(color: Colors.white)),
+    child: Text(
+      text,
+      style: const TextStyle(color: Colors.white, fontSize: 10),
+    ),
   );
 
   Widget _uiSkill(String name, double progress) => Column(

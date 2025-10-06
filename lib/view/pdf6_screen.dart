@@ -6,9 +6,9 @@ import 'package:printing/printing.dart';
 class Pdf6Screen extends StatelessWidget {
   const Pdf6Screen({super.key});
 
+  // 🔹 PDF generate karne ka function
   Future<void> _printCV() async {
     final pdf = pw.Document();
-
     pdf.addPage(
       pw.MultiPage(
         margin: const pw.EdgeInsets.only(
@@ -140,21 +140,119 @@ class Pdf6Screen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
-      floatingActionButton: FloatingActionButton(
-        onPressed: _printCV,
-        child: const Icon(Icons.print),
+      appBar: AppBar(
+        title: const Text("CV Preview"),
+        actions: [
+          IconButton(icon: const Icon(Icons.print), onPressed: _printCV),
+        ],
       ),
-      body: const Center(
-        child: Text(
-          "Preview not needed here.\nPress print button to generate PDF.",
-          textAlign: TextAlign.center,
-        ),
+      body: _buildPreviewUI(),
+    );
+  }
+
+  // ================== 🔹 FLUTTER UI PREVIEW 🔹 ==================
+  Widget _buildPreviewUI() {
+    return SingleChildScrollView(
+      padding: const EdgeInsets.all(16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Text(
+            "James Miller",
+            style: TextStyle(fontSize: 35, fontWeight: FontWeight.bold),
+          ),
+          const SizedBox(height: 5),
+          const Text(
+            "44 Shirley Ave. West Chicapo, IL 60658, 959-428-6942",
+            style: TextStyle(fontSize: 12),
+          ),
+          const Text("jmiller@gmail.com", style: TextStyle(fontSize: 12)),
+          const SizedBox(height: 20),
+
+          const Text(
+            "PROFESSIONAL SUMMARY",
+            style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+          ),
+          // const Divider(),
+          const SizedBox(height: 20),
+
+          Container(height: 2, width: double.infinity, color: Colors.black),
+          const SizedBox(height: 20),
+
+          const Text(
+            "A highly resourceful, flexible, innovative, and enthusiastic project manager... "
+            "Motivated Flutter Developer with hands-on experience in building responsive and user-friendly mobile applications."
+            "Motivated Flutter Developer with hands-on experience in building responsive and user-friendly mobile applications. "
+            "Skilled in Dart, Flutter, and Firebase. Seeking to leverage coding expertise and problem-solving skills in a dynamic software development role.",
+            style: TextStyle(fontSize: 12),
+          ),
+          const SizedBox(height: 20),
+
+          const Text(
+            "EMPLOYMENT HISTORY",
+            style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+          ),
+          const Divider(thickness: 2, color: Colors.black),
+          _buildJobEntryUI(
+            title: "IT Technician, International Mobilities",
+            location: "Birmingham",
+            date: "Oct. 2015 - Apr. 2016",
+            description:
+                "Operate and maintain information systems\nFacilitating system utilization",
+          ),
+          _buildJobEntryUI(
+            title: "IT Project Manager, Telecommunicado Ltd",
+            location: "Birmingham",
+            date: "May 2017 - Current",
+            description:
+                "Lead a team of technical staff\nPlanning, procurement and execution of projects",
+          ),
+
+          const SizedBox(height: 20),
+          const Text(
+            "EDUCATION",
+            style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+          ),
+          const Divider(thickness: 2, color: Colors.black),
+
+          _buildEduEntryUI(
+            school: "Bournville School Secondary School",
+            location: "Bournville",
+            date: "Sep. 1999 - May 2007",
+            detail:
+                "10 GCSEs including Maths (A), Business Studies (B), ICT (C)",
+          ),
+          _buildEduEntryUI(
+            school: "Wasewood Heath Technology College",
+            location: "Bournville",
+            date: "Sep. 1999 - May 2007",
+            detail: "Intermediate in Science (ICS)",
+          ),
+          _buildEduEntryUI(
+            school: "City University",
+            location: "Bournville",
+            date: "Sep. 1999 - May 2007",
+            detail: "Bachelor of Computer Science (BSCS)",
+          ),
+
+          const Text(
+            "HONORS",
+            style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+          ),
+          const Divider(thickness: 2, color: Colors.black),
+          _buildEduEntryUI(
+            school: "Wasewood Heath Technology College",
+            location: "Wasewood",
+            date: "Jan. 2005 - Jun. 2007",
+            detail:
+                "ICT (B), Maths (C), Biology (B)\nExcellent notes in everything.",
+          ),
+        ],
       ),
     );
   }
 
-  // Helpers for PDF widgets
+  // ================== 🔹 PDF HELPERS 🔹 ==================
   pw.Widget _buildSectionTitle(String title) {
     return pw.Padding(
       padding: const pw.EdgeInsets.symmetric(vertical: 8),
@@ -233,6 +331,67 @@ class Pdf6Screen extends StatelessWidget {
           pw.Text(date, style: const pw.TextStyle(fontSize: 12)),
           pw.SizedBox(height: 5),
           pw.Text(detail, style: const pw.TextStyle(fontSize: 12)),
+        ],
+      ),
+    );
+  }
+
+  // ================== 🔹 FLUTTER HELPERS 🔹 ==================
+  Widget _buildJobEntryUI({
+    required String title,
+    required String location,
+    required String date,
+    required String description,
+  }) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 8),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Expanded(
+                child: Text(
+                  title,
+                  style: const TextStyle(fontWeight: FontWeight.bold),
+                ),
+              ),
+              Text(location),
+            ],
+          ),
+          Text(date, style: const TextStyle(fontSize: 12)),
+          Text(description, style: const TextStyle(fontSize: 12)),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildEduEntryUI({
+    required String school,
+    required String location,
+    required String date,
+    required String detail,
+  }) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 8),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Expanded(
+                child: Text(
+                  school,
+                  style: const TextStyle(fontWeight: FontWeight.bold),
+                ),
+              ),
+              Text(location),
+            ],
+          ),
+          Text(date, style: const TextStyle(fontSize: 12)),
+          Text(detail, style: const TextStyle(fontSize: 12)),
         ],
       ),
     );
