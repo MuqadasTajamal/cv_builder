@@ -109,6 +109,16 @@ class ResumeScreen extends StatelessWidget {
                 ". Improved app performance by 30% with efficient state management.\n\n"
                 "Junior Developer | Freelance (2019 _ 2021)\n"
                 ". Built custom mobile apps for clients using Flutter.\n"
+                ". Gained hands-on experience in Firebase, authentication, and cloud storage.\nn"
+                "Full Stack Developer | SecureHops (Sept 2023 _ Present)\n"
+                ". Leading Flutter + Backend projects, handling end-to-end deployments.\n"
+                ". Designed secure APIs and integrated CI/CD pipelines.\n"
+                ". Collaborated with cross-functional teams to deliver scalable solutions.\n\n"
+                "Flutter Developer | Salamgram Inc (July 2022 _ Aug 2023)\n"
+                ". Developed social and e-commerce features in Flutter apps.\n"
+                ". Improved app performance by 30% with efficient state management.\n\n"
+                "Junior Developer | Freelance (2019 _ 2021)\n"
+                ". Built custom mobile apps for clients using Flutter.\n"
                 ". Gained hands-on experience in Firebase, authentication, and cloud storage.",
           ),
 

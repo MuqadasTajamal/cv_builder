@@ -4,10 +4,9 @@ import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
 import 'package:printing/printing.dart';
 
-class Pdf3Screen extends StatelessWidget {
-  const Pdf3Screen({super.key});
+class Resume1Screen extends StatelessWidget {
+  const Resume1Screen({super.key});
 
-  // ✅ Generate MultiPage PDF
   Future<Uint8List> _generatePdf() async {
     final pdf = pw.Document();
 
@@ -62,7 +61,7 @@ class Pdf3Screen extends StatelessWidget {
                       _sectionTitle("ABOUT ME"),
                       pw.SizedBox(height: 15),
                       pw.Text(
-                        "Hello! I am JOSHUA LUO, a passionate Graphic Designer with a flair for creating visually compelling designs that communicate ideas effectively.\n\n I specialize in branding, digital illustrations, social media graphics, and UI/UX design.With a keen eye for detail and a strong sense of color, typography, and layout.\n\n I enjoy collaborating with clients and teams to bring creative visions to life while keeping user experience at the forefront.I am always exploring new trends and tools in design to stay innovative and deliver modern, high-quality work that stands out.",
+                        "Hello! I am JOSHUA LUO, a passionate Graphic Designer with a flair for creating visually compelling designs that communicate ideas effectively.\n\n I specialize in branding, digital illustrations, social media graphics, and UI/UX design.With a keen eye for detail and a strong sense of color, typography, and layout",
                         style: pw.TextStyle(
                           color: PdfColors.black,
                           fontSize: 12,
@@ -150,7 +149,7 @@ class Pdf3Screen extends StatelessWidget {
                   ),
                 ),
               ),
-              // 🔹 RIGHT PANEL
+              // RIGHT PANEL
               pw.Expanded(
                 flex: 3,
                 child: pw.Container(
@@ -255,7 +254,7 @@ class Pdf3Screen extends StatelessWidget {
     return pdf.save();
   }
 
-  // 🔹 Section Title Widget
+  //  Section Title Widget
   pw.Widget _sectionTitle(String title, {bool dark = false}) {
     return pw.Padding(
       padding: const pw.EdgeInsets.only(bottom: 8),
@@ -281,7 +280,7 @@ class Pdf3Screen extends StatelessWidget {
     );
   }
 
-  // 🔹 Skill Bar Widget
+  // Skill Bar Widget
   pw.Widget _buildSkill(String name, double level) {
     return pw.Column(
       crossAxisAlignment: pw.CrossAxisAlignment.start,
@@ -314,7 +313,7 @@ class Pdf3Screen extends StatelessWidget {
     );
   }
 
-  // 🔹 Hexagon Shape
+  //  Hexagon Shape
   pw.Widget _pdfHexagon(double size, PdfColor color) {
     return pw.CustomPaint(
       size: PdfPoint(size, size),
@@ -334,7 +333,7 @@ class Pdf3Screen extends StatelessWidget {
     );
   }
 
-  // 🔹 Hexagon with Text
+  //  Hexagon with Text
   pw.Widget _pdfHexagonText(String text) {
     return pw.Stack(
       alignment: pw.Alignment.center,

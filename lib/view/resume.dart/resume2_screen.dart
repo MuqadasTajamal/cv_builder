@@ -4,10 +4,9 @@ import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
 import 'package:printing/printing.dart';
 
-class Resume1Screen extends StatelessWidget {
-  const Resume1Screen({super.key});
+class Resume2Screen extends StatelessWidget {
+  const Resume2Screen({super.key});
 
-  // ✅ Generate PDF (same UI as screen)
   Future<Uint8List> _generatePdf() async {
     final pdf = pw.Document();
 
@@ -105,7 +104,6 @@ class Resume1Screen extends StatelessWidget {
     return pdf.save();
   }
 
-  // 🔹 PDF Helpers
   static pw.Widget _sectionTitle(String title) => pw.Padding(
     padding: const pw.EdgeInsets.only(top: 5, bottom: 8),
     child: pw.Container(
@@ -169,7 +167,6 @@ class Resume1Screen extends StatelessWidget {
     );
   }
 
-  // 🔹 Flutter UI (same as PDF)
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -283,12 +280,9 @@ class Resume1Screen extends StatelessWidget {
     );
   }
 
-  // 🔹 Flutter UI helpers
   Widget _sectionUI(String title) => Padding(
     padding: const EdgeInsets.only(top: 16, bottom: 8),
     child: Container(
-      // height: 50,
-      // width: double.infinity,
       color: Color(0xffEFEBF6),
       padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 12),
       child: Text(
@@ -300,14 +294,6 @@ class Resume1Screen extends StatelessWidget {
         ),
       ),
     ),
-    // Text(
-    //   title,
-    //   style: TextStyle(
-    //     fontSize: 16,
-    //     fontWeight: FontWeight.bold,
-    //     color: Colors.purple.shade800,
-    //   ),
-    // ),
   );
 
   Widget _jobEntryUI(

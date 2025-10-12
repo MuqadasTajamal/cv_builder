@@ -1,14 +1,10 @@
+import 'package:cv_builder/view/1_screen.dart';
 import 'package:cv_builder/view/cv3_screen.dart';
-import 'package:cv_builder/view/cv6_screen.dart';
-import 'package:cv_builder/view/pdf1_screen.dart';
-import 'package:cv_builder/view/pdf2_screen.dart';
-import 'package:cv_builder/view/pdf3_screen.dart';
-import 'package:cv_builder/view/pdf_screen.dart';
-import 'package:cv_builder/view/resume1_screen.dart';
-import 'package:cv_builder/view/resume2_screen.dart';
-import 'package:cv_builder/view/resume3_screen.dart';
-import 'package:cv_builder/view/resume4_screen.dart';
-import 'package:cv_builder/view/resume_screen.dart';
+import 'package:cv_builder/view/cv5_screen.dart';
+import 'package:cv_builder/view/pdf5_screen.dart';
+import 'package:cv_builder/view/practice_screen.dart';
+import 'package:cv_builder/view/resume.dart/resume1_screen.dart';
+import 'package:cv_builder/view/resume5_screen.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -23,11 +19,11 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData(fontFamily: "fonts/Roboto.ttf"),
-      home:
-          //  Pdf3Screen(),
-          Cv3Screen(),
-      //  Pdf2Screen(),
-      //  Resume2Screen(),
+      home: Cv5Screen(),
+      // Cv3Screen(),
+      // ResumeMultiPageScreen(),
+      // Rf(),
+      // Pdf5Screen(),
     );
   }
 }

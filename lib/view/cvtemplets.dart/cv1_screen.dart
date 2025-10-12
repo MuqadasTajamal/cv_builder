@@ -3,16 +3,15 @@ import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
 import 'package:printing/printing.dart';
 
-class Cv6Screen extends StatelessWidget {
-  const Cv6Screen({super.key});
+class Cv1Screen extends StatelessWidget {
+  const Cv1Screen({super.key});
 
-  // 🔹 PDF generate karne ka function
   Future<void> _printCV() async {
     final pdf = pw.Document();
     pdf.addPage(
       pw.MultiPage(
         margin: const pw.EdgeInsets.only(
-          top: 60, // 👈 yahan top ka gap set karo
+          top: 30,
           left: 30,
           right: 30,
           bottom: 40,
@@ -63,30 +62,6 @@ class Cv6Screen extends StatelessWidget {
                 pw.Text(
                   "Senior Flutter Developer with 6+ years of experience in mobile app development, backend integration, and clouddeployment. Skilled in Flutter, Firebase, CI/CD, and DevOps, with expertise in backend systems and Al solutions.Passionate about building scalable, high-quality applications that drive innovation.",
                   style: const pw.TextStyle(fontSize: 12),
-                ),
-                pw.SizedBox(height: 20),
-
-                _buildSectionTitle("EMPLOYMENT HISTORY"),
-                pw.Container(
-                  height: 2,
-                  width: double.infinity,
-                  color: PdfColors.black,
-                ),
-                pw.SizedBox(height: 10),
-                _buildJobEntry(
-                  title: "IT Technician, International Mobilities",
-                  location: "Birmingham",
-                  date: "Oct. 2015 - Apr. 2016",
-                  description:
-                      "Operate and maintain information systems\nFacilitating system utilization",
-                ),
-                pw.SizedBox(height: 15),
-                _buildJobEntry(
-                  title: "IT Project Manager, Telecommunicado Ltd",
-                  location: "Birmingham",
-                  date: "May 2017 - Current",
-                  description:
-                      "Lead a team of technical staff\nPlanning, procurement and execution of projects",
                 ),
                 pw.SizedBox(height: 20),
 
@@ -372,7 +347,7 @@ class Cv6Screen extends StatelessWidget {
                 pw.SizedBox(height: 10),
                 pw.Text(
                   "Mobile Applications",
-                  style: pw.TextStyle(fontSize: 14, color: PdfColors.amber),
+                  style: pw.TextStyle(fontSize: 14, color: PdfColors.amber300),
                 ),
                 pw.SizedBox(height: 10),
 
@@ -653,7 +628,7 @@ class Cv6Screen extends StatelessWidget {
                 pw.SizedBox(height: 10),
                 pw.Text(
                   "Website + Backend",
-                  style: pw.TextStyle(fontSize: 14, color: PdfColors.amber),
+                  style: pw.TextStyle(fontSize: 14, color: PdfColors.amber300),
                 ),
                 pw.SizedBox(height: 10),
 
@@ -770,27 +745,6 @@ class Cv6Screen extends StatelessWidget {
           ),
           const SizedBox(height: 20),
 
-          const Text(
-            "EMPLOYMENT HISTORY",
-            style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
-          ),
-          const Divider(thickness: 2, color: Colors.black),
-          _buildJobEntryUI(
-            title: "IT Technician, International Mobilities",
-            location: "Birmingham",
-            date: "Oct. 2015 - Apr. 2016",
-            description:
-                "Operate and maintain information systems\nFacilitating system utilization",
-          ),
-          _buildJobEntryUI(
-            title: "IT Project Manager, Telecommunicado Ltd",
-            location: "Birmingham",
-            date: "May 2017 - Current",
-            description:
-                "Lead a team of technical staff\nPlanning, procurement and execution of projects",
-          ),
-
-          const SizedBox(height: 20),
           const Text(
             "EDUCATION",
             style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),

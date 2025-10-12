@@ -4,22 +4,6 @@ import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
 import 'package:printing/printing.dart';
 
-// void main() {
-//   runApp(const MyApp());
-// }
-
-// class MyApp extends StatelessWidget {
-//   const MyApp({super.key});
-//   @override
-//   Widget build(BuildContext context) {
-//     return MaterialApp(
-//       debugShowCheckedModeBanner: false,
-//       title: 'Alta Parks Resume',
-//       home: const AltaParksResume(),
-//     );
-//   }
-// }
-
 class Resume4Screen extends StatelessWidget {
   const Resume4Screen({super.key});
 
