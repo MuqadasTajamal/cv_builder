@@ -12,7 +12,7 @@ class Resume1Screen extends StatelessWidget {
 
     pdf.addPage(
       pw.MultiPage(
-        margin: const pw.EdgeInsets.all(20),
+        margin: const pw.EdgeInsets.all(10),
         pageFormat: PdfPageFormat.a4,
         build: (context) => [
           pw.Row(
@@ -48,14 +48,14 @@ class Resume1Screen extends StatelessWidget {
                                 "Graphic Designer",
                                 style: pw.TextStyle(
                                   fontSize: 14,
-                                  color: PdfColor.fromHex("#93DCE2"),
+                                  color: PdfColor.fromHex("#3EB8AD"),
                                 ),
                               ),
                             ],
                           ),
                         ],
                       ),
-                      pw.SizedBox(height: 40),
+                      pw.SizedBox(height: 60),
 
                       // ABOUT ME
                       _sectionTitle("ABOUT ME"),
@@ -74,19 +74,24 @@ class Resume1Screen extends StatelessWidget {
 
                       pw.SizedBox(height: 15),
                       pw.Row(
+                        mainAxisAlignment: pw.MainAxisAlignment.start,
+                        crossAxisAlignment: pw.CrossAxisAlignment.start,
+
                         children: [
                           pw.Column(
+                            // crossAxisAlignment: pw.CrossAxisAlignment.start,
+                            mainAxisAlignment: pw.MainAxisAlignment.start,
                             children: [
                               pw.Container(
                                 height: 10,
                                 width: 10,
                                 decoration: pw.BoxDecoration(
-                                  borderRadius: pw.BorderRadius.circular(10),
+                                  shape: pw.BoxShape.circle,
                                   color: PdfColor.fromHex("#40B9AE"),
                                 ),
                               ),
                               pw.Container(
-                                height: 80,
+                                height: 100,
                                 width: 2,
                                 color: PdfColor.fromHex("#40B9AE"),
                               ),
@@ -94,35 +99,57 @@ class Resume1Screen extends StatelessWidget {
                                 height: 10,
                                 width: 10,
                                 decoration: pw.BoxDecoration(
-                                  borderRadius: pw.BorderRadius.circular(10),
+                                  shape: pw.BoxShape.circle,
+                                  color: PdfColor.fromHex("#40B9AE"),
+                                ),
+                              ),
+                              pw.Container(
+                                height: 100,
+                                width: 2,
+                                color: PdfColor.fromHex("#40B9AE"),
+                              ),
+                              pw.Container(
+                                height: 10,
+                                width: 10,
+                                decoration: pw.BoxDecoration(
+                                  shape: pw.BoxShape.circle,
                                   color: PdfColor.fromHex("#40B9AE"),
                                 ),
                               ),
                               pw.Container(
                                 height: 70,
                                 width: 2,
-                                color: PdfColor.fromHex("#40B9AE"),
-                              ),
-                              pw.Container(
-                                height: 10,
-                                width: 10,
-                                decoration: pw.BoxDecoration(
-                                  borderRadius: pw.BorderRadius.circular(10),
-                                  color: PdfColor.fromHex("#40B9AE"),
-                                ),
-                              ),
-                              pw.Container(
-                                height: 30,
-                                width: 2,
-                                color: PdfColor.fromHex("#40B9AE"),
+                                color: PdfColor.fromHex("#3EB8AD"),
                               ),
                             ],
                           ),
 
                           pw.SizedBox(width: 10),
+
+                          // _buildJobEntry(
+                          //   title: "Freelance Graphic Designer",
+                          //   location: "SecureHops | www.securehops.com",
+                          //   date: "July 2022 - Jan 2025",
+                          //   description:
+                          //       "Creating custom designs for clients worldwide including logos, social media graphics, and branding materials. Delivered projects that improved client engagement and brand visibility.",
+                          // ),
+                          // _buildJobEntry(
+                          //   title: "Previous Company / Internship",
+                          //   location: "SecureHops | www.securehops.com",
+                          //   date: "July 2022 - Jan 2025",
+                          //   description:
+                          //       "Assisted in designing marketing campaigns, brochures, and web graphics. Collaborated with the design team to develop creative solutions for client projects.",
+                          // ),
+                          // _buildJobEntry(
+                          //   title: "Tools & Skills",
+                          //   location: "SecureHops | www.securehops.com",
+                          //   date: "(20XX _20XX) ",
+                          //   description:
+                          //       "Adobe Photoshop, Illustrator, Figma, Canva, After Effects, Branding, UI/UX Design, Typography, Digital Illustratio.",
+                          // ),
                           pw.Flexible(
                             child: pw.Text(
-                              "Freelance Graphic Designer\n (20XX _Present)Creating custom designs for clients worldwide including logos, social media graphics, and branding materials. Delivered projects that improved client engagement and brand visibility.\n\n[Previous Company / Internship] \n(20XX _20XX) Assisted in designing marketing campaigns, brochures, and web graphics. Collaborated with the design team to develop creative solutions for client projects.\n\nTools & Skills: Adobe Photoshop, Illustrator, Figma, Canva, After Effects, Branding, UI/UX Design, Typography, Digital Illustratio",
+                              "Freelance Graphic Designer\n\nCreating custom designs for clients worldwide including logos, social media graphics, and branding materials. Delivered projects that improved client engagement and brand visibility\n\n\nPrevious Company / Internship\n\nAssisted in designing marketing campaigns, brochures, and web graphics. Collaborated with the design team to develop creative solutions for client projects\n\n\nTools & Skills\n\nAdobe Photoshop, Illustrator, Figma, Canva, After Effects, Branding, UI/UX Design, Typography, Digital Illustratio.\n\n\n ",
                               style: pw.TextStyle(
                                 fontSize: 12,
                                 // fontWeight: pw.FontWeight.bold,
@@ -166,7 +193,7 @@ class Resume1Screen extends StatelessWidget {
                             "Mobile: ",
                             style: pw.TextStyle(
                               fontSize: 12,
-                              color: PdfColor.fromHex("#86D0D2"),
+                              color: PdfColor.fromHex("#3EB8AD"),
                             ),
                           ),
                           pw.Text(
@@ -185,7 +212,7 @@ class Resume1Screen extends StatelessWidget {
                             "email: ",
                             style: pw.TextStyle(
                               fontSize: 12,
-                              color: PdfColor.fromHex("#86D0D2"),
+                              color: PdfColor.fromHex("#3EB8AD"),
                             ),
                           ),
                           pw.Text(
@@ -204,7 +231,7 @@ class Resume1Screen extends StatelessWidget {
                             "facebook: ",
                             style: pw.TextStyle(
                               fontSize: 12,
-                              color: PdfColor.fromHex("#86D0D2"),
+                              color: PdfColor.fromHex("#3EB8AD"),
                             ),
                           ),
                           pw.Text(
@@ -287,7 +314,7 @@ class Resume1Screen extends StatelessWidget {
       children: [
         pw.Text(
           name,
-          style: pw.TextStyle(fontSize: 10, color: PdfColor.fromHex("#86D0D2")),
+          style: pw.TextStyle(fontSize: 10, color: PdfColor.fromHex("#3EB8AD")),
         ),
         pw.SizedBox(height: 5),
         pw.Container(
@@ -352,6 +379,41 @@ class Resume1Screen extends StatelessWidget {
           ),
         ),
       ],
+    );
+  }
+
+  pw.Widget _buildJobEntry({
+    required String title,
+    required String location,
+    required String date,
+    required String description,
+  }) {
+    return pw.Padding(
+      padding: const pw.EdgeInsets.only(bottom: 12),
+      child: pw.Column(
+        crossAxisAlignment: pw.CrossAxisAlignment.start,
+        children: [
+          pw.Row(
+            mainAxisAlignment: pw.MainAxisAlignment.spaceBetween,
+            children: [
+              pw.Expanded(
+                child: pw.Text(
+                  title,
+                  style: pw.TextStyle(
+                    fontWeight: pw.FontWeight.bold,
+                    color: PdfColors.black,
+                  ),
+                ),
+              ),
+              pw.Text(location, style: const pw.TextStyle(fontSize: 12)),
+            ],
+          ),
+          pw.SizedBox(height: 3),
+          pw.Text(date, style: const pw.TextStyle(fontSize: 12)),
+          pw.SizedBox(height: 5),
+          pw.Text(description, style: const pw.TextStyle(fontSize: 12)),
+        ],
+      ),
     );
   }
 

@@ -90,17 +90,17 @@ class Cv3Screen extends StatelessWidget {
           "RETAIL SALES ASSOCIATE, 02/2021 - Current\nZARA, New Delhi, India\n• Increased monthly sales 10% by effectively upselling and cross-selling products.\n• Prevented store losses by leveraging awareness and attention to detail.\n• Processed sales transactions and maintained accurate drawers.\n\n"
               "BARISTA, 05/2021 - 02/2021\nDunkin, Donuts, New Delhi, India\n• Upsold seasonal menu items, boosting average store sales by ₹1500 weekly.\n• Educated coworkers on specialty drinks preparation and inspired confidence.\n• Educated customers on fair-trade and sustainable coffee purchasing benefits.\n\n"
               "CASHIER, 07/2017 _ 02/2019\nBurger King, New Delhi, India\n• Answered customer questions accurately and promptly.\n• Maintained current knowledge of store offerings and promotions.\n• Monitored self-checkout systems and provided assistance.\n\n"
-              "Flutter Developer\nTYDIUP LIMITED\nApril 2024 - Sept 2025\n•Designed and developed a mobile app to connect customers with on-demand cleaning services across the UK.\n• Implemented user-friendly booking, scheduling, and service management features.\n• Built secure payment and customer profile modules to streamline the service process.\n\n"
-              "Flutter Developer\nSalamgram.inc\nMar 2019-Jan 2025\n•As a Flutter Developer, Contributing to the success of Salamly: Muslim Daily App a comprehensive app for\n•Muslimes with 50K + download\n•Developed features for daily daily prayers, Quran and Islamic tools to enhance user engagement\n•Played a key role in achieving over 50,000 downloads through optimized performance and user-focused updates\n\n"
-              "Flutter Developer\nFiverr | Upwork\nApril 2020 - Sept 2022\n• Worked as a Freelance Flutter Developer on Fiverr, Upwork delivering high quality flutter and backend solutions.\n• Completed diverse projects with a focus on mobile apps, APIs, and scalable backend systems\n• Maintained a Strong reputation through timely delivery, attention to detail, and excellent client communication\nHelped clients achieve their goals with tailored, innovative solutions\n\n"
-              "Flutter Developer\nSendsorta\nSept 2024- Dec 2024\n•Delivered high-quality solutions with strong technical expertise, ensuring tasks of any size were completed\nefficiently.\n•Applied leadership skills to manage projects holistically and drive team success.\n•Contributed proactively by suggesting innovative ideas beyond assigned tickets.\n•Recognized for being a reliable asset to teams and projects in Flutter/FlutterFlow development.\n\n"
-              "Flutter Developer\nWeTeach\nDec 2024 - Present\n•Developed and launched an app with 5K+ downloads and a 12+ content rating.\n• Built a platform enabling users to sign up and earn by sharing their knowledge and skills.\n•Integrated features for learners to hire experts for quick professional guidance.\n•Designed solutions that help users solve problems efficiently and gain the right direction.\n\n"
-              "CTO & Flutter Developer\nHarry Clark\n•Currently working as a CTO & Senior Flutter Developer for an Islamic App, Wirdbook, with over 10,000 downloads\n• Built and maintained core features using Flutter and APIs, improving load times 70% and boosting user retension\n•Fouced on delivering a spiritually enriching experience with design and innovative features\n•Achieved 10K+ downloads through robust performance, user engagement and continuous updates\n\n"
-              "CTO & FlutterFlow Developer\nGriot Connects\n•Developed a mobile app for users to buy and sell eBooks online.\n•Implemented secure authentication, payment integration, and digital library management.\n•Enabled easy upload, search, and purchase of eBooks with a smooth user experience.\n•Built a scalable FlutterFlow-based solution to support growing user and content needs.\n\n"
-              "CTO & Flutter Developer\nIQRA QURAN APP\n•Led the development of the IQRA Quran App, providing offline access to the Holy Quran.\n•Directed the technical strategy and architecture to ensure scalability, security, and smooth user experience.\n•Focused on ease of use, designing an intuitive interface for seamless navigation of Surahs and Juz.\n•Oversaw end-to-end development, ensuring the app met high performance and accessibility standards.\n\n"
-              "CTO & Flutter Developer\nJoinCircleUp\n• Developed a Flutter mobile app for students to find jobs.\n•Built Flutter web panels for employers to post jobs and admins to manage features.\n• Managed the end-to-end development and deployment of the platform.\n\n"
-              "Senior Flutter & Backend Developer\nOnPlo\n•Built a secure all-in-one platform with chat, storage, jobs, accounts, and payments.\n•Developed the Flutter mobile app and NestJS backend for scalability and security.\n•Delivered a unified digital solution under one roof.\n\n"
-              "Senior Flutter Developer\nOnPlo\n•Developed the Umazing eCommerce app with seamless product browsing and purchasing features.\n•Built a scalable Flutter solution ensuring smooth UI/UXand secure transactions.\n•Contributed to the end-to-end development and deployment of the app.\n\n",
+              "Flutter Developer\nTYDIUP LIMITED\nApril 2024 - Sept 2025\n• Designed and developed a mobile app to connect customers with on-demand cleaning services across the UK.\n• Implemented user-friendly booking, scheduling, and service management features.\n• Built secure payment and customer profile modules to streamline the service process.\n\n"
+              "Flutter Developer\nSalamgram.inc\nMar 2019-Jan 2025\n• As a Flutter Developer, Contributing to the success of Salamly: Muslim Daily App a comprehensive app for\n• Muslimes with 50K + download\n• Developed features for daily daily prayers, Quran and Islamic tools to enhance user engagement\n• Played a key role in achieving over 50,000 downloads through optimized performance and user-focused updates\n\n"
+              "Flutter Developer\nFiverr | Upwork\nApril 2020 - Sept 2022\n• Worked as a Freelance Flutter Developer on Fiverr, Upwork delivering high quality flutter and backend solutions.\n• Completed diverse projects with a focus on mobile apps, APIs, and scalable backend systems\n• Maintained a Strong reputation through timely delivery, attention to detail, and excellent client communication\n• Helped clients achieve their goals with tailored, innovative solutions\n\n"
+              "Flutter Developer\nSendsorta\nSept 2024- Dec 2024\n• Delivered high-quality solutions with strong technical expertise, ensuring tasks of any size were completed\n• efficiently.\n• Applied leadership skills to manage projects holistically and drive team success.\n• Contributed proactively by suggesting innovative ideas beyond assigned tickets.\n• Recognized for being a reliable asset to teams and projects in Flutter/FlutterFlow development.\n\n"
+              "Flutter Developer\nWeTeach\nDec 2024 - Present\n• Developed and launched an app with 5K+ downloads and a 12+ content rating.\n• Built a platform enabling users to sign up and earn by sharing their knowledge and skills.\n• Integrated features for learners to hire experts for quick professional guidance.\n• Designed solutions that help users solve problems efficiently and gain the right direction.\n\n"
+              "CTO & Flutter Developer\nHarry Clark\n• Currently working as a CTO & Senior Flutter Developer for an Islamic App, Wirdbook, with over 10,000 downloads\n• Built and maintained core features using Flutter and APIs, improving load times 70% and boosting user retension\n• Fouced on delivering a spiritually enriching experience with design and innovative features\n• Achieved 10K+ downloads through robust performance, user engagement and continuous updates\n\n"
+              "CTO & FlutterFlow Developer\nGriot Connects\n• Developed a mobile app for users to buy and sell eBooks online.\n• Implemented secure authentication, payment integration, and digital library management.\n• Enabled easy upload, search, and purchase of eBooks with a smooth user experience.\n• Built a scalable FlutterFlow-based solution to support growing user and content needs.\n\n"
+              "CTO & Flutter Developer\nIQRA QURAN APP\n• Led the development of the IQRA Quran App, providing offline access to the Holy Quran.\n• Directed the technical strategy and architecture to ensure scalability, security, and smooth user experience.\n• Focused on ease of use, designing an intuitive interface for seamless navigation of Surahs and Juz.\n• Oversaw end-to-end development, ensuring the app met high performance and accessibility standards.\n\n"
+              "CTO & Flutter Developer\nJoinCircleUp\n• Developed a Flutter mobile app for students to find jobs.\n• Built Flutter web panels for employers to post jobs and admins to manage features.\n• Managed the end-to-end development and deployment of the platform.\n\n"
+              "Senior Flutter & Backend Developer\nOnPlo\n• Built a secure all-in-one platform with chat, storage, jobs, accounts, and payments.\n• Developed the Flutter mobile app and NestJS backend for scalability and security.\n• Delivered a unified digital solution under one roof.\n\n"
+              "Senior Flutter Developer\nOnPlo\n• Developed the Umazing eCommerce app with seamless product browsing and purchasing features.\n •Built a scalable Flutter solution ensuring smooth UI/UXand secure transactions.\n• Contributed to the end-to-end development and deployment of the app.\n\n",
         ),
 
         _section(
@@ -161,91 +161,6 @@ class Cv3Screen extends StatelessWidget {
     );
   }
 
-  // Widget _buildResumeUI() {
-  //   return Column(
-  //     crossAxisAlignment: CrossAxisAlignment.start,
-  //     children: [
-  //       Row(
-  //         children: [
-  //           Image.asset(
-  //             "images/rs.png",
-  //             width: 90,
-  //             height: 90,
-  //             fit: BoxFit.cover,
-  //           ),
-  //           const SizedBox(width: 16),
-  //           const Expanded(
-  //             child: Column(
-  //               crossAxisAlignment: CrossAxisAlignment.start,
-  //               children: [
-  //                 Text(
-  //                   "ISHAAN AGARWAL",
-  //                   style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
-  //                 ),
-  //                 SizedBox(height: 8),
-  //                 Text(
-  //                   "New Delhi, India 110034",
-  //                   style: TextStyle(fontSize: 12),
-  //                 ),
-  //                 Text("+91 22 5555 3345", style: TextStyle(fontSize: 12)),
-  //                 Text("i.agarwal@sample.in", style: TextStyle(fontSize: 12)),
-  //               ],
-  //             ),
-  //           ),
-  //         ],
-  //       ),
-  //       const SizedBox(height: 20),
-  //       _section(
-  //         "PROFESSIONAL SUMMARY",
-  //         "Customer-focused Retail Sales professional with in-depth understanding...",
-  //       ),
-  //       _section(
-  //         "CORE QUALIFICATIONS",
-  //         "• Cash register operation\n• POS system operation\n• Teamwork\n• Retail merchandising expertise",
-  //       ),
-  //       _section(
-  //         "EDUCATION",
-  //         "Oxford Software Institute & Oxford School of English, New Delhi, India, 2018\nFinancial Accounting",
-  //       ),
-  //     ],
-  //   );
-  // }
-
-  // Widget _section(String title, String content) {
-  //   return Padding(
-  //     padding: const EdgeInsets.only(bottom: 24.0),
-  //     child: Column(
-  //       crossAxisAlignment: CrossAxisAlignment.start,
-  //       children: [
-  //         Container(
-  //           height: 2.5,
-  //           width: 150,
-  //           color: const Color.fromARGB(255, 150, 13, 4),
-  //         ),
-  //         const SizedBox(height: 6),
-  //         Row(
-  //           crossAxisAlignment: CrossAxisAlignment.start,
-  //           children: [
-  //             SizedBox(
-  //               width: 150,
-  //               child: Text(
-  //                 title,
-  //                 style: const TextStyle(
-  //                   fontSize: 16,
-  //                   fontWeight: FontWeight.bold,
-  //                   color: Color.fromARGB(255, 150, 13, 4),
-  //                 ),
-  //               ),
-  //             ),
-  //             const SizedBox(width: 16),
-  //             Expanded(child: Text(content)),
-  //           ],
-  //         ),
-  //       ],
-  //     ),
-  //   );
-  // }
-
   Future<Uint8List> _buildPdf(PdfPageFormat format) async {
     final pdf = pw.Document();
     final profileImage = pw.MemoryImage(
@@ -303,34 +218,26 @@ class Cv3Screen extends StatelessWidget {
               ],
             ),
             pw.SizedBox(height: 20),
-            pw.Container(
-              height: 2.5,
-              width: 150,
-              color: PdfColor.fromHex("#A2383F"),
-            ),
+
             pw.Divider(height: 2, color: PdfColor.fromHex("#A2383F")),
-            pw.Container(
-              height: 2.5,
-              width: 150,
-              color: PdfColor.fromHex("#A2383F"),
-            ),
+
             pw.SizedBox(height: 6),
             _pdfSection(
               "PROFESSIONAL SUMMARY",
               "Senior Flutter Developer with 6+ years of experience in mobile app development, backend integration, and cloud deployment. Skilled in Flutter, Firebase, CI/CD, and DevOps, with expertise in backend systems and Al solutions. Passionate about building scalable, high-quality applications that drive innovation.",
             ),
             pw.SizedBox(height: 20),
-            pw.Container(
-              height: 2.5,
-              width: 150,
-              color: PdfColor.fromHex("#A2383F"),
-            ),
+            // pw.Container(
+            //   height: 2.5,
+            //   width: 150,
+            //   color: PdfColor.fromHex("#A2383F"),
+            // ),
             pw.Divider(height: 2, color: PdfColor.fromHex("#A2383F")),
-            pw.Container(
-              height: 2.5,
-              width: 150,
-              color: PdfColor.fromHex("#A2383F"),
-            ),
+            // pw.Container(
+            //   height: 2.5,
+            //   width: 150,
+            //   color: PdfColor.fromHex("#A2383F"),
+            // ),
             pw.SizedBox(height: 6),
             _buildJobEntry(
               subtitle: "FBachelors in Information Technology",
@@ -359,17 +266,17 @@ class Cv3Screen extends StatelessWidget {
               // "Developed mobile apps using Flutter and Firebase. Implemented booking and scheduling features.",
             ),
             pw.SizedBox(height: 20),
-            pw.Container(
-              height: 2.5,
-              width: 150,
-              color: PdfColor.fromHex("#A2383F"),
-            ),
+            // pw.Container(
+            //   height: 2.5,
+            //   width: 150,
+            //   color: PdfColor.fromHex("#A2383F"),
+            // ),
             pw.Divider(height: 2, color: PdfColor.fromHex("#A2383F")),
-            pw.Container(
-              height: 2.5,
-              width: 150,
-              color: PdfColor.fromHex("#A2383F"),
-            ),
+            // pw.Container(
+            //   height: 2.5,
+            //   width: 150,
+            //   color: PdfColor.fromHex("#A2383F"),
+            // ),
             pw.SizedBox(height: 6),
 
             // ✅ EXPERIENCE USING _buildJobEntry DESIGN SAME AS SECTION
@@ -553,17 +460,17 @@ class Cv3Screen extends StatelessWidget {
               description:
                   ". Developed cross-platform mobile apps using Flutter and Firebase\n. Integrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications",
             ),
-            pw.Container(
-              height: 2.5,
-              width: 150,
-              color: PdfColor.fromHex("#A2383F"),
-            ),
+            // pw.Container(
+            //   height: 2.5,
+            //   width: 150,
+            //   color: PdfColor.fromHex("#A2383F"),
+            // ),
             pw.Divider(height: 2, color: PdfColor.fromHex("#A2383F")),
-            pw.Container(
-              height: 2.5,
-              width: 150,
-              color: PdfColor.fromHex("#A2383F"),
-            ),
+            // pw.Container(
+            //   height: 2.5,
+            //   width: 150,
+            //   color: PdfColor.fromHex("#A2383F"),
+            // ),
             pw.SizedBox(height: 6),
 
             _buildJobEntry(

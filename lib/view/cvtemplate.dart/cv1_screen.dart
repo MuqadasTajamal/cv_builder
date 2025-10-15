@@ -93,7 +93,7 @@ class Cv1Screen extends StatelessWidget {
                 ),
                 pw.SizedBox(height: 10),
 
-                _buildSectionTitle("Experience"),
+                _buildSectionTitle("EXPERIENCE"),
                 pw.Container(
                   height: 2,
                   width: double.infinity,
@@ -106,28 +106,28 @@ class Cv1Screen extends StatelessWidget {
                   location: "SecureHops www.securehops.com",
                   date: "Sept 2023- Jan 2025",
                   description:
-                      "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\n. Implemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
+                      "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
                 ),
                 _buildJobEntry(
                   title: "Team Lead (Flutter + Backend) [Promoted]",
                   location: "SecureHops | www.securehops.com",
                   date: "Jan 2023 - Jan 2025",
                   description:
-                      "Developed cross-platform mobile apps using Flutter and Firebase.\n Integrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
+                      "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
                 ),
                 _buildJobEntry(
                   title: "Senior Flutter Developer + Backend [Promoted]",
                   location: "SecureHops | www.securehops.com",
                   date: "July 2022 - Jan 2025",
                   description:
-                      "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\n Implemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
+                      "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
                 ),
                 _buildJobEntry(
                   title: "Flutter Developer",
                   location: "TYDIUP LIMITED",
                   date: "April 2024 - Sept 2025",
                   description:
-                      "Designed and developed a mobile app to connect customers with on-demand cleaning services across the UK.\n Implemented user-friendly booking, scheduling, and service management features.\n Built secure payment and customer profile modules to streamline the service process",
+                      "Designed and developed a mobile app to connect customers with on-demand cleaning services across the UK.\nImplemented user-friendly booking, scheduling, and service management features.\nBuilt secure payment and customer profile modules to streamline the service process",
                 ),
                 _buildJobEntry(
                   title: "Flutter Developer",
@@ -141,7 +141,7 @@ class Cv1Screen extends StatelessWidget {
                   location: "Fiverr | Upwork",
                   date: "April 2020 - Sept 2022",
                   description:
-                      "Worked as a Freelance Flutter Developer on Fiverr, Upwork delivering high quality flutter and backend solutions.\n.Completed diverse projects with a focus on mobile apps, APIs, and scalable backend systems\n. Maintained a Strong reputation through timely delivery, attention to detail, and excellent client communication\n.Helped clients achieve their goals with tailored, innovative solutions",
+                      "Worked as a Freelance Flutter Developer on Fiverr, Upwork delivering high quality flutter and backend solutions.\nCompleted diverse projects with a focus on mobile apps, APIs, and scalable backend systems\nMaintained a Strong reputation through timely delivery, attention to detail, and excellent client communication\nHelped clients achieve their goals with tailored, innovative solutions",
                 ),
 
                 _buildJobEntry(
@@ -156,14 +156,14 @@ class Cv1Screen extends StatelessWidget {
                   location: "WeTeach",
                   date: "Dec 2024 - Present",
                   description:
-                      "Developed and launched an app with 5K+ downloads and a 12+ content rating.\n. Built a platform enabling users to sign up and earn by sharing their knowledge and skills.\nIntegrated features for learners to hire experts for quick professional guidance.\nDesigned solutions that help users solve problems efficiently and gain the right direction.",
+                      "Developed and launched an app with 5K+ downloads and a 12+ content rating.\nBuilt a platform enabling users to sign up and earn by sharing their knowledge and skills.\nIntegrated features for learners to hire experts for quick professional guidance.\nDesigned solutions that help users solve problems efficiently and gain the right direction.",
                 ),
                 _buildJobEntry(
                   title: "CTO & Flutter Developer",
                   location: "Harry Clark",
                   date: "",
                   description:
-                      "Currently working as a CTO & Senior Flutter Developer for an Islamic App, Wirdbook, with over 10,000 downloads\n. Built and maintained core features using Flutter and APIs, improving load times 70% and boosting user retension\n.Fouced on delivering a spiritually enriching experience with design and innovative features\n.Achieved 10K+ downloads through robust performance, user engagement and continuous updates",
+                      "Currently working as a CTO & Senior Flutter Developer for an Islamic App, Wirdbook, with over 10,000 downloads\nBuilt and maintained core features using Flutter and APIs, improving load times 70% and boosting user retension\nFouced on delivering a spiritually enriching experience with design and innovative features\nAchieved 10K+ downloads through robust performance, user engagement and continuous updates",
                 ),
                 _buildJobEntry(
                   title: "CTO & Flutter Developer",
@@ -184,7 +184,7 @@ class Cv1Screen extends StatelessWidget {
                   location: "JoinCircleUp",
                   date: "",
                   description:
-                      " Developed a Flutter mobile app for students to find jobs.\nBuilt Flutter web panels for employers to post jobs and admins to manage features.\n Managed the end-to-end development and deployment of the platform",
+                      "Developed a Flutter mobile app for students to find jobs.\nBuilt Flutter web panels for employers to post jobs and admins to manage features.\nManaged the end-to-end development and deployment of the platform",
                 ),
                 _buildJobEntry(
                   title: "Senior Flutter & Backend Developer",
@@ -205,7 +205,7 @@ class Cv1Screen extends StatelessWidget {
                   location: "NubesSIM",
                   date: "",
                   description:
-                      "Developed the Nubes app for online eSIM purchase and global usage.\nImplemented secure transactions, account management, and eSIM activation ",
+                      "Developed the Nubes app for online eSIM purchase and global usage.\nImplemented secure transactions, account management, and eSIM activation \n\n\n",
                 ),
 
                 _buildSectionTitle("CORE SKILLS"),
@@ -347,7 +347,7 @@ class Cv1Screen extends StatelessWidget {
                 pw.SizedBox(height: 10),
                 pw.Text(
                   "Mobile Applications",
-                  style: pw.TextStyle(fontSize: 14, color: PdfColors.amber300),
+                  style: pw.TextStyle(fontSize: 14, color: PdfColors.grey600),
                 ),
                 pw.SizedBox(height: 10),
 
@@ -628,7 +628,7 @@ class Cv1Screen extends StatelessWidget {
                 pw.SizedBox(height: 10),
                 pw.Text(
                   "Website + Backend",
-                  style: pw.TextStyle(fontSize: 14, color: PdfColors.amber300),
+                  style: pw.TextStyle(fontSize: 14, color: PdfColors.grey500),
                 ),
                 pw.SizedBox(height: 10),
 
@@ -881,7 +881,7 @@ class Cv1Screen extends StatelessWidget {
             location: "NubesSIM",
             date: "",
             description:
-                "Developed the Nubes app for online eSIM purchase and global usage.\nImplemented secure transactions, account management, and eSIM activation ",
+                "Developed the Nubes app for online eSIM purchase and global usage.\nImplemented secure transactions, account management, and eSIM activation \n\n\n",
           ),
 
           const Text(
@@ -1359,7 +1359,7 @@ class Cv1Screen extends StatelessWidget {
         title,
         style: pw.TextStyle(
           fontSize: 16,
-          font: pw.Font.courierBold(),
+          // font: pw.Font.courierBold(),
           color: PdfColors.black,
         ),
       ),
@@ -1389,12 +1389,15 @@ class Cv1Screen extends StatelessWidget {
                   ),
                 ),
               ),
-              pw.Text(location, style: const pw.TextStyle(fontSize: 12)),
             ],
           ),
+          pw.Text(location, style: const pw.TextStyle(fontSize: 12)),
           pw.SizedBox(height: 3),
           pw.Text(date, style: const pw.TextStyle(fontSize: 12)),
           pw.SizedBox(height: 5),
+          pw.Row(children: [
+            ],
+          ),
           pw.Text(description, style: const pw.TextStyle(fontSize: 12)),
         ],
       ),
@@ -1424,9 +1427,9 @@ class Cv1Screen extends StatelessWidget {
                   ),
                 ),
               ),
-              pw.Text(location, style: const pw.TextStyle(fontSize: 12)),
             ],
           ),
+          pw.Text(location, style: const pw.TextStyle(fontSize: 12)),
           pw.Text(date, style: const pw.TextStyle(fontSize: 12)),
           pw.SizedBox(height: 5),
           pw.Text(detail, style: const pw.TextStyle(fontSize: 12)),

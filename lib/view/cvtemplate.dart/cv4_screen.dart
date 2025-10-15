@@ -4,14 +4,14 @@ import 'package:pdf/widgets.dart' as pw;
 import 'package:pdf/pdf.dart';
 import 'package:printing/printing.dart';
 
-class Cv2Screen extends StatefulWidget {
-  const Cv2Screen({super.key});
+class Cv4Screen extends StatefulWidget {
+  const Cv4Screen({super.key});
 
   @override
-  State<Cv2Screen> createState() => _Cv2ScreenState();
+  State<Cv4Screen> createState() => _Cv4ScreenState();
 }
 
-class _Cv2ScreenState extends State<Cv2Screen> {
+class _Cv4ScreenState extends State<Cv4Screen> {
   final String nameLine1 = 'Arham Sarwar';
   final String phone = "+92 308 4695012";
   final String email = "arhamsarwar786@gmail.com";
@@ -30,9 +30,6 @@ class _Cv2ScreenState extends State<Cv2Screen> {
   ];
 
   final List<String> languages = ["Hindi", "English"];
-
-  final String about =
-      'Experienced Flutter and Backend developer with expertise in designing, developing, and maintaining scalable applications. Focused on delivering high-quality mobile and web solutions with clean architecture and efficient APIs.';
 
   final List<String> coreSkills = [
     'Flutter Development',
@@ -157,6 +154,8 @@ class _Cv2ScreenState extends State<Cv2Screen> {
         'Managed end-to-end deployment and platform scalability.',
       ],
     },
+  ];
+  final List<Map<String, dynamic>> experience2 = [
     {
       'role': 'Senior Flutter Developer DoPyMe',
       'period': 'Present',
@@ -166,8 +165,6 @@ class _Cv2ScreenState extends State<Cv2Screen> {
         'Contributed to the end-to-end development and deployment of the app.',
       ],
     },
-  ];
-  final List<Map<String, dynamic>> experience2 = [
     {
       'role': 'Flutter Developer WeeDoot',
 
@@ -464,16 +461,6 @@ class _Cv2ScreenState extends State<Cv2Screen> {
       'subtitle':
           'A web platform specializing in modern electronic components and product lifecycle management.',
     },
-    {
-      'title': 'FemClinic',
-      'subtitle':
-          'A healthcare platform providing hormone and reproductive health consultations for women.',
-    },
-    {
-      'title': 'Globe',
-      'subtitle':
-          'A global MCO website offering user interaction results in data visualization and impact analysis.',
-    },
   ];
 
   final List<Map<String, String>> projects3 = [
@@ -554,6 +541,81 @@ class _Cv2ScreenState extends State<Cv2Screen> {
     },
   ];
 
+  final List<Map<String, String>> skill = [
+    {'subtitle': '- Auth, Firestore, Storage, Cloud Functions, Messaging'},
+    {'subtitle': " - Node.js, Laravel, REST, GraphQL, Express.js"},
+    {'subtitle': ' - Provider, Riverpod, BLoC, GetX, Cubit'},
+    {
+      'subtitle':
+          '- CI/CD, Docker, Kubernetes, GitHub Actions, Bitbucket Pipelines',
+    },
+    {'subtitle': '- TensorFlow Lite, Firebase ML Kit, OpenAl APIs'},
+    {'subtitle': '-MySQL, PostgreSQL, MongoDB, SQLite'},
+    {'subtitle': ' - Git, GitHub, GitLab, Bitbucket'},
+    {'subtitle': ' - Jira, Trello, ClickUp, Agile/Scrum'},
+  ];
+
+  // final int columnsPerRow = 3;
+  // final List<String> skills = [
+  //   'Auth, Firestore, Storage, Cloud Functions, Messaging',
+  //   'Node.js, Laravel, REST, GraphQL, Express.js',
+  //   'Provider, Riverpod, BLoC, GetX, Cubit',
+  //   'CI/CD, Docker, Kubernetes, GitHub Actions, Bitbucket Pipelines',
+  //   'TensorFlow Lite, Firebase ML Kit, OpenAI APIs',
+  //   'MySQL, PostgreSQL, MongoDB, SQLite',
+  //   'Git, GitHub, GitLab, Bitbucket',
+  //   'Jira, Trello, ClickUp, Agile/Scrum',
+  // ];
+
+  final List<String> skills = [
+    'Auth, Firestore, Storage, Cloud Functions, Messaging',
+    'Node.js, Laravel, REST, GraphQL, Express.js',
+    'Provider, Riverpod, BLoC, GetX, Cubit',
+    'CI/CD, Docker, Kubernetes, GitHub Actions, Bitbucket Pipelines',
+    'TensorFlow Lite, Firebase ML Kit, OpenAI APIs',
+    'MySQL, PostgreSQL, MongoDB, SQLite',
+    'Git, GitHub, GitLab, Bitbucket',
+    'Jira, Trello, ClickUp, Agile/Scrum',
+  ];
+  // final List<Map<String, String>> skill1 = [];
+
+  final List<Map<String, String>> coreSkill = [
+    {
+      'title': 'Flutter & Dart  ',
+      'subtitle': '- Cross-Platform Development, iOS & Android',
+    },
+    {
+      'title': 'Firebase Suite ',
+      'subtitle': '- Auth, Firestore, Storage, Cloud Functions, Messaging',
+    },
+    {
+      'title': 'Backend Development ',
+      'subtitle': ' - Node.js, Laravel, REST, GraphQL, Express.js',
+    },
+    {
+      'title': 'State Management',
+      'subtitle': '  - Provider, Riverpod, BLoC, GetX, Cubit',
+    },
+    {
+      'title': 'DevOps & Deployment ',
+      'subtitle':
+          ' - CI/CD, Docker, Kubernetes, GitHub Actions, Bitbucket Pipelines, App Store / Play Store Deployment',
+    },
+    {
+      'title': 'Al & ML Integration  ',
+      'subtitle': '- TensorFlow Lite, Firebase ML Kit, OpenAI APIs',
+    },
+    {'title': 'Databases', 'subtitle': ' -MySQL, PostgreSQL, MongoDB, SQLite'},
+    {
+      'title': 'Version Control',
+      'subtitle': '  - Git, GitHub, GitLab, Bitbucket',
+    },
+    {
+      'title': 'Project Tools ',
+      'subtitle': '- Jira, Trello, ClickUp, Agile/Scrum',
+    },
+  ];
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -561,141 +623,10 @@ class _Cv2ScreenState extends State<Cv2Screen> {
 
       body: Column(
         children: [
-          // 🔹 Top Black Header
           Expanded(
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                SingleChildScrollView(
-                  child: Container(
-                    // height: 800,
-                    width: 170,
-                    child: Stack(
-                      alignment: Alignment.topCenter,
-                      children: [
-                        // background colors
-                        Column(
-                          children: [
-                            Container(height: 90, color: Color(0xff3F3F3F)),
-                            Container(height: 700, color: Color(0xff9C8B85)),
-                          ],
-                        ),
-
-                        // profile image (only on page 1)
-                        Positioned(
-                          top: 20,
-                          child: Container(
-                            height: 130,
-                            width: 130,
-                            decoration: BoxDecoration(
-                              color: Colors.white,
-
-                              image: DecorationImage(
-                                image: AssetImage("images/rs.png"),
-                                fit: BoxFit.cover,
-                              ),
-                              border: Border.all(color: Colors.white, width: 2),
-                              borderRadius: BorderRadius.circular(6),
-                            ),
-                          ),
-                        ),
-
-                        // sidebar info (only on page 1)
-                        Positioned(
-                          top: 165,
-                          left: 12,
-                          right: 12,
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(
-                                email,
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontSize: 10,
-                                ),
-                              ),
-                              SizedBox(height: 4),
-                              Text(
-                                phone,
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontSize: 10,
-                                ),
-                              ),
-                              SizedBox(height: 4),
-                              Text(
-                                linkedIn,
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontSize: 10,
-                                ),
-                              ),
-                              SizedBox(height: 10),
-                              Divider(color: Colors.white, thickness: 2),
-                              Text(
-                                "SUMMARY",
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontWeight: FontWeight.bold,
-                                  fontSize: 14,
-                                ),
-                              ),
-                              SizedBox(height: 5),
-                              Text(
-                                summary,
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontSize: 10,
-                                ),
-                              ),
-                              SizedBox(height: 10),
-                              Divider(color: Colors.white, thickness: 2),
-                              Text(
-                                "QUALIFICATIONS",
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontWeight: FontWeight.bold,
-                                  fontSize: 14,
-                                ),
-                              ),
-                              SizedBox(height: 5),
-                              for (var q in coreQualifications)
-                                Text(
-                                  ". $q",
-                                  style: TextStyle(
-                                    color: Colors.white,
-                                    fontSize: 10,
-                                  ),
-                                ),
-                              SizedBox(height: 10),
-                              Divider(color: Colors.white, thickness: 2),
-                              Text(
-                                "LANGUAGES",
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontWeight: FontWeight.bold,
-                                  fontSize: 14,
-                                ),
-                              ),
-                              SizedBox(height: 5),
-                              for (var l in languages1)
-                                Text(
-                                  ". $l",
-                                  style: TextStyle(
-                                    color: Colors.white,
-                                    fontSize: 10,
-                                  ),
-                                ),
-                            ],
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-
-                // ⚪ Right side content
                 Expanded(
                   child: Padding(
                     padding: const EdgeInsets.all(16),
@@ -704,21 +635,56 @@ class _Cv2ScreenState extends State<Cv2Screen> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           const SizedBox(height: 10),
-                          Text(
-                            nameLine1,
-                            style: const TextStyle(
-                              color: Color(0xff9C8B85),
-                              fontSize: 36,
-                              fontWeight: FontWeight.bold,
-                            ),
+                          Row(
+                            mainAxisAlignment: MainAxisAlignment.start,
+                            children: [
+                              Container(
+                                height: 100,
+                                width: 100,
+                                decoration: BoxDecoration(
+                                  border: Border.all(color: Colors.black),
+                                  borderRadius: BorderRadius.circular(100),
+                                  image: DecorationImage(
+                                    image: AssetImage("images/rs.png"),
+                                  ),
+                                ),
+                              ),
+                              SizedBox(width: 10),
+                              Column(
+                                mainAxisAlignment: MainAxisAlignment.start,
+                                crossAxisAlignment: CrossAxisAlignment.start,
+
+                                children: [
+                                  Text(
+                                    nameLine1,
+                                    style: const TextStyle(
+                                      color: Colors.black,
+                                      fontSize: 30,
+                                      fontWeight: FontWeight.bold,
+                                    ),
+                                  ),
+
+                                  Text(
+                                    "Senior Flutter Developer",
+                                    style: TextStyle(
+                                      color: Colors.black,
+                                      fontSize: 13,
+                                      fontWeight: FontWeight.bold,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ],
                           ),
 
-                          const SizedBox(height: 10),
+                          const SizedBox(height: 15),
                           Container(
                             height: 1,
                             width: double.infinity,
                             color: Color(0xff9C8B85),
                           ),
+                          SizedBox(height: 10),
+
                           const Text(
                             'EXPERIENCE',
                             style: TextStyle(
@@ -758,6 +724,12 @@ class _Cv2ScreenState extends State<Cv2Screen> {
                               ),
                             ),
                           ),
+                          const SizedBox(height: 15),
+                          Container(
+                            height: 1,
+                            width: double.infinity,
+                            color: Color(0xff9C8B85),
+                          ),
                           const SizedBox(height: 12),
                           const Text(
                             'PROJECTS',
@@ -788,6 +760,198 @@ class _Cv2ScreenState extends State<Cv2Screen> {
                               ),
                             ),
                           ),
+                          ...projects2.map(
+                            (p) => Padding(
+                              padding: const EdgeInsets.only(bottom: 6, top: 2),
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    p['title']!,
+                                    style: const TextStyle(
+                                      fontWeight: FontWeight.bold,
+                                      fontSize: 14,
+                                    ),
+                                  ),
+                                  Text(
+                                    p['subtitle']!,
+                                    style: const TextStyle(fontSize: 12),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ),
+                          ...projects3.map(
+                            (p) => Padding(
+                              padding: const EdgeInsets.only(bottom: 6, top: 2),
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    p['title']!,
+                                    style: const TextStyle(
+                                      fontWeight: FontWeight.bold,
+                                      fontSize: 14,
+                                    ),
+                                  ),
+                                  Text(
+                                    p['subtitle']!,
+                                    style: const TextStyle(fontSize: 12),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ),
+
+                          const SizedBox(height: 15),
+                          Container(
+                            height: 1,
+                            width: double.infinity,
+                            color: Color(0xff9C8B85),
+                          ),
+                          const SizedBox(height: 12),
+                          const Text(
+                            'SKILLS',
+                            style: TextStyle(
+                              fontWeight: FontWeight.bold,
+                              fontSize: 18,
+                            ),
+                          ),
+                          const SizedBox(height: 6),
+                          ...skill.map(
+                            (p) => Padding(
+                              padding: const EdgeInsets.only(bottom: 6, top: 2),
+                              child: Row(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    p['subtitle']!,
+                                    style: const TextStyle(fontSize: 12),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ),
+
+                          SizedBox(height: 50),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+
+                Padding(
+                  padding: const EdgeInsets.all(16),
+                  child: SingleChildScrollView(
+                    child: Container(
+                      padding: EdgeInsets.only(top: 40, left: 30, right: 30),
+                      margin: EdgeInsets.all(20),
+                      color: Color(0xff0D2742),
+                      // height: 800,
+                      width: 200,
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            email,
+                            style: TextStyle(color: Colors.white, fontSize: 10),
+                          ),
+                          SizedBox(height: 4),
+                          Text(
+                            phone,
+                            style: TextStyle(color: Colors.white, fontSize: 10),
+                          ),
+                          SizedBox(height: 4),
+                          Text(
+                            linkedIn,
+                            style: TextStyle(color: Colors.white, fontSize: 10),
+                          ),
+                          SizedBox(height: 10),
+                          Divider(color: Colors.white, thickness: 2),
+                          Text(
+                            "EDUCATION",
+                            style: TextStyle(
+                              color: Colors.white,
+                              fontWeight: FontWeight.bold,
+                              fontSize: 14,
+                            ),
+                          ),
+                          SizedBox(height: 5),
+                          Text(
+                            "$education",
+                            style: TextStyle(color: Colors.white, fontSize: 10),
+                          ),
+                          SizedBox(height: 10),
+                          Divider(color: Colors.white, thickness: 2),
+                          Text(
+                            "Certifications",
+                            style: TextStyle(
+                              fontWeight: FontWeight.bold,
+                              color: Colors.white,
+                            ),
+                          ),
+                          SizedBox(height: 6),
+                          Text(
+                            "Google Analytics",
+                            style: TextStyle(color: Colors.white, fontSize: 9),
+                          ),
+                          SizedBox(height: 4),
+                          Text(
+                            "Advanced Marketing",
+                            style: TextStyle(color: Colors.white, fontSize: 9),
+                          ),
+                          SizedBox(height: 16),
+                          Divider(color: Colors.white, thickness: 2),
+                          SizedBox(height: 6),
+                          Text(
+                            "Awards",
+                            style: TextStyle(
+                              fontWeight: FontWeight.bold,
+                              color: Colors.white,
+                            ),
+                          ),
+                          SizedBox(height: 6),
+                          Text(
+                            "Things Right | 2015\n\nAward for Excellence",
+                            style: TextStyle(color: Colors.white, fontSize: 9),
+                          ),
+                          SizedBox(height: 16),
+                          Divider(color: Colors.white, thickness: 2),
+                          SizedBox(height: 6),
+                          Text(
+                            "Portfolio",
+                            style: TextStyle(
+                              fontWeight: FontWeight.bold,
+                              color: Colors.white,
+                            ),
+                          ),
+                          SizedBox(height: 6),
+                          Text(
+                            "www.myportfolio.com",
+                            style: TextStyle(color: Colors.white, fontSize: 9),
+                          ),
+
+                          SizedBox(height: 10),
+                          Divider(color: Colors.white, thickness: 2),
+                          SizedBox(height: 16),
+
+                          Text(
+                            "Languages",
+                            style: TextStyle(
+                              fontWeight: FontWeight.bold,
+                              color: Colors.white,
+                            ),
+                          ),
+                          SizedBox(height: 5),
+                          for (var l in languages1)
+                            Text(
+                              ". $l",
+                              style: TextStyle(
+                                color: Colors.white,
+                                fontSize: 10,
+                              ),
+                            ),
+                          SizedBox(height: 30),
                         ],
                       ),
                     ),
@@ -796,8 +960,6 @@ class _Cv2ScreenState extends State<Cv2Screen> {
               ],
             ),
           ),
-
-          // 🔘 Generate PDF  Button
           Padding(
             padding: const EdgeInsets.all(12.0),
             child: ElevatedButton(
@@ -827,118 +989,177 @@ class _Cv2ScreenState extends State<Cv2Screen> {
     // ---- SIDEBAR ----
     pw.Widget buildSidebar({bool includeInfo = false}) {
       return pw.Container(
-        width: 170,
-        child: pw.Stack(
-          alignment: pw.Alignment.topCenter,
-          children: [
-            // background colors
-            pw.Column(
-              children: [
-                pw.Container(height: 90, color: PdfColor.fromHex("#3F3F3F")),
-                pw.Container(height: 700, color: PdfColor.fromHex("#9C8B85")),
-              ],
-            ),
+        padding: pw.EdgeInsets.only(top: 40, left: 20, right: 20),
+        color: PdfColor.fromHex("#0C2742"),
+        width: 200,
+        child: includeInfo
+            ? pw.Column(
+                crossAxisAlignment: pw.CrossAxisAlignment.start,
+                children: [
+                  pw.Text(
+                    "Contact Info",
+                    style: pw.TextStyle(
+                      fontSize: 15,
 
-            // profile image (only on page 1)
-            if (includeInfo)
-              pw.Positioned(
-                top: 45,
-                child: pw.Container(
-                  decoration: pw.BoxDecoration(
-                    color: PdfColors.white,
-                    border: pw.Border.all(color: PdfColors.white, width: 2),
-                    borderRadius: pw.BorderRadius.circular(6),
+                      fontWeight: pw.FontWeight.bold,
+                      color: PdfColors.white,
+                    ),
                   ),
-                  child: pw.Image(
-                    pw.MemoryImage(image),
-                    width: 100,
-                    height: 100,
-                    fit: pw.BoxFit.cover,
-                  ),
-                ),
-              ),
+                  pw.SizedBox(height: 5),
 
-            // sidebar info (only on page 1)
-            if (includeInfo)
-              pw.Positioned(
-                top: 165,
-                left: 12,
-                right: 12,
-                child: pw.Column(
-                  crossAxisAlignment: pw.CrossAxisAlignment.start,
-                  children: [
-                    pw.Text(
-                      email,
-                      style: pw.TextStyle(color: PdfColors.white, fontSize: 10),
+                  pw.Text(
+                    phone,
+                    style: pw.TextStyle(
+                      font: ttfBold,
+                      fontSize: 10,
+                      color: PdfColors.white,
                     ),
-                    pw.SizedBox(height: 4),
-                    pw.Text(
-                      phone,
-                      style: pw.TextStyle(color: PdfColors.white, fontSize: 10),
+                  ),
+                  pw.Text(
+                    email,
+                    style: pw.TextStyle(
+                      font: ttfBold,
+                      fontSize: 10,
+                      color: PdfColors.white,
                     ),
-                    pw.SizedBox(height: 4),
-                    pw.Text(
-                      linkedIn,
-                      style: pw.TextStyle(color: PdfColors.white, fontSize: 10),
+                  ),
+                  pw.Text(
+                    linkedIn,
+                    style: pw.TextStyle(
+                      font: ttfBold,
+                      fontSize: 10,
+                      color: PdfColors.white,
                     ),
-                    pw.SizedBox(height: 10),
-                    pw.Divider(color: PdfColors.white, thickness: 2),
-                    pw.Text(
-                      "SUMMARY",
-                      style: pw.TextStyle(
-                        color: PdfColors.white,
-                        fontWeight: pw.FontWeight.bold,
-                        fontSize: 14,
+                  ),
+                  pw.SizedBox(height: 10),
+                  pw.Divider(height: 2, color: PdfColors.white),
+                  pw.SizedBox(height: 10),
+                  pw.Text(
+                    'EDUCATION',
+                    style: pw.TextStyle(
+                      font: ttfBold,
+                      fontSize: 15,
+                      color: PdfColors.white,
+                    ),
+                  ),
+                  pw.SizedBox(height: 6),
+                  ...education.map(
+                    (edu) => pw.Padding(
+                      padding: const pw.EdgeInsets.only(bottom: 6),
+                      child: pw.Column(
+                        crossAxisAlignment: pw.CrossAxisAlignment.start,
+                        children: [
+                          pw.Text(
+                            '(${edu['degree']})',
+                            style: pw.TextStyle(
+                              fontSize: 9,
+                              font: ttfBold,
+                              color: PdfColors.white,
+                            ),
+                          ),
+                          pw.Text(
+                            '(${edu['institution']})',
+                            style: pw.TextStyle(
+                              fontSize: 9,
+                              font: ttfBold,
+                              color: PdfColors.white,
+                            ),
+                          ),
+                          pw.Text(
+                            '(${edu['period']})',
+                            style: pw.TextStyle(
+                              fontSize: 9,
+                              font: ttf,
+                              color: PdfColors.white,
+                            ),
+                          ),
+                          ...((edu['details'] as List<String>).map(
+                            (b) => pw.Text(
+                              '• $b',
+                              style: pw.TextStyle(
+                                font: ttf,
+                                fontSize: 9,
+                                color: PdfColors.white,
+                              ),
+                            ),
+                          )),
+                        ],
                       ),
                     ),
-                    pw.SizedBox(height: 5),
-                    pw.Text(
-                      summary,
-                      style: pw.TextStyle(color: PdfColors.white, fontSize: 10),
+                  ),
+                  pw.SizedBox(height: 10),
+                  pw.Text(
+                    "Certifications",
+                    style: pw.TextStyle(
+                      fontWeight: pw.FontWeight.bold,
+                      color: PdfColors.white,
                     ),
-                    pw.SizedBox(height: 10),
-                    pw.Divider(color: PdfColors.white, thickness: 2),
-                    pw.Text(
-                      "QUALIFICATIONS",
-                      style: pw.TextStyle(
-                        color: PdfColors.white,
-                        fontWeight: pw.FontWeight.bold,
-                        fontSize: 14,
-                      ),
+                  ),
+                  pw.SizedBox(height: 6),
+                  pw.Text(
+                    "Google Analytics",
+                    style: pw.TextStyle(color: PdfColors.white, fontSize: 9),
+                  ),
+                  pw.SizedBox(height: 4),
+                  pw.Text(
+                    "Advanced Marketing",
+                    style: pw.TextStyle(color: PdfColors.white, fontSize: 9),
+                  ),
+                  pw.SizedBox(height: 16),
+                  pw.Text(
+                    "Awards",
+                    style: pw.TextStyle(
+                      fontWeight: pw.FontWeight.bold,
+                      color: PdfColors.white,
                     ),
-                    pw.SizedBox(height: 5),
-                    for (var q in coreQualifications)
-                      pw.Text(
-                        ". $q",
-                        style: pw.TextStyle(
-                          color: PdfColors.white,
-                          fontSize: 10,
-                        ),
-                      ),
-                    pw.SizedBox(height: 10),
-                    pw.Divider(color: PdfColors.white, thickness: 2),
-                    pw.Text(
-                      "LANGUAGES",
-                      style: pw.TextStyle(
-                        color: PdfColors.white,
-                        fontWeight: pw.FontWeight.bold,
-                        fontSize: 14,
-                      ),
+                  ),
+                  pw.SizedBox(height: 6),
+                  pw.Text(
+                    "Things Right | 2015\n\nAward for Excellence",
+                    style: pw.TextStyle(color: PdfColors.white, fontSize: 9),
+                  ),
+                  pw.SizedBox(height: 16),
+                  pw.Text(
+                    "Portfolio",
+                    style: pw.TextStyle(
+                      fontWeight: pw.FontWeight.bold,
+                      color: PdfColors.white,
                     ),
-                    pw.SizedBox(height: 5),
-                    for (var l in languages1)
-                      pw.Text(
-                        ". $l",
-                        style: pw.TextStyle(
-                          color: PdfColors.white,
-                          fontSize: 10,
-                        ),
-                      ),
-                  ],
-                ),
-              ),
-          ],
-        ),
+                  ),
+                  pw.SizedBox(height: 6),
+                  pw.Text(
+                    "www.myportfolio.com",
+                    style: pw.TextStyle(color: PdfColors.white, fontSize: 9),
+                  ),
+                  pw.SizedBox(height: 16),
+                  pw.Text(
+                    "Languages",
+                    style: pw.TextStyle(
+                      fontWeight: pw.FontWeight.bold,
+                      color: PdfColors.white,
+                    ),
+                  ),
+                  pw.SizedBox(height: 6),
+                  pw.Text(
+                    ". English - Native\n\n. Urdu - Fluent",
+                    style: pw.TextStyle(color: PdfColors.white, fontSize: 9),
+                  ),
+                  pw.SizedBox(height: 16),
+                  pw.Text(
+                    "Hobbies",
+                    style: pw.TextStyle(
+                      fontWeight: pw.FontWeight.bold,
+                      color: PdfColors.white,
+                    ),
+                  ),
+                  pw.SizedBox(height: 6),
+                  pw.Text(
+                    ". Reading\n\n. Running\n\n. Surfing",
+                    style: pw.TextStyle(color: PdfColors.white, fontSize: 9),
+                  ),
+                ],
+              )
+            : pw.Container(), // 🔹 Empty black sidebar on other pages
       );
     }
 
@@ -950,16 +1171,17 @@ class _Cv2ScreenState extends State<Cv2Screen> {
       return pw.Container(
         width: double.infinity,
         child: pw.Row(
-          crossAxisAlignment: pw.CrossAxisAlignment.start,
+          crossAxisAlignment: pw.CrossAxisAlignment.end,
           children: [
-            buildSidebar(includeInfo: includeInfo),
             pw.SizedBox(width: 12),
             pw.Expanded(child: content),
+            buildSidebar(includeInfo: includeInfo),
           ],
         ),
       );
     }
 
+    // ---------------- PAGE 1 ----------------
     pdf.addPage(
       pw.Page(
         pageFormat: PdfPageFormat.a4,
@@ -972,58 +1194,141 @@ class _Cv2ScreenState extends State<Cv2Screen> {
               crossAxisAlignment: pw.CrossAxisAlignment.start,
               children: [
                 pw.SizedBox(height: 20),
-                pw.Text(
-                  nameLine1,
-                  style: pw.TextStyle(
-                    font: ttfBold,
-                    fontSize: 37,
-                    color: PdfColor.fromHex("#9C8B85"),
-                  ),
-                ),
-                pw.SizedBox(height: 10),
-                pw.Container(
-                  height: 1,
-                  width: double.infinity,
-                  color: PdfColor.fromHex("#9C8B85"),
-                ),
-                pw.SizedBox(height: 10),
-
-                pw.Text(
-                  'EDUCATION',
-                  style: pw.TextStyle(font: ttfBold, fontSize: 15),
-                ),
-                pw.SizedBox(height: 6),
-                ...education.map(
-                  (edu) => pw.Padding(
-                    padding: const pw.EdgeInsets.only(bottom: 6),
-                    child: pw.Column(
+                pw.Row(
+                  children: [
+                    pw.Container(
+                      height: 100,
+                      width: 100,
+                      decoration: pw.BoxDecoration(
+                        border: pw.Border.all(),
+                        borderRadius: pw.BorderRadius.circular(50),
+                        image: pw.DecorationImage(image: pw.MemoryImage(image)),
+                      ),
+                    ),
+                    pw.SizedBox(width: 20, height: 10),
+                    pw.Column(
                       crossAxisAlignment: pw.CrossAxisAlignment.start,
+                      mainAxisAlignment: pw.MainAxisAlignment.start,
                       children: [
                         pw.Text(
-                          '(${edu['degree']})',
-                          style: pw.TextStyle(fontSize: 9, font: ttfBold),
-                        ),
-                        pw.Text(
-                          '(${edu['institution']})',
-                          style: pw.TextStyle(fontSize: 9, font: ttfBold),
-                        ),
-                        pw.Text(
-                          '(${edu['period']})',
-                          style: pw.TextStyle(fontSize: 9, font: ttf),
-                        ),
-                        ...((edu['details'] as List<String>).map(
-                          (b) => pw.Text(
-                            '• $b',
-                            style: pw.TextStyle(font: ttf, fontSize: 9),
+                          nameLine1,
+                          style: pw.TextStyle(
+                            font: ttfBold,
+                            fontSize: 30,
+                            color: PdfColors.black,
                           ),
-                        )),
+                        ),
+                        pw.Text(
+                          "Senior Flutter Developer",
+                          style: pw.TextStyle(
+                            font: ttfBold,
+                            fontSize: 12,
+                            color: PdfColors.black,
+                          ),
+                        ),
                       ],
                     ),
+                  ],
+                ),
+                pw.SizedBox(height: 15),
+
+                pw.Text(
+                  summary,
+                  style: pw.TextStyle(
+                    font: ttfBold,
+                    fontSize: 10,
+                    color: PdfColors.black,
                   ),
                 ),
+
                 pw.SizedBox(height: 10),
-                pw.Divider(height: 2, color: PdfColor.fromHex("#9C8B85")),
+                pw.Divider(height: 2, color: PdfColor.fromHex("#0C2742")),
                 pw.SizedBox(height: 10),
+                pw.Text(
+                  'SKILLS',
+                  style: pw.TextStyle(font: ttfBold, fontSize: 15),
+                ),
+                pw.SizedBox(height: 9),
+
+                // ...skill.map(
+                //   (p) => pw.Padding(
+                //     padding: const pw.EdgeInsets.only(bottom: 4),
+                //     child: pw.Row(
+                //       crossAxisAlignment: pw.CrossAxisAlignment.start,
+                //       children: [
+                //         pw.Text(
+                //           p['subtitle']!,
+                //           style: pw.TextStyle(font: ttf, fontSize: 9),
+                //         ),
+                //       ],
+                //     ),
+                //   ),
+                // ),
+                // pw.Column(
+                //   children: List.generate(
+                //     (skills.length / columnsPerRow).ceil(),
+                //     (rowIndex) {
+                //       final start = rowIndex * columnsPerRow;
+                //       final end = (start + columnsPerRow < skills.length)
+                //           ? start + columnsPerRow
+                //           : skills.length;
+                //       final rowItems = skills.sublist(start, end);
+                //       return pw.Padding(
+                //         padding: const pw.EdgeInsets.only(bottom: 4),
+                //         child: pw.Row(
+                //           crossAxisAlignment: pw.CrossAxisAlignment.start,
+                //           children: rowItems
+                //               .map(
+                //                 (skill) => pw.Expanded(
+                //                   child: pw.Text(
+                //                     skill,
+                //                     style: pw.TextStyle(font: ttf, fontSize: 9),
+                //                   ),
+                //                 ),
+                //               )
+                //               .toList(),
+                //         ),
+                //       );
+                //     },
+                //   ),
+                // ),
+                pw.Column(
+                  crossAxisAlignment: pw.CrossAxisAlignment.start,
+                  children: List.generate((skills.length / 3).ceil(), (
+                    rowIndex,
+                  ) {
+                    final start = rowIndex * 3;
+                    final end = ((rowIndex + 1) * 3 < skills.length)
+                        ? (rowIndex + 1) * 3
+                        : skills.length;
+                    final rowItems = skills.sublist(start, end);
+
+                    return pw.Row(
+                      crossAxisAlignment: pw.CrossAxisAlignment.start,
+                      children: rowItems
+                          .map(
+                            (skill) => pw.Expanded(
+                              child: pw.Padding(
+                                padding: const pw.EdgeInsets.only(
+                                  bottom: 4,
+                                  right: 4,
+                                ),
+                                child: pw.Text(
+                                  '• $skill', // bullet point
+                                  style: pw.TextStyle(font: ttf, fontSize: 10),
+                                ),
+                              ),
+                            ),
+                          )
+                          .toList(),
+                    );
+                  }),
+                ),
+
+                pw.SizedBox(height: 10),
+                pw.Divider(height: 2, color: PdfColor.fromHex("#0C2742")),
+                pw.SizedBox(height: 10),
+
                 pw.Text(
                   'EXPERIENCE',
                   style: pw.TextStyle(font: ttfBold, fontSize: 15),
@@ -1060,7 +1365,7 @@ class _Cv2ScreenState extends State<Cv2Screen> {
       ),
     );
 
-    // PAGE 2
+    // ---------------- PAGE 2 ----------------
     pdf.addPage(
       pw.Page(
         pageFormat: PdfPageFormat.a4,
@@ -1103,7 +1408,7 @@ class _Cv2ScreenState extends State<Cv2Screen> {
       ),
     );
 
-    // PAGE 3 - Projects
+    // ---------------- PAGE 3 ----------------
     pdf.addPage(
       pw.Page(
         pageFormat: PdfPageFormat.a4,
@@ -1116,9 +1421,8 @@ class _Cv2ScreenState extends State<Cv2Screen> {
               crossAxisAlignment: pw.CrossAxisAlignment.start,
               children: [
                 pw.SizedBox(height: 10),
-                pw.Divider(height: 2, color: PdfColor.fromHex("#9C8B85")),
+                pw.Divider(height: 2, color: PdfColor.fromHex("#0C2742")),
                 pw.SizedBox(height: 10),
-
                 pw.Text(
                   'PROJECTS',
                   style: pw.TextStyle(font: ttfBold, fontSize: 15),
@@ -1149,7 +1453,7 @@ class _Cv2ScreenState extends State<Cv2Screen> {
       ),
     );
 
-    // PAGE 4 - More Projects
+    // ---------------- PAGE 4 ----------------
     pdf.addPage(
       pw.Page(
         pageFormat: PdfPageFormat.a4,
@@ -1186,7 +1490,7 @@ class _Cv2ScreenState extends State<Cv2Screen> {
       ),
     );
 
-    // PAGE 5 - Education
+    // ---------------- PAGE 5 ----------------
     pdf.addPage(
       pw.Page(
         pageFormat: PdfPageFormat.a4,
@@ -1216,6 +1520,34 @@ class _Cv2ScreenState extends State<Cv2Screen> {
                     ),
                   ),
                 ),
+                pw.SizedBox(height: 10),
+                pw.Divider(height: 2, color: PdfColor.fromHex("#0C2742")),
+                pw.SizedBox(height: 10),
+
+                pw.Text(
+                  'CORE SKILLS',
+                  style: pw.TextStyle(font: ttfBold, fontSize: 15),
+                ),
+                pw.SizedBox(height: 9),
+
+                ...coreSkill.map(
+                  (p) => pw.Padding(
+                    padding: const pw.EdgeInsets.only(bottom: 4),
+                    child: pw.Column(
+                      crossAxisAlignment: pw.CrossAxisAlignment.start,
+                      children: [
+                        pw.Text(
+                          p['title']!,
+                          style: pw.TextStyle(font: ttfBold, fontSize: 11),
+                        ),
+                        pw.Text(
+                          p['subtitle']!,
+                          style: pw.TextStyle(font: ttf, fontSize: 9),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
               ],
             ),
           ),
@@ -1223,6 +1555,28 @@ class _Cv2ScreenState extends State<Cv2Screen> {
       ),
     );
 
+    pdf.addPage(
+      pw.Page(
+        pageFormat: PdfPageFormat.a4,
+        margin: pw.EdgeInsets.zero,
+        build: (context) => buildPage(
+          includeInfo: false,
+          content: pw.Padding(
+            padding: const pw.EdgeInsets.all(12),
+            child: pw.Column(
+              crossAxisAlignment: pw.CrossAxisAlignment.start,
+              children: [
+                pw.SizedBox(height: 10),
+                pw.Divider(height: 2, color: PdfColor.fromHex("#0C2742")),
+                pw.SizedBox(height: 10),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+
+    // ---- PRINT ----
     await Printing.layoutPdf(onLayout: (format) => pdf.save());
   }
 }

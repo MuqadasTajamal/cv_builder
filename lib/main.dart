@@ -1,10 +1,13 @@
-import 'package:cv_builder/view/1_screen.dart';
-import 'package:cv_builder/view/cv3_screen.dart';
-import 'package:cv_builder/view/cv5_screen.dart';
-import 'package:cv_builder/view/pdf5_screen.dart';
-import 'package:cv_builder/view/practice_screen.dart';
+import 'package:cv_builder/view/cvtemplate.dart/cv1_screen.dart';
+import 'package:cv_builder/view/cvtemplate.dart/cv2_screen.dart';
+import 'package:cv_builder/view/cvtemplate.dart/cv3_screen.dart';
+import 'package:cv_builder/view/cvtemplate.dart/cv4_screen.dart';
+import 'package:cv_builder/view/cvtemplate.dart/cv5_screen.dart';
 import 'package:cv_builder/view/resume.dart/resume1_screen.dart';
-import 'package:cv_builder/view/resume5_screen.dart';
+import 'package:cv_builder/view/resume.dart/resume2_screen.dart';
+import 'package:cv_builder/view/resume.dart/resume3_screen.dart';
+import 'package:cv_builder/view/resume.dart/resume4_screen.dart';
+import 'package:cv_builder/view/resume.dart/resume5_screen.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -20,10 +23,6 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(fontFamily: "fonts/Roboto.ttf"),
       home: Cv5Screen(),
-      // Cv3Screen(),
-      // ResumeMultiPageScreen(),
-      // Rf(),
-      // Pdf5Screen(),
     );
   }
 }
