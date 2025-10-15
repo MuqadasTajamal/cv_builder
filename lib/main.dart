@@ -21,8 +21,10 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(fontFamily: "fonts/Roboto.ttf"),
-      home: Cv5Screen(),
+      theme: ThemeData(
+        // fontFamily: "fonts/Roboto.ttf"
+      ),
+      home: Cv3Screen(),
     );
   }
 }

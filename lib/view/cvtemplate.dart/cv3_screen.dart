@@ -263,7 +263,6 @@ class Cv3Screen extends StatelessWidget {
               location: "Islamia High School, Lahore",
               date: "2016-2019",
               description: "",
-              // "Developed mobile apps using Flutter and Firebase. Implemented booking and scheduling features.",
             ),
             pw.SizedBox(height: 20),
             // pw.Container(
@@ -287,7 +286,7 @@ class Cv3Screen extends StatelessWidget {
               location: "SecureHops www.securehops.com",
               date: "Sept 2023- Jan 2025",
               description:
-                  "Developed cross-platform mobile apps using Flutter and Firebase\n.Integrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications\n. Implemented CI/CD pipelines and cloud deployments (AWS/GCP)\n.Promoted for delivering high-quality solutions and mentoring junior developers.",
+                  "Developed cross-platform mobile apps using Flutter and Firebase\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP)\nPromoted for delivering high-quality solutions and mentoring junior developers.",
             ),
             _buildJobEntry(
               subtitle: "Team Lead (Flutter + Backend) [Promoted]",
@@ -295,7 +294,7 @@ class Cv3Screen extends StatelessWidget {
               location: "SecureHops | www.securehops.com",
               date: "Jan 2023 - Jan 2025",
               description:
-                  "Developed cross-platform mobile apps using Flutter and Firebase.\n Integrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
+                  "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
             ),
             _buildJobEntry(
               subtitle: "Senior Flutter Developer + Backend [Promoted]",
@@ -303,7 +302,7 @@ class Cv3Screen extends StatelessWidget {
               location: "SecureHops | www.securehops.com",
               date: "July 2022 - Jan 2025",
               description:
-                  "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\n Implemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
+                  "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
             ),
             _buildJobEntry(
               subtitle: "Flutter Developer",
@@ -311,7 +310,7 @@ class Cv3Screen extends StatelessWidget {
               location: "TYDIUP LIMITED",
               date: "April 2024 - Sept 2025",
               description:
-                  "Designed and developed a mobile app to connect customers with on-demand cleaning services across the UK.\n Implemented user-friendly booking, scheduling, and service management features.\n Built secure payment and customer profile modules to streamline the service process",
+                  "Designed and developed a mobile app to connect customers with on-demand cleaning services across the UK.\nImplemented user-friendly booking, scheduling, and service management features.\nBuilt secure payment and customer profile modules to streamline the service process",
             ),
             _buildJobEntry(
               title: "",
@@ -329,7 +328,7 @@ class Cv3Screen extends StatelessWidget {
               location: "Fiverr | Upwork",
               date: "April 2020 - Sept 2022",
               description:
-                  "Worked as a Freelance Flutter Developer on Fiverr, Upwork delivering high quality flutter and backend solutions.\n.Completed diverse projects with a focus on mobile apps, APIs, and scalable backend systems",
+                  "Worked as a Freelance Flutter Developer on Fiverr, Upwork delivering high quality flutter and backend solutions.\nCompleted diverse projects with a focus on mobile apps, APIs, and scalable backend systems",
             ),
             _buildJobEntry(
               title: "",
@@ -338,7 +337,7 @@ class Cv3Screen extends StatelessWidget {
               location: "Sendsorta",
               date: "Sept 2024- Dec 2024",
               description:
-                  "Delivered high-quality solutions with strong technical expertise, ensuring tasks of any size were completed\nefficiently.\nApplied leadership skills to manage projects holistically and drive team success.\nContributed proactively by suggesting innovative ideas beyond assigned tickets.\nRecognized for being a reliable asset to teams and projects in Flutter/FlutterFlow development.",
+                  "Delivered high-quality solutions with strong technical expertise, ensuring tasks of any size were completed efficiently.\nApplied leadership skills to manage projects holistically and drive team success.\nContributed proactively by suggesting innovative ideas beyond assigned tickets.\nRecognized for being a reliable asset to teams and projects in Flutter/FlutterFlow development.",
             ),
             _buildJobEntry(
               title: "",
@@ -347,7 +346,7 @@ class Cv3Screen extends StatelessWidget {
               location: "WeTeach",
               date: "Dec 2024 - Present",
               description:
-                  "Developed and launched an app with 5K+ downloads and a 12+ content rating.\n. Built a platform enabling users to sign up and earn by sharing their knowledge and skills.\nIntegrated features for learners to hire experts for quick professional guidance.\nDesigned solutions that help users solve problems efficiently and gain the right direction.",
+                  "Developed and launched an app with 5K+ downloads and a 12+ content rating.\nBuilt a platform enabling users to sign up and earn by sharing their knowledge and skills.\nIntegrated features for learners to hire experts for quick professional guidance.\nDesigned solutions that help users solve problems efficiently and gain the right direction.",
             ),
             _buildJobEntry(
               title: "",
@@ -356,7 +355,7 @@ class Cv3Screen extends StatelessWidget {
               location: "Harry Clark",
               date: "",
               description:
-                  "Currently working as a CTO & Senior Flutter Developer for an Islamic App, Wirdbook, with over 10,000 downloads\n. Built and maintained core features using Flutter and APIs, improving load times 70% and boosting user retension\n.Fouced on delivering a spiritually enriching experience with design and innovative features\n.Achieved 10K+ downloads through robust performance, user engagement and continuous updates",
+                  "Currently working as a CTO & Senior Flutter Developer for an Islamic App, Wirdbook, with over 10,000 downloads\nBuilt and maintained core features using Flutter and APIs, improving load times 70% and boosting user retension\nFouced on delivering a spiritually enriching experience with design and innovative features\nAchieved 10K+ downloads through robust performance, user engagement and continuous updates",
             ),
             _buildJobEntry(
               title: "",
@@ -418,7 +417,7 @@ class Cv3Screen extends StatelessWidget {
               location: "SecureHops | www.securehops.com",
               date: "Jan 2023 - Jan 2025",
               description:
-                  ". Developed cross-platform mobile apps using Flutter and Firebase\n. Integrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications\n.Implemented CI/CD pipelines and cloud deployments (AWS/GCP)\n.Promoted for delivering high-quality solutions and mentoring junior developers.",
+                  "Developed cross-platform mobile apps using Flutter and Firebase\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP)\nPromoted for delivering high-quality solutions and mentoring junior developers.",
             ),
             _buildJobEntry(
               subtitle: "Team Lead (Flutter + Backend) [Promoted]",
@@ -426,7 +425,7 @@ class Cv3Screen extends StatelessWidget {
               location: "SecureHops | www.securehops.com",
               date: "Jan 2023 - Jan 2025",
               description:
-                  ". Developed cross-platform mobile apps using Flutter and Firebase\n. Integrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications\n.Implemented CI/CD pipelines and cloud deployments (AWS/GCP)\n.Promoted for delivering high-quality solutions and mentoring junior developers.",
+                  "Developed cross-platform mobile apps using Flutter and Firebase\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP)\nPromoted for delivering high-quality solutions and mentoring junior developers.",
             ),
             _buildJobEntry(
               subtitle: "Team Lead (Flutter + Backend) [Promoted]",
@@ -434,7 +433,7 @@ class Cv3Screen extends StatelessWidget {
               location: "SecureHops | www.securehops.com",
               date: "Jan 2023 - Jan 2025",
               description:
-                  ". Developed cross-platform mobile apps using Flutter and Firebase\n. Integrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications\n.Implemented CI/CD pipelines and cloud deployments (AWS/GCP)\n.Promoted for delivering high-quality solutions and mentoring junior developers.",
+                  "Developed cross-platform mobile apps using Flutter and Firebase\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP)\nPromoted for delivering high-quality solutions and mentoring junior developers.",
             ),
             _buildJobEntry(
               subtitle: "Team Lead (Flutter + Backend) [Promoted]",
@@ -442,7 +441,7 @@ class Cv3Screen extends StatelessWidget {
               location: "SecureHops | www.securehops.com",
               date: "Jan 2023 - Jan 2025",
               description:
-                  ". Developed cross-platform mobile apps using Flutter and Firebase\n. Integrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications\n.Implemented CI/CD pipelines and cloud deployments (AWS/GCP)\n.Promoted for delivering high-quality solutions and mentoring junior developers.",
+                  "Developed cross-platform mobile apps using Flutter and Firebase\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP)\nPromoted for delivering high-quality solutions and mentoring junior developers.",
             ),
             _buildJobEntry(
               subtitle: "Team Lead (Flutter + Backend) [Promoted]",
@@ -450,7 +449,7 @@ class Cv3Screen extends StatelessWidget {
               location: "SecureHops | www.securehops.com",
               date: "Jan 2023 - Jan 2025",
               description:
-                  ". Developed cross-platform mobile apps using Flutter and Firebase\n. Integrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications",
+                  "Developed cross-platform mobile apps using Flutter and Firebase\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications",
             ),
             _buildJobEntry(
               subtitle: "Team Lead (Flutter + Backend) [Promoted]",
@@ -458,7 +457,7 @@ class Cv3Screen extends StatelessWidget {
               location: "SecureHops | www.securehops.com",
               date: "Jan 2023 - Jan 2025",
               description:
-                  ". Developed cross-platform mobile apps using Flutter and Firebase\n. Integrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications",
+                  "Developed cross-platform mobile apps using Flutter and Firebase\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications",
             ),
             // pw.Container(
             //   height: 2.5,
@@ -832,7 +831,9 @@ class Cv3Screen extends StatelessWidget {
                   style: pw.TextStyle(
                     fontSize: 16,
                     fontWeight: pw.FontWeight.bold,
-                    color: PdfColor.fromHex("#A2383F"),
+                    color: PdfColors.black,
+
+                    // color: PdfColor.fromHex("#A2383F"),
                   ),
                 ),
               ),
@@ -872,9 +873,11 @@ class Cv3Screen extends StatelessWidget {
                 child: pw.Text(
                   title,
                   style: pw.TextStyle(
-                    fontSize: 15,
+                    fontSize: 16,
                     fontWeight: pw.FontWeight.bold,
-                    color: PdfColor.fromHex("#A2383F"),
+                    color: PdfColors.black,
+
+                    // color: PdfColor.fromHex("#A2383F"),
                   ),
                 ),
               ),

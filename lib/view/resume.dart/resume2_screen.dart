@@ -40,7 +40,7 @@ class Resume2Screen extends StatelessWidget {
                 ),
                 pw.SizedBox(height: 6),
                 pw.Text(
-                  "4567 Main Street, Chicago, IL 96532 . (123) 555-0046 . janna@gardner.com",
+                  "4567 Main Street, Chicago, IL 96532 || (123) 555-0046 || janna@gardner.com",
                   style: const pw.TextStyle(fontSize: 10),
                   textAlign: pw.TextAlign.center,
                 ),

@@ -21,16 +21,6 @@ class _Cv4ScreenState extends State<Cv4Screen> {
   final String summary =
       "Senior Flutter Developer with 6+ years of experience in mobile app development, backend integration, and cloud deployment. Skilled in Flutter, Firebase, CI/CD, and DevOps, with expertise in backend systems and AI solutions. Passionate about building scalable, high-quality applications.";
 
-  final List<String> coreQualifications = [
-    "Flutter & Dart - Cross-Platform Development",
-    "Firebase Suite - Auth, Firestore, Storage",
-    "Backend Development - Node.js, Laravel, REST, GraphQL",
-    "State Management - Provider, Riverpod, BLoC",
-    "DevOps & Deployment - CI/CD, Docker, Kubernetes",
-  ];
-
-  final List<String> languages = ["Hindi", "English"];
-
   final List<String> coreSkills = [
     'Flutter Development',
     'Backend (Node.js, Firebase)',
@@ -40,7 +30,6 @@ class _Cv4ScreenState extends State<Cv4Screen> {
     'App Deployment',
   ];
   final List<String> languages1 = ['English', 'Urdu'];
-
   final List<String> AI = [
     '.Taughtlifesavingskillsand CPRclasses',
     'Red Cross volunteer',
@@ -80,7 +69,6 @@ class _Cv4ScreenState extends State<Cv4Screen> {
       ],
     },
   ];
-
   final List<Map<String, dynamic>> experience = [
     {
       'role':
@@ -113,9 +101,10 @@ class _Cv4ScreenState extends State<Cv4Screen> {
         'Developed mobile apps using Flutter and Firebase.',
         'Integrated and developed backend APIs (Node.js, Laravel, GraphQL).',
         'Implemented CI/CD pipelines and deployments (AWS/GCP).',
-        'Delivered scalable solutions and mentored junior developers.',
       ],
     },
+  ];
+  final List<Map<String, dynamic>> experience2 = [
     {
       'role': 'Flutter Developer Salamyarniq',
 
@@ -154,8 +143,6 @@ class _Cv4ScreenState extends State<Cv4Screen> {
         'Managed end-to-end deployment and platform scalability.',
       ],
     },
-  ];
-  final List<Map<String, dynamic>> experience2 = [
     {
       'role': 'Senior Flutter Developer DoPyMe',
       'period': 'Present',
@@ -215,6 +202,18 @@ class _Cv4ScreenState extends State<Cv4Screen> {
         'Built scalable backend services to support growing content needs.',
       ],
     },
+
+    {
+      'role': 'CTO & Flutter Developer IQRA Quran App',
+
+      'period': 'Present',
+      'bullets': [
+        'Led development of the IQRA Quran App with offline Quran access.',
+        'Designed and deployed secure backend systems with modern UI/UX.',
+      ],
+    },
+  ];
+  final List<Map<String, dynamic>> experience3 = [
     {
       'role': 'CTO & Flutter Developer IQRA Quran App',
 
@@ -266,7 +265,6 @@ class _Cv4ScreenState extends State<Cv4Screen> {
       ],
     },
   ];
-
   final List<Map<String, String>> projects = [
     {
       'title': 'Sendorsta',
@@ -308,6 +306,8 @@ class _Cv4ScreenState extends State<Cv4Screen> {
       'subtitle':
           'A media streaming app enabling users to watch Islamic content with AI-based recommendations.',
     },
+  ];
+  final List<Map<String, String>> projects2 = [
     {
       'title': 'Kamaee',
       'subtitle':
@@ -358,9 +358,6 @@ class _Cv4ScreenState extends State<Cv4Screen> {
       'subtitle':
           'A buying-and-selling platform for a diverse range of categories, offering secure payments and easy listings.',
     },
-  ];
-
-  final List<Map<String, String>> projects2 = [
     {
       'title': 'Salamy',
       'subtitle':
@@ -406,6 +403,8 @@ class _Cv4ScreenState extends State<Cv4Screen> {
       'subtitle':
           'A restaurant application enabling table reservations and digital menu browsing.',
     },
+  ];
+  final List<Map<String, String>> projects3 = [
     {
       'title': 'IQRA Quran App',
       'subtitle':
@@ -461,9 +460,6 @@ class _Cv4ScreenState extends State<Cv4Screen> {
       'subtitle':
           'A web platform specializing in modern electronic components and product lifecycle management.',
     },
-  ];
-
-  final List<Map<String, String>> projects3 = [
     {
       'title': 'Reverse Disease',
       'subtitle':
@@ -509,6 +505,8 @@ class _Cv4ScreenState extends State<Cv4Screen> {
       'subtitle':
           'A taxi-booking app connecting users with nearby drivers and providing instant fare estimates.',
     },
+  ];
+  final List<Map<String, String>> projects4 = [
     {
       'title': 'Certainli.se',
       'subtitle':
@@ -540,45 +538,6 @@ class _Cv4ScreenState extends State<Cv4Screen> {
           'A production version of the Hp Appen platform focused on live deployment and optimization.',
     },
   ];
-
-  final List<Map<String, String>> skill = [
-    {'subtitle': '- Auth, Firestore, Storage, Cloud Functions, Messaging'},
-    {'subtitle': " - Node.js, Laravel, REST, GraphQL, Express.js"},
-    {'subtitle': ' - Provider, Riverpod, BLoC, GetX, Cubit'},
-    {
-      'subtitle':
-          '- CI/CD, Docker, Kubernetes, GitHub Actions, Bitbucket Pipelines',
-    },
-    {'subtitle': '- TensorFlow Lite, Firebase ML Kit, OpenAl APIs'},
-    {'subtitle': '-MySQL, PostgreSQL, MongoDB, SQLite'},
-    {'subtitle': ' - Git, GitHub, GitLab, Bitbucket'},
-    {'subtitle': ' - Jira, Trello, ClickUp, Agile/Scrum'},
-  ];
-
-  // final int columnsPerRow = 3;
-  // final List<String> skills = [
-  //   'Auth, Firestore, Storage, Cloud Functions, Messaging',
-  //   'Node.js, Laravel, REST, GraphQL, Express.js',
-  //   'Provider, Riverpod, BLoC, GetX, Cubit',
-  //   'CI/CD, Docker, Kubernetes, GitHub Actions, Bitbucket Pipelines',
-  //   'TensorFlow Lite, Firebase ML Kit, OpenAI APIs',
-  //   'MySQL, PostgreSQL, MongoDB, SQLite',
-  //   'Git, GitHub, GitLab, Bitbucket',
-  //   'Jira, Trello, ClickUp, Agile/Scrum',
-  // ];
-
-  final List<String> skills = [
-    'Auth, Firestore, Storage, Cloud Functions, Messaging',
-    'Node.js, Laravel, REST, GraphQL, Express.js',
-    'Provider, Riverpod, BLoC, GetX, Cubit',
-    'CI/CD, Docker, Kubernetes, GitHub Actions, Bitbucket Pipelines',
-    'TensorFlow Lite, Firebase ML Kit, OpenAI APIs',
-    'MySQL, PostgreSQL, MongoDB, SQLite',
-    'Git, GitHub, GitLab, Bitbucket',
-    'Jira, Trello, ClickUp, Agile/Scrum',
-  ];
-  // final List<Map<String, String>> skill1 = [];
-
   final List<Map<String, String>> coreSkill = [
     {
       'title': 'Flutter & Dart  ',
@@ -614,6 +573,43 @@ class _Cv4ScreenState extends State<Cv4Screen> {
       'title': 'Project Tools ',
       'subtitle': '- Jira, Trello, ClickUp, Agile/Scrum',
     },
+  ];
+
+  final List<String> skills = [
+    'Auth',
+    'Firestore',
+    'Storage',
+    'Cloud Functions',
+    'Messaging',
+    'Node.js',
+    'Laravel',
+    'REST',
+    'GraphQL',
+    'Express.js',
+    'Provider',
+    'Riverpod',
+    'BLoC',
+    'GetX',
+    'Cubit',
+    'CI/CD',
+    'Docker',
+    'Kubernetes',
+    'GitHub Actions',
+    'Bitbucket Pipelines',
+    'TensorFlow Lite',
+    'Firebase ML Kits',
+    'OpenAI API',
+    'MySQL',
+    'PostgreSQL',
+    'MongoDB',
+    'SQLite',
+    'GitHub',
+    'GitLab',
+    'Bitbucket',
+    'Git',
+    'Jira',
+    'Trello',
+    'ClickUp',
   ];
 
   @override
@@ -677,6 +673,65 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                             ],
                           ),
 
+                          const SizedBox(height: 15),
+                          Container(
+                            height: 1,
+                            width: double.infinity,
+                            color: Color(0xff9C8B85),
+                          ),
+                          SizedBox(height: 10),
+                          const Text(
+                            'SKILLS',
+                            style: TextStyle(
+                              fontWeight: FontWeight.bold,
+                              fontSize: 18,
+                            ),
+                          ),
+
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              ...List.generate((skills.length / 3).ceil(), (
+                                rowIndex,
+                              ) {
+                                final start = rowIndex * 3;
+                                final end = (start + 3 < skills.length)
+                                    ? start + 3
+                                    : skills.length;
+                                final rowItems = skills.sublist(start, end);
+
+                                return Padding(
+                                  padding: const EdgeInsets.only(bottom: 6),
+                                  child: Row(
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
+                                    children: rowItems.map((skill) {
+                                      return Expanded(
+                                        child: Row(
+                                          crossAxisAlignment:
+                                              CrossAxisAlignment.start,
+                                          children: [
+                                            const Text(
+                                              '• ',
+                                              style: TextStyle(fontSize: 13),
+                                            ),
+                                            Expanded(
+                                              child: Text(
+                                                skill.trim(),
+                                                style: const TextStyle(
+                                                  fontSize: 13,
+                                                ),
+                                              ),
+                                            ),
+                                          ],
+                                        ),
+                                      );
+                                    }).toList(),
+                                  ),
+                                );
+                              }),
+                            ],
+                          ),
                           const SizedBox(height: 15),
                           Container(
                             height: 1,
@@ -811,14 +866,15 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                           ),
                           const SizedBox(height: 12),
                           const Text(
-                            'SKILLS',
+                            'CORE SKILLS',
                             style: TextStyle(
                               fontWeight: FontWeight.bold,
                               fontSize: 18,
                             ),
                           ),
                           const SizedBox(height: 6),
-                          ...skill.map(
+
+                          ...coreSkill.map(
                             (p) => Padding(
                               padding: const EdgeInsets.only(bottom: 6, top: 2),
                               child: Row(
@@ -832,7 +888,6 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                               ),
                             ),
                           ),
-
                           SizedBox(height: 50),
                         ],
                       ),
@@ -879,7 +934,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                           SizedBox(height: 5),
                           Text(
                             "$education",
-                            style: TextStyle(color: Colors.white, fontSize: 10),
+                            style: TextStyle(color: Colors.white, fontSize: 9),
                           ),
                           SizedBox(height: 10),
                           Divider(color: Colors.white, thickness: 2),
@@ -1050,7 +1105,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                         crossAxisAlignment: pw.CrossAxisAlignment.start,
                         children: [
                           pw.Text(
-                            '(${edu['degree']})',
+                            '${edu['degree']}',
                             style: pw.TextStyle(
                               fontSize: 9,
                               font: ttfBold,
@@ -1058,7 +1113,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                             ),
                           ),
                           pw.Text(
-                            '(${edu['institution']})',
+                            '${edu['institution']}',
                             style: pw.TextStyle(
                               fontSize: 9,
                               font: ttfBold,
@@ -1066,7 +1121,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                             ),
                           ),
                           pw.Text(
-                            '(${edu['period']})',
+                            '${edu['period']}',
                             style: pw.TextStyle(
                               fontSize: 9,
                               font: ttf,
@@ -1074,19 +1129,33 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                             ),
                           ),
                           ...((edu['details'] as List<String>).map(
-                            (b) => pw.Text(
-                              '• $b',
-                              style: pw.TextStyle(
-                                font: ttf,
-                                fontSize: 9,
-                                color: PdfColors.white,
-                              ),
+                            (b) => pw.Row(
+                              children: [
+                                pw.Text(
+                                  '•',
+                                  style: pw.TextStyle(
+                                    font: ttf,
+                                    fontSize: 9,
+                                    color: PdfColors.white,
+                                  ),
+                                ),
+                                pw.Text(
+                                  '$b',
+                                  style: pw.TextStyle(
+                                    font: ttf,
+                                    fontSize: 9,
+                                    color: PdfColors.white,
+                                  ),
+                                ),
+                              ],
                             ),
                           )),
                         ],
                       ),
                     ),
                   ),
+                  pw.SizedBox(height: 10),
+                  pw.Divider(height: 2, color: PdfColors.white),
                   pw.SizedBox(height: 10),
                   pw.Text(
                     "Certifications",
@@ -1105,7 +1174,9 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                     "Advanced Marketing",
                     style: pw.TextStyle(color: PdfColors.white, fontSize: 9),
                   ),
-                  pw.SizedBox(height: 16),
+                  pw.SizedBox(height: 10),
+                  pw.Divider(height: 2, color: PdfColors.white),
+                  pw.SizedBox(height: 10),
                   pw.Text(
                     "Awards",
                     style: pw.TextStyle(
@@ -1118,7 +1189,9 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                     "Things Right | 2015\n\nAward for Excellence",
                     style: pw.TextStyle(color: PdfColors.white, fontSize: 9),
                   ),
-                  pw.SizedBox(height: 16),
+                  pw.SizedBox(height: 10),
+                  pw.Divider(height: 2, color: PdfColors.white),
+                  pw.SizedBox(height: 10),
                   pw.Text(
                     "Portfolio",
                     style: pw.TextStyle(
@@ -1131,7 +1204,9 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                     "www.myportfolio.com",
                     style: pw.TextStyle(color: PdfColors.white, fontSize: 9),
                   ),
-                  pw.SizedBox(height: 16),
+                  pw.SizedBox(height: 10),
+                  pw.Divider(height: 2, color: PdfColors.white),
+                  pw.SizedBox(height: 10),
                   pw.Text(
                     "Languages",
                     style: pw.TextStyle(
@@ -1144,7 +1219,9 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                     ". English - Native\n\n. Urdu - Fluent",
                     style: pw.TextStyle(color: PdfColors.white, fontSize: 9),
                   ),
-                  pw.SizedBox(height: 16),
+                  pw.SizedBox(height: 10),
+                  pw.Divider(height: 2, color: PdfColors.white),
+                  pw.SizedBox(height: 10),
                   pw.Text(
                     "Hobbies",
                     style: pw.TextStyle(
@@ -1245,87 +1322,58 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                 pw.Divider(height: 2, color: PdfColor.fromHex("#0C2742")),
                 pw.SizedBox(height: 10),
                 pw.Text(
-                  'SKILLS',
+                  'Skills & Strength',
                   style: pw.TextStyle(font: ttfBold, fontSize: 15),
                 ),
                 pw.SizedBox(height: 9),
 
-                // ...skill.map(
-                //   (p) => pw.Padding(
-                //     padding: const pw.EdgeInsets.only(bottom: 4),
-                //     child: pw.Row(
-                //       crossAxisAlignment: pw.CrossAxisAlignment.start,
-                //       children: [
-                //         pw.Text(
-                //           p['subtitle']!,
-                //           style: pw.TextStyle(font: ttf, fontSize: 9),
-                //         ),
-                //       ],
-                //     ),
-                //   ),
-                // ),
-                // pw.Column(
-                //   children: List.generate(
-                //     (skills.length / columnsPerRow).ceil(),
-                //     (rowIndex) {
-                //       final start = rowIndex * columnsPerRow;
-                //       final end = (start + columnsPerRow < skills.length)
-                //           ? start + columnsPerRow
-                //           : skills.length;
-                //       final rowItems = skills.sublist(start, end);
-                //       return pw.Padding(
-                //         padding: const pw.EdgeInsets.only(bottom: 4),
-                //         child: pw.Row(
-                //           crossAxisAlignment: pw.CrossAxisAlignment.start,
-                //           children: rowItems
-                //               .map(
-                //                 (skill) => pw.Expanded(
-                //                   child: pw.Text(
-                //                     skill,
-                //                     style: pw.TextStyle(font: ttf, fontSize: 9),
-                //                   ),
-                //                 ),
-                //               )
-                //               .toList(),
-                //         ),
-                //       );
-                //     },
-                //   ),
-                // ),
                 pw.Column(
                   crossAxisAlignment: pw.CrossAxisAlignment.start,
-                  children: List.generate((skills.length / 3).ceil(), (
-                    rowIndex,
-                  ) {
-                    final start = rowIndex * 3;
-                    final end = ((rowIndex + 1) * 3 < skills.length)
-                        ? (rowIndex + 1) * 3
-                        : skills.length;
-                    final rowItems = skills.sublist(start, end);
+                  children: [
+                    pw.SizedBox(height: 6),
+                    ...List.generate((skills.length / 3).ceil(), (rowIndex) {
+                      final start = rowIndex * 3;
+                      final end = (start + 3 < skills.length)
+                          ? start + 3
+                          : skills.length;
+                      final rowItems = skills.sublist(start, end);
 
-                    return pw.Row(
-                      crossAxisAlignment: pw.CrossAxisAlignment.start,
-                      children: rowItems
-                          .map(
-                            (skill) => pw.Expanded(
-                              child: pw.Padding(
-                                padding: const pw.EdgeInsets.only(
-                                  bottom: 4,
-                                  right: 4,
-                                ),
-                                child: pw.Text(
-                                  '• $skill', // bullet point
-                                  style: pw.TextStyle(font: ttf, fontSize: 10),
-                                ),
+                      return pw.Padding(
+                        padding: const pw.EdgeInsets.only(bottom: 4),
+                        child: pw.Row(
+                          crossAxisAlignment: pw.CrossAxisAlignment.start,
+                          children: rowItems.map((skill) {
+                            return pw.Expanded(
+                              child: pw.Row(
+                                crossAxisAlignment: pw.CrossAxisAlignment.start,
+                                children: [
+                                  pw.Text(
+                                    '• ',
+                                    style: pw.TextStyle(
+                                      font: ttf,
+                                      fontSize: 10,
+                                    ),
+                                  ),
+                                  pw.Expanded(
+                                    child: pw.Text(
+                                      skill.trim(),
+                                      style: pw.TextStyle(
+                                        font: ttf,
+                                        fontSize: 10,
+                                      ),
+                                    ),
+                                  ),
+                                ],
                               ),
-                            ),
-                          )
-                          .toList(),
-                    );
-                  }),
+                            );
+                          }).toList(),
+                        ),
+                      );
+                    }),
+                  ],
                 ),
 
-                pw.SizedBox(height: 10),
+                // pw.SizedBox(height: 10),
                 pw.Divider(height: 2, color: PdfColor.fromHex("#0C2742")),
                 pw.SizedBox(height: 10),
 
@@ -1345,13 +1393,21 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                           style: pw.TextStyle(font: ttfBold, fontSize: 11),
                         ),
                         pw.Text(
-                          ' (${exp['period']})',
+                          ' ${exp['period']}',
                           style: pw.TextStyle(fontSize: 9, font: ttfBold),
                         ),
                         ...((exp['bullets'] as List<String>).map(
-                          (b) => pw.Text(
-                            '• $b',
-                            style: pw.TextStyle(font: ttf, fontSize: 9),
+                          (b) => pw.Row(
+                            children: [
+                              pw.Text(
+                                '•',
+                                style: pw.TextStyle(font: ttf, fontSize: 9),
+                              ),
+                              pw.Text(
+                                ' $b',
+                                style: pw.TextStyle(font: ttf, fontSize: 9),
+                              ),
+                            ],
                           ),
                         )),
                       ],
@@ -1388,13 +1444,21 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                           style: pw.TextStyle(font: ttfBold, fontSize: 11),
                         ),
                         pw.Text(
-                          ' (${exp1['period']})',
+                          ' ${exp1['period']}',
                           style: pw.TextStyle(fontSize: 9, font: ttfBold),
                         ),
                         ...((exp1['bullets'] as List<String>).map(
-                          (b) => pw.Text(
-                            '• $b',
-                            style: pw.TextStyle(font: ttf, fontSize: 9),
+                          (b) => pw.Row(
+                            children: [
+                              pw.Text(
+                                '•',
+                                style: pw.TextStyle(font: ttf, fontSize: 9),
+                              ),
+                              pw.Text(
+                                ' $b',
+                                style: pw.TextStyle(font: ttf, fontSize: 9),
+                              ),
+                            ],
                           ),
                         )),
                       ],
@@ -1420,6 +1484,39 @@ class _Cv4ScreenState extends State<Cv4Screen> {
             child: pw.Column(
               crossAxisAlignment: pw.CrossAxisAlignment.start,
               children: [
+                ...experience3.map(
+                  (exp1) => pw.Padding(
+                    padding: const pw.EdgeInsets.only(bottom: 6),
+                    child: pw.Column(
+                      crossAxisAlignment: pw.CrossAxisAlignment.start,
+                      children: [
+                        pw.Text(
+                          exp1['role']!,
+                          style: pw.TextStyle(font: ttfBold, fontSize: 11),
+                        ),
+                        pw.Text(
+                          ' ${exp1['period']}',
+                          style: pw.TextStyle(fontSize: 9, font: ttfBold),
+                        ),
+                        ...((exp1['bullets'] as List<String>).map(
+                          (b) => pw.Row(
+                            children: [
+                              pw.Text(
+                                '•',
+                                style: pw.TextStyle(font: ttf, fontSize: 9),
+                              ),
+                              pw.Text(
+                                ' $b',
+                                style: pw.TextStyle(font: ttf, fontSize: 9),
+                              ),
+                            ],
+                          ),
+                        )),
+                      ],
+                    ),
+                  ),
+                ),
+
                 pw.SizedBox(height: 10),
                 pw.Divider(height: 2, color: PdfColor.fromHex("#0C2742")),
                 pw.SizedBox(height: 10),
@@ -1520,34 +1617,8 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                     ),
                   ),
                 ),
-                pw.SizedBox(height: 10),
-                pw.Divider(height: 2, color: PdfColor.fromHex("#0C2742")),
-                pw.SizedBox(height: 10),
 
-                pw.Text(
-                  'CORE SKILLS',
-                  style: pw.TextStyle(font: ttfBold, fontSize: 15),
-                ),
                 pw.SizedBox(height: 9),
-
-                ...coreSkill.map(
-                  (p) => pw.Padding(
-                    padding: const pw.EdgeInsets.only(bottom: 4),
-                    child: pw.Column(
-                      crossAxisAlignment: pw.CrossAxisAlignment.start,
-                      children: [
-                        pw.Text(
-                          p['title']!,
-                          style: pw.TextStyle(font: ttfBold, fontSize: 11),
-                        ),
-                        pw.Text(
-                          p['subtitle']!,
-                          style: pw.TextStyle(font: ttf, fontSize: 9),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
               ],
             ),
           ),
@@ -1566,9 +1637,51 @@ class _Cv4ScreenState extends State<Cv4Screen> {
             child: pw.Column(
               crossAxisAlignment: pw.CrossAxisAlignment.start,
               children: [
+                ...projects4.map(
+                  (p) => pw.Padding(
+                    padding: const pw.EdgeInsets.only(bottom: 4),
+                    child: pw.Column(
+                      crossAxisAlignment: pw.CrossAxisAlignment.start,
+                      children: [
+                        pw.Text(
+                          p['title']!,
+                          style: pw.TextStyle(font: ttfBold, fontSize: 11),
+                        ),
+                        pw.Text(
+                          p['subtitle']!,
+                          style: pw.TextStyle(font: ttf, fontSize: 9),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+
                 pw.SizedBox(height: 10),
                 pw.Divider(height: 2, color: PdfColor.fromHex("#0C2742")),
                 pw.SizedBox(height: 10),
+
+                pw.Text(
+                  'CORE SKILLS',
+                  style: pw.TextStyle(font: ttfBold, fontSize: 15),
+                ),
+                ...coreSkill.map(
+                  (p) => pw.Padding(
+                    padding: const pw.EdgeInsets.only(bottom: 4),
+                    child: pw.Column(
+                      crossAxisAlignment: pw.CrossAxisAlignment.start,
+                      children: [
+                        pw.Text(
+                          p['title']!,
+                          style: pw.TextStyle(font: ttfBold, fontSize: 11),
+                        ),
+                        pw.Text(
+                          p['subtitle']!,
+                          style: pw.TextStyle(font: ttf, fontSize: 9),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
               ],
             ),
           ),

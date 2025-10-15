@@ -263,9 +263,9 @@ class Resume1Screen extends StatelessWidget {
                       pw.Row(
                         children: [
                           pw.SizedBox(width: 37),
-                          _pdfHexagonText("Branding"),
+                          _pdfHexagonText("Draphic "),
                           pw.SizedBox(width: 9),
-                          _pdfHexagonText("Illustration"),
+                          _pdfHexagonText("UI/UX"),
                         ],
                       ),
                     ],

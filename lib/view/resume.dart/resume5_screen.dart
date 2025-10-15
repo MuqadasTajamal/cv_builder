@@ -5,8 +5,8 @@ import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
 import 'package:printing/printing.dart';
 
-class Pdf4Screen extends StatelessWidget {
-  Pdf4Screen({super.key});
+class Resume5Screen extends StatelessWidget {
+  Resume5Screen({super.key});
 
   // ================= PDF CODE (as it is) ==================
   Future<Uint8List> _generatePdf() async {
@@ -48,8 +48,8 @@ class Pdf4Screen extends StatelessWidget {
               // Left Panel
               pw.Container(
                 width: 250,
-                height: PdfPageFormat.a4.availableHeight,
-                color: PdfColor.fromHex("#0A91C3"),
+                height: PdfPageFormat.a4.height,
+                color: PdfColors.blue300,
                 child: pw.Column(
                   crossAxisAlignment: pw.CrossAxisAlignment.start,
                   children: [
@@ -155,10 +155,7 @@ class Pdf4Screen extends StatelessWidget {
                         ),
                       ),
                       pw.SizedBox(height: 20),
-                      pw.Container(
-                        height: 2,
-                        color: PdfColor.fromHex("#AAE0F5"),
-                      ),
+                      pw.Container(height: 2, color: PdfColors.blue300),
                       pw.SizedBox(height: 20),
                       sectionTitle("WORK EXPERIENCE"),
                       timelineItem(
@@ -173,10 +170,9 @@ class Pdf4Screen extends StatelessWidget {
                         "2021 - Present",
                         "Lorem ipsum dolor sit amet.",
                       ),
-                      pw.Container(
-                        height: 2,
-                        color: PdfColor.fromHex("#AAE0F5"),
-                      ),
+                      pw.SizedBox(height: 10),
+
+                      pw.Container(height: 2, color: PdfColors.blue300),
                       pw.SizedBox(height: 20),
                       sectionTitle("EDUCATION"),
                       timelineItem(
@@ -184,10 +180,9 @@ class Pdf4Screen extends StatelessWidget {
                         "Web Designing (Texas University)",
                       ),
                       timelineItem("2000 - 2010", "Texas International School"),
-                      pw.Container(
-                        height: 2,
-                        color: PdfColor.fromHex("#AAE0F5"),
-                      ),
+                      pw.SizedBox(height: 10),
+
+                      pw.Container(height: 2, color: PdfColors.blue300),
                       pw.SizedBox(height: 20),
                       sectionTitle("HOBBY"),
                       pw.SizedBox(height: 10),
@@ -197,19 +192,19 @@ class Pdf4Screen extends StatelessWidget {
                           pw.Container(
                             height: 2,
                             width: 20,
-                            color: PdfColors.cyan900,
+                            color: PdfColors.blue300,
                           ),
                           hobbyCircle("Game"),
                           pw.Container(
                             height: 2,
                             width: 20,
-                            color: PdfColors.cyan900,
+                            color: PdfColors.blue300,
                           ),
                           hobbyCircle("Music"),
                           pw.Container(
                             height: 2,
                             width: 20,
-                            color: PdfColors.cyan900,
+                            color: PdfColors.blue300,
                           ),
                           hobbyCircle("Leaves"),
                         ],
@@ -232,52 +227,68 @@ class Pdf4Screen extends StatelessWidget {
     child: pw.Text(
       text,
       style: pw.TextStyle(
-        color: PdfColor.fromHex("#0A91C3"),
+        color: PdfColors.blue300,
         fontWeight: pw.FontWeight.bold,
         fontSize: 16,
       ),
     ),
   );
-
   static pw.Widget timelineItem(String year, String title) {
-    return pw.Padding(
-      padding: const pw.EdgeInsets.symmetric(vertical: 4),
-      child: pw.Row(
-        crossAxisAlignment: pw.CrossAxisAlignment.start,
-        children: [
-          pw.SizedBox(width: 6),
-          pw.Column(
-            crossAxisAlignment: pw.CrossAxisAlignment.start,
+    return pw.Row(
+      crossAxisAlignment: pw.CrossAxisAlignment.start,
+      children: [
+        pw.Container(
+          child: pw.Column(
             children: [
-              pw.Text(
-                year,
-                style: pw.TextStyle(fontSize: 12, color: PdfColors.grey700),
-              ),
-              pw.SizedBox(height: 4),
-              pw.Text(
-                title,
-                style: pw.TextStyle(
-                  fontSize: 12,
-                  fontWeight: pw.FontWeight.bold,
-                  color: PdfColors.grey700,
+              pw.Container(
+                height: 10,
+                width: 10,
+                decoration: const pw.BoxDecoration(
+                  color: PdfColors.blue300,
+                  shape: pw.BoxShape.circle,
                 ),
               ),
-              pw.SizedBox(height: 2),
-              pw.Text(
-                "Lorem ipsum dolor sit amet consectetur adipisicing\n elit. Nostrum, voluptatibus!",
-                style: const pw.TextStyle(fontSize: 9),
+              pw.Container(
+                height: 45,
+                width: 2,
+                decoration: const pw.BoxDecoration(color: PdfColors.blue300),
               ),
-              pw.SizedBox(height: 10),
             ],
           ),
-        ],
-      ),
+        ),
+        pw.SizedBox(width: 8),
+
+        pw.Column(
+          crossAxisAlignment: pw.CrossAxisAlignment.start,
+          children: [
+            pw.Text(
+              year,
+              style: pw.TextStyle(fontSize: 11, color: PdfColors.grey700),
+            ),
+            pw.SizedBox(height: 2),
+            pw.Text(
+              title,
+              style: pw.TextStyle(
+                fontSize: 12,
+                fontWeight: pw.FontWeight.bold,
+                color: PdfColors.grey800,
+              ),
+            ),
+            pw.SizedBox(height: 1),
+            pw.Text(
+              "Lorem ipsum dolor sit amet consectetur adipisicing elit.\n Nostrum, voluptatibus!",
+              style: const pw.TextStyle(fontSize: 9, color: PdfColors.grey600),
+            ),
+          ],
+        ),
+      ],
     );
+    // );
   }
 
   static pw.Widget skillBar(String skill, double value) {
     return pw.Padding(
-      padding: const pw.EdgeInsets.symmetric(vertical: 2),
+      padding: const pw.EdgeInsets.symmetric(vertical: 3),
       child: pw.Column(
         crossAxisAlignment: pw.CrossAxisAlignment.start,
         children: [
@@ -285,12 +296,25 @@ class Pdf4Screen extends StatelessWidget {
             skill,
             style: const pw.TextStyle(color: PdfColors.white, fontSize: 10),
           ),
-          pw.SizedBox(height: 6),
-          pw.LinearProgressIndicator(
-            value: value,
-            backgroundColor: PdfColor.fromInt(0xff05ADE7),
-            valueColor: PdfColors.white,
-            minHeight: 4,
+          pw.SizedBox(height: 4),
+          pw.Row(
+            children: [
+              // progress bar
+              pw.Expanded(
+                child: pw.LinearProgressIndicator(
+                  value: value,
+                  backgroundColor: PdfColor.fromInt(0xff05ADE7),
+                  valueColor: PdfColors.white,
+                  minHeight: 4,
+                ),
+              ),
+              pw.SizedBox(width: 6),
+              // percentage text
+              pw.Text(
+                "${(value * 100).toInt()}%",
+                style: const pw.TextStyle(color: PdfColors.white, fontSize: 10),
+              ),
+            ],
           ),
         ],
       ),
@@ -303,12 +327,12 @@ class Pdf4Screen extends StatelessWidget {
       height: 60,
       alignment: pw.Alignment.center,
       decoration: pw.BoxDecoration(
-        border: pw.Border.all(color: PdfColors.cyan900, width: 2),
+        border: pw.Border.all(color: PdfColors.blue300, width: 2),
         shape: pw.BoxShape.circle,
       ),
       child: pw.Text(
         text,
-        style: const pw.TextStyle(fontSize: 12, color: PdfColors.cyan900),
+        style: const pw.TextStyle(fontSize: 12, color: PdfColors.blue300),
       ),
     );
   }

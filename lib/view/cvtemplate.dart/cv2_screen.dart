@@ -25,16 +25,16 @@ class _Cv2ScreenState extends State<Cv2Screen> {
     "Flutter & Dart  ",
     "Cross-Platform Development",
     "Firebase Suite",
-    " Auth",
+    "Auth",
     "Firestore",
     "Storage",
     "Backend Development ",
     "Node.js",
     "Laravel",
-    " REST",
-    " GraphQL",
+    "REST",
+    "GraphQL",
     "State Management ",
-    " Provider",
+    "Provider",
     "Riverpod",
     "BLoC",
     "DevOps & Deployment ",
@@ -43,11 +43,7 @@ class _Cv2ScreenState extends State<Cv2Screen> {
     "Kubernetes",
   ];
 
-  final List<String> languages = ["Hindi", "English"];
-
-  final String about =
-      'Experienced Flutter and Backend developer with expertise in designing, developing, and maintaining scalable applications. Focused on delivering high-quality mobile and web solutions with clean architecture and efficient APIs.';
-
+  // final List<String> languages = ["Hindi", "English"];
   final List<String> coreSkills = [
     'Flutter Development',
     'Backend (Node.js, Firebase)',
@@ -729,10 +725,12 @@ class _Cv2ScreenState extends State<Cv2Screen> {
 
                           const SizedBox(height: 10),
                           Container(
-                            height: 1,
+                            height: 2,
                             width: double.infinity,
                             color: Color(0xff9C8B85),
                           ),
+                          const SizedBox(height: 10),
+
                           const Text(
                             'EXPERIENCE',
                             style: TextStyle(
@@ -773,6 +771,12 @@ class _Cv2ScreenState extends State<Cv2Screen> {
                             ),
                           ),
                           const SizedBox(height: 12),
+                          Container(
+                            height: 2,
+                            width: double.infinity,
+                            color: Color(0xff9C8B85),
+                          ),
+                          const SizedBox(height: 10),
                           const Text(
                             'PROJECTS',
                             style: TextStyle(

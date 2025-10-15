@@ -14,7 +14,7 @@ class Cv1Screen extends StatelessWidget {
           top: 30,
           left: 30,
           right: 30,
-          bottom: 40,
+          bottom: 30,
         ),
         // <-- yahan MultiPage kar diya
         pageFormat: PdfPageFormat.a4,
@@ -38,16 +38,22 @@ class Cv1Screen extends StatelessWidget {
                   "Senior Flutter Developer (Backend + AI + Deployment)",
                   style: const pw.TextStyle(fontSize: 10),
                 ),
+                pw.SizedBox(height: 2),
+
                 pw.Text(
                   "+92 308 4695012",
                   style: const pw.TextStyle(fontSize: 10),
                 ),
+                pw.SizedBox(height: 2),
+
                 pw.Text(
                   "arhamsarwar786@gmail.com",
                   style: const pw.TextStyle(fontSize: 10),
                 ),
+                pw.SizedBox(height: 2),
+
                 pw.Text(
-                  " Linkedin/arham-sarwar-a1b56b176",
+                  "Linkedin/arham-sarwar-a1b56b176",
                   style: const pw.TextStyle(fontSize: 10),
                 ),
                 pw.SizedBox(height: 20),
@@ -124,7 +130,7 @@ class Cv1Screen extends StatelessWidget {
                 ),
                 _buildJobEntry(
                   title: "Flutter Developer",
-                  location: "TYDIUP LIMITED",
+                  location: "Tydiup limited",
                   date: "April 2024 - Sept 2025",
                   description:
                       "Designed and developed a mobile app to connect customers with on-demand cleaning services across the UK.\nImplemented user-friendly booking, scheduling, and service management features.\nBuilt secure payment and customer profile modules to streamline the service process",
@@ -205,7 +211,7 @@ class Cv1Screen extends StatelessWidget {
                   location: "NubesSIM",
                   date: "",
                   description:
-                      "Developed the Nubes app for online eSIM purchase and global usage.\nImplemented secure transactions, account management, and eSIM activation \n\n\n",
+                      "Developed the Nubes app for online eSIM purchase and global usage.\nImplemented secure transactions, account management, and eSIM activation ",
                 ),
 
                 _buildSectionTitle("CORE SKILLS"),
@@ -297,7 +303,8 @@ class Cv1Screen extends StatelessWidget {
                   title: "Backend Development  ",
                   location: "",
                   date: "",
-                  description: "- Node.js, Laravel, REST, GraphQL, Express.js",
+                  description:
+                      "- Node.js, Laravel, REST, GraphQL, Express.js\n\n\n",
                 ),
                 _buildJobEntry(
                   title: "State Management",
@@ -489,7 +496,7 @@ class Cv1Screen extends StatelessWidget {
                   location: "",
                   date: "Specific Sections",
                   description:
-                      "Discover the ultimate Islamic app for Quran reading, Islamic quotes, and social networking.",
+                      "Discover the ultimate Islamic app for Quran reading, Islamic quotes, and social networking.\n\n",
                 ),
                 _buildJobEntry(
                   title: "ohReady",
@@ -546,7 +553,7 @@ class Cv1Screen extends StatelessWidget {
                   location: "",
                   date: "Complete Functional App",
                   description:
-                      "AirHomeRestaurant is a specialized application catering to a specific restaurant, featuring a dual interface for sellers and buyers, akin to platforms like FoodPanda. It streamlines the process, showcasing a comprehensive list of food items for a seamless dining experience.",
+                      "AirHomeRestaurant is a specialized application catering to a specific restaurant, featuring a dual interface for sellers and buyers, akin to platforms like FoodPanda.",
                 ),
                 _buildJobEntry(
                   title: "IQRA Quran App",
@@ -625,7 +632,6 @@ class Cv1Screen extends StatelessWidget {
                   description:
                       "This app displays and compares fares between Uber, Careem, and Ola cabs,utilizing scraping techniques to showcase real-time pricing information. Built on Flutter, it provides users with a convenient way to make informed choices for their rides based on fare comparisons.",
                 ),
-                pw.SizedBox(height: 10),
                 pw.Text(
                   "Website + Backend",
                   style: pw.TextStyle(fontSize: 14, color: PdfColors.grey500),
@@ -881,7 +887,7 @@ class Cv1Screen extends StatelessWidget {
             location: "NubesSIM",
             date: "",
             description:
-                "Developed the Nubes app for online eSIM purchase and global usage.\nImplemented secure transactions, account management, and eSIM activation \n\n\n",
+                "Developed the Nubes app for online eSIM purchase and global usage.\nImplemented secure transactions, account management, and eSIM activation ",
           ),
 
           const Text(
@@ -1427,9 +1433,9 @@ class Cv1Screen extends StatelessWidget {
                   ),
                 ),
               ),
+              pw.Text(location, style: const pw.TextStyle(fontSize: 12)),
             ],
           ),
-          pw.Text(location, style: const pw.TextStyle(fontSize: 12)),
           pw.Text(date, style: const pw.TextStyle(fontSize: 12)),
           pw.SizedBox(height: 5),
           pw.Text(detail, style: const pw.TextStyle(fontSize: 12)),

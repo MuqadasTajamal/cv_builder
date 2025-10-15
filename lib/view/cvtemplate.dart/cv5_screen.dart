@@ -13,7 +13,13 @@ class Cv5Screen extends StatelessWidget {
     pdf.addPage(
       pw.MultiPage(
         pageFormat: PdfPageFormat.a4,
-        margin: const pw.EdgeInsets.all(30),
+        margin: const pw.EdgeInsets.only(
+          top: 30,
+          left: 30,
+          right: 30,
+          bottom: 40,
+        ),
+        // margin: const pw.EdgeInsets.all(30),
         build: (context) => [
           // Header
           pw.Center(
@@ -40,7 +46,7 @@ class Cv5Screen extends StatelessWidget {
                 ),
                 pw.SizedBox(height: 6),
                 pw.Text(
-                  "+92 308 4695012, arhamsarwar@786gmail.com . Linkedin/arham-sarwar-a1b56b176",
+                  "+92 308 4695012 || arhamsarwar@786gmail.com || Linkedin/arham-sarwar-a1b56b176",
                   style: const pw.TextStyle(fontSize: 10),
                   textAlign: pw.TextAlign.center,
                 ),
@@ -65,42 +71,42 @@ class Cv5Screen extends StatelessWidget {
             location: "SecureHops www.securehops.com",
             date: "Sept 2023- Jan 2025",
             description:
-                "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\n. Implemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
+                "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
           ),
           _buildJobEntry(
             title: "Team Lead (Flutter + Backend) [Promoted]",
             location: "SecureHops | www.securehops.com",
             date: "Jan 2023 - Jan 2025",
             description:
-                "Developed cross-platform mobile apps using Flutter and Firebase.\n Integrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
+                "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
           ),
           _buildJobEntry(
             title: "Senior Flutter Developer + Backend [Promoted]",
             location: "SecureHops | www.securehops.com",
             date: "July 2022 - Jan 2025",
             description:
-                "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\n Implemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
+                "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
           ),
           _buildJobEntry(
             title: "Flutter Developer",
-            location: "TYDIUP LIMITED",
+            location: "Tydiup limited",
             date: "April 2024 - Sept 2025",
             description:
-                "Designed and developed a mobile app to connect customers with on-demand cleaning services across the UK.\n Implemented user-friendly booking, scheduling, and service management features.\n Built secure payment and customer profile modules to streamline the service process",
+                "Designed and developed a mobile app to connect customers with on-demand cleaning services across the UK.\nImplemented user-friendly booking, scheduling, and service management features.\nBuilt secure payment and customer profile modules to streamline the service process",
           ),
           _buildJobEntry(
             title: "Flutter Developer",
             location: "Salamgram.inc",
             date: "AMar 2019-Jan 2025",
             description:
-                "As a Flutter Developer, Contributing to the success of Salamly: Muslim Daily App a comprehensive app for\nMuslimes with 50K + download\nDeveloped features for daily daily prayers, Quran and Islamic tools to enhance user engagement\nPlayed a key role in achieving over 50,000 downloads through optimized performance and user-focused updates\n\n",
+                "As a Flutter Developer, Contributing to the success of Salamly: Muslim Daily App a comprehensive app for\nMuslimes with 50K + download\nDeveloped features for daily daily prayers, Quran and Islamic tools to enhance user engagement\nPlayed a key role in achieving over 50,000 downloads through optimized performance and user-focused updates",
           ),
           _buildJobEntry(
             title: "Flutter Developer",
             location: "Fiverr | Upwork",
             date: "April 2020 - Sept 2022",
             description:
-                "Worked as a Freelance Flutter Developer on Fiverr, Upwork delivering high quality flutter and backend solutions.\n.Completed diverse projects with a focus on mobile apps, APIs, and scalable backend systems\n. Maintained a Strong reputation through timely delivery, attention to detail, and excellent client communication\n.Helped clients achieve their goals with tailored, innovative solutions",
+                "Worked as a Freelance Flutter Developer on Fiverr, Upwork delivering high quality flutter and backend solutions.\nCompleted diverse projects with a focus on mobile apps, APIs, and scalable backend systems\nMaintained a Strong reputation through timely delivery, attention to detail, and excellent client communication\nHelped clients achieve their goals with tailored, innovative solutions",
           ),
 
           _buildJobEntry(
@@ -115,21 +121,22 @@ class Cv5Screen extends StatelessWidget {
             location: "WeTeach",
             date: "Dec 2024 - Present",
             description:
-                "Developed and launched an app with 5K+ downloads and a 12+ content rating.\n. Built a platform enabling users to sign up and earn by sharing their knowledge and skills.\nIntegrated features for learners to hire experts for quick professional guidance.\nDesigned solutions that help users solve problems efficiently and gain the right direction.",
+                "Developed and launched an app with 5K+ downloads and a 12+ content rating.\nBuilt a platform enabling users to sign up and earn by sharing their knowledge and skills.\nIntegrated features for learners to hire experts for quick professional guidance.\nDesigned solutions that help users solve problems efficiently and gain the right direction.",
           ),
+
           _buildJobEntry(
             title: "CTO & Flutter Developer",
             location: "Harry Clark",
             date: "",
             description:
-                "Currently working as a CTO & Senior Flutter Developer for an Islamic App, Wirdbook, with over 10,000 downloads\n. Built and maintained core features using Flutter and APIs, improving load times 70% and boosting user retension\n.Fouced on delivering a spiritually enriching experience with design and innovative features\n.Achieved 10K+ downloads through robust performance, user engagement and continuous updates",
+                "Currently working as a CTO & Senior Flutter Developer for an Islamic App, Wirdbook, with over 10,000 downloads\nBuilt and maintained core features using Flutter and APIs, improving load times 70% and boosting user retension\nFouced on delivering a spiritually enriching experience with design and innovative features\nAchieved 10K+ downloads through robust performance, user engagement and continuous updates",
           ),
           _buildJobEntry(
             title: "CTO & Flutter Developer",
             location: "Griot Connects",
             date: "",
             description:
-                "Developed a mobile app for users to buy and sell eBooks online.\nImplemented secure authentication, payment integration, and digital library management.\nEnabled easy upload, search, and purchase of eBooks with a smooth user experience.\nBuilt a scalable FlutterFlow-based solution to support growing user and content needs.",
+                "Developed a mobile app for users to buy and sell eBooks online.\nImplemented secure authentication, payment integration, and digital library management.\nEnabled easy upload, search, and purchase of eBooks with a smooth user experience.\nBuilt a scalable FlutterFlow-based solution to support growing user and content needs.\n\n\n",
           ),
           _buildJobEntry(
             title: "CTO & Flutter Developer",
@@ -139,11 +146,18 @@ class Cv5Screen extends StatelessWidget {
                 "Led the development of the IQRA Quran App, providing offline access to the Holy Quran.\nDirected the technical strategy and architecture to ensure scalability, security, and smooth user experience.\nFocused on ease of use, designing an intuitive interface for seamless navigation of Surahs and Juz.\nOversaw end-to-end development, ensuring the app met high performance and accessibility standards.",
           ),
           _buildJobEntry(
+            title: "Flutter Developer",
+            location: "Tydiup limited",
+            date: "April 2024 - Sept 2025",
+            description:
+                "Designed and developed a mobile app to connect customers with on-demand cleaning services across the UK.\nImplemented user-friendly booking, scheduling, and service management features.\nBuilt secure payment and customer profile modules to streamline the service process",
+          ),
+          _buildJobEntry(
             title: "CTO & Flutter Developer",
             location: "JoinCircleUp",
             date: "",
             description:
-                " Developed a Flutter mobile app for students to find jobs.\nBuilt Flutter web panels for employers to post jobs and admins to manage features.\n Managed the end-to-end development and deployment of the platform",
+                " Developed a Flutter mobile app for students to find jobs.\nBuilt Flutter web panels for employers to post jobs and admins to manage features.\nManaged the end-to-end development and deployment of the platform",
           ),
           _buildJobEntry(
             title: "Senior Flutter & Backend Developer",
@@ -166,8 +180,17 @@ class Cv5Screen extends StatelessWidget {
             description:
                 "Developed the Nubes app for online eSIM purchase and global usage.\nImplemented secure transactions, account management, and eSIM activation ",
           ),
+          _buildJobEntry(
+            title: "Flutter Developer",
+            location: "Tydiup limited",
+            date: "April 2024 - Sept 2025",
+            description:
+                "Designed and developed a mobile app to connect customers with on-demand cleaning services across the UK.\nImplemented user-friendly booking, scheduling, and service management features.\nBuilt secure payment and customer profile modules to streamline the service process",
+          ),
+          pw.SizedBox(height: 10),
+
           // _buildSectionTitle("CORE SKILLS"),
-          _sectionTitle("CORE SKILLS"),
+          _sectionTitle("CORE SKILLS\n"),
 
           pw.SizedBox(height: 10),
           _buildEduEntry(
@@ -225,7 +248,7 @@ class Cv5Screen extends StatelessWidget {
             date: "",
             detail: "- Jira, Trello, ClickUp, Agile/Scrum",
           ),
-          pw.SizedBox(height: 10),
+          // pw.SizedBox(height: 10),
           _sectionTitle("SKILLS"),
 
           pw.SizedBox(height: 10),
@@ -286,13 +309,6 @@ class Cv5Screen extends StatelessWidget {
             description: "-Jira, Trello, ClickUp, Agile/Scrum",
           ),
           pw.SizedBox(height: 10),
-
-          // _sectionTitle("Skills"),
-          // pw.Bullet(text: "Excellent communication and people skills"),
-          // pw.Bullet(text: "Proficient with applicant tracking systems"),
-          // pw.Bullet(text: "Project management software knowledge"),
-          // pw.Bullet(text: "Team player . Excellent filing skills"),
-          // pw.SizedBox(height: 20),
           _sectionTitle("Education"),
           _buildEduEntry(
             school: "Bachelors in Information Technology",
@@ -317,7 +333,7 @@ class Cv5Screen extends StatelessWidget {
           pw.SizedBox(height: 10),
           pw.Text(
             "Mobile Applications",
-            style: pw.TextStyle(fontSize: 14, color: PdfColors.amber300),
+            style: pw.TextStyle(fontSize: 14, color: PdfColors.grey500),
           ),
           pw.SizedBox(height: 10),
 
@@ -598,7 +614,7 @@ class Cv5Screen extends StatelessWidget {
           pw.SizedBox(height: 10),
           pw.Text(
             "Website + Backend",
-            style: pw.TextStyle(fontSize: 14, color: PdfColors.amber300),
+            style: pw.TextStyle(fontSize: 14, color: PdfColors.grey500),
           ),
           pw.SizedBox(height: 10),
 
@@ -635,7 +651,7 @@ class Cv5Screen extends StatelessWidget {
             location: "",
             date: "",
             description:
-                "A Globe is a unique website where each user interaction results in a dot on a Three.js globe, creating a visual representation. As 1 million unique IP users engage, the globe illuminates, symbolizing the collective impact of giobal interaction.\n\n",
+                "A Globe is a unique website where each user interaction results in a dot on a Three.js globe, creating a visual representation. As 1 million unique IP users engage, the globe illuminates, symbolizing the collective impact of giobal interaction.s",
           ),
           _buildJobEntry(
             title: "Hp Appen",
@@ -748,28 +764,28 @@ class Cv5Screen extends StatelessWidget {
             location: "SecureHops www.securehops.com",
             date: "Sept 2023- Jan 2025",
             description:
-                "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\n. Implemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
+                "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
           ),
           _buildJobEntryUI(
             title: "Team Lead (Flutter + Backend) [Promoted]",
             location: "SecureHops | www.securehops.com",
             date: "Jan 2023 - Jan 2025",
             description:
-                "Developed cross-platform mobile apps using Flutter and Firebase.\n Integrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
+                "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
           ),
           _buildJobEntryUI(
             title: "Senior Flutter Developer + Backend [Promoted]",
             location: "SecureHops | www.securehops.com",
             date: "July 2022 - Jan 2025",
             description:
-                "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\n Implemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
+                "Developed cross-platform mobile apps using Flutter and Firebase.\nIntegrated and developed backend APIs (Node.js, Laravel, GraphQL) for scalable applications.\nImplemented CI/CD pipelines and cloud deployments (AWS/GCP).\nPromoted for delivering high-quality solutions and mentoring junior developers.",
           ),
           _buildJobEntryUI(
             title: "Flutter Developer",
             location: "TYDIUP LIMITED",
             date: "April 2024 - Sept 2025",
             description:
-                "Designed and developed a mobile app to connect customers with on-demand cleaning services across the UK.\n Implemented user-friendly booking, scheduling, and service management features.\n Built secure payment and customer profile modules to streamline the service process",
+                "Designed and developed a mobile app to connect customers with on-demand cleaning services across the UK.\nImplemented user-friendly booking, scheduling, and service management features.\nBuilt secure payment and customer profile modules to streamline the service process",
           ),
           _buildJobEntryUI(
             title: "Flutter Developer",
@@ -783,7 +799,7 @@ class Cv5Screen extends StatelessWidget {
             location: "Fiverr | Upwork",
             date: "April 2020 - Sept 2022",
             description:
-                "Worked as a Freelance Flutter Developer on Fiverr, Upwork delivering high quality flutter and backend solutions.\n.Completed diverse projects with a focus on mobile apps, APIs, and scalable backend systems\n. Maintained a Strong reputation through timely delivery, attention to detail, and excellent client communication\n.Helped clients achieve their goals with tailored, innovative solutions",
+                "Worked as a Freelance Flutter Developer on Fiverr, Upwork delivering high quality flutter and backend solutions.\nCompleted diverse projects with a focus on mobile apps, APIs, and scalable backend systems\nMaintained a Strong reputation through timely delivery, attention to detail, and excellent client communication\nHelped clients achieve their goals with tailored, innovative solutions",
           ),
           _buildJobEntryUI(
             title: "Flutter Developer",
@@ -797,14 +813,14 @@ class Cv5Screen extends StatelessWidget {
             location: "WeTeach",
             date: "Dec 2024 - Present",
             description:
-                "Developed and launched an app with 5K+ downloads and a 12+ content rating.\n. Built a platform enabling users to sign up and earn by sharing their knowledge and skills.\nIntegrated features for learners to hire experts for quick professional guidance.\nDesigned solutions that help users solve problems efficiently and gain the right direction.",
+                "Developed and launched an app with 5K+ downloads and a 12+ content rating.\nBuilt a platform enabling users to sign up and earn by sharing their knowledge and skills.\nIntegrated features for learners to hire experts for quick professional guidance.\nDesigned solutions that help users solve problems efficiently and gain the right direction.",
           ),
           _buildJobEntryUI(
             title: "CTO & Flutter Developer",
             location: "Harry Clark",
             date: "",
             description:
-                "Currently working as a CTO & Senior Flutter Developer for an Islamic App, Wirdbook, with over 10,000 downloads\n. Built and maintained core features using Flutter and APIs, improving load times 70% and boosting user retension\n.Fouced on delivering a spiritually enriching experience with design and innovative features\n.Achieved 10K+ downloads through robust performance, user engagement and continuous updates",
+                "Currently working as a CTO & Senior Flutter Developer for an Islamic App, Wirdbook, with over 10,000 downloads\nBuilt and maintained core features using Flutter and APIs, improving load times 70% and boosting user retension\nFouced on delivering a spiritually enriching experience with design and innovative features\nAchieved 10K+ downloads through robust performance, user engagement and continuous updates",
           ),
           _buildJobEntryUI(
             title: "CTO & Flutter Developer",
@@ -825,7 +841,7 @@ class Cv5Screen extends StatelessWidget {
             location: "JoinCircleUp",
             date: "",
             description:
-                " Developed a Flutter mobile app for students to find jobs.\nBuilt Flutter web panels for employers to post jobs and admins to manage features.\n Managed the end-to-end development and deployment of the platform",
+                " Developed a Flutter mobile app for students to find jobs.\nBuilt Flutter web panels for employers to post jobs and admins to manage features.\nManaged the end-to-end development and deployment of the platform",
           ),
           _buildJobEntryUI(
             title: "Senior Flutter & Backend Developer",
@@ -1369,9 +1385,9 @@ class Cv5Screen extends StatelessWidget {
                   ),
                 ),
               ),
-              pw.Text(location, style: const pw.TextStyle(fontSize: 12)),
             ],
           ),
+          pw.Text(location, style: const pw.TextStyle(fontSize: 12)),
           pw.SizedBox(height: 3),
           pw.Text(date, style: const pw.TextStyle(fontSize: 12)),
           pw.SizedBox(height: 5),
@@ -1435,9 +1451,9 @@ class Cv5Screen extends StatelessWidget {
                   style: const TextStyle(fontWeight: FontWeight.bold),
                 ),
               ),
-              Text(location),
             ],
           ),
+          Text(location),
           Text(date, style: const TextStyle(fontSize: 12)),
           Text(description, style: const TextStyle(fontSize: 12)),
         ],
@@ -1465,9 +1481,9 @@ class Cv5Screen extends StatelessWidget {
                   style: const TextStyle(fontWeight: FontWeight.bold),
                 ),
               ),
-              Text(location),
             ],
           ),
+          Text(location),
           Text(date, style: const TextStyle(fontSize: 12)),
           Text(detail, style: const TextStyle(fontSize: 12)),
         ],
