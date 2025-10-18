@@ -39,7 +39,9 @@ class Resume1Screen extends StatelessWidget {
                               pw.Text(
                                 "JOSHUA LUO",
                                 style: pw.TextStyle(
+                                  font: pw.Font.helveticaBold(),
                                   fontSize: 26,
+                                  // font: pw.Font.courierBold(),
                                   fontWeight: pw.FontWeight.bold,
                                   color: PdfColors.black,
                                 ),
@@ -91,7 +93,7 @@ class Resume1Screen extends StatelessWidget {
                                 ),
                               ),
                               pw.Container(
-                                height: 100,
+                                height: 70,
                                 width: 2,
                                 color: PdfColor.fromHex("#40B9AE"),
                               ),
@@ -104,7 +106,7 @@ class Resume1Screen extends StatelessWidget {
                                 ),
                               ),
                               pw.Container(
-                                height: 100,
+                                height: 70,
                                 width: 2,
                                 color: PdfColor.fromHex("#40B9AE"),
                               ),
@@ -125,36 +127,68 @@ class Resume1Screen extends StatelessWidget {
                           ),
 
                           pw.SizedBox(width: 10),
-
-                          // _buildJobEntry(
-                          //   title: "Freelance Graphic Designer",
-                          //   location: "SecureHops | www.securehops.com",
-                          //   date: "July 2022 - Jan 2025",
-                          //   description:
-                          //       "Creating custom designs for clients worldwide including logos, social media graphics, and branding materials. Delivered projects that improved client engagement and brand visibility.",
-                          // ),
-                          // _buildJobEntry(
-                          //   title: "Previous Company / Internship",
-                          //   location: "SecureHops | www.securehops.com",
-                          //   date: "July 2022 - Jan 2025",
-                          //   description:
-                          //       "Assisted in designing marketing campaigns, brochures, and web graphics. Collaborated with the design team to develop creative solutions for client projects.",
-                          // ),
-                          // _buildJobEntry(
-                          //   title: "Tools & Skills",
-                          //   location: "SecureHops | www.securehops.com",
-                          //   date: "(20XX _20XX) ",
-                          //   description:
-                          //       "Adobe Photoshop, Illustrator, Figma, Canva, After Effects, Branding, UI/UX Design, Typography, Digital Illustratio.",
-                          // ),
                           pw.Flexible(
-                            child: pw.Text(
-                              "Freelance Graphic Designer\n\nCreating custom designs for clients worldwide including logos, social media graphics, and branding materials. Delivered projects that improved client engagement and brand visibility\n\n\nPrevious Company / Internship\n\nAssisted in designing marketing campaigns, brochures, and web graphics. Collaborated with the design team to develop creative solutions for client projects\n\n\nTools & Skills\n\nAdobe Photoshop, Illustrator, Figma, Canva, After Effects, Branding, UI/UX Design, Typography, Digital Illustratio.\n\n\n ",
-                              style: pw.TextStyle(
-                                fontSize: 12,
-                                // fontWeight: pw.FontWeight.bold,
-                                color: PdfColors.black,
-                              ),
+                            child: pw.Column(
+                              crossAxisAlignment: pw.CrossAxisAlignment.start,
+                              mainAxisAlignment: pw.MainAxisAlignment.start,
+                              children: [
+                                pw.Text(
+                                  "Freelance Graphic Designer\n",
+                                  style: pw.TextStyle(
+                                    fontSize: 13,
+                                    font: pw.Font.timesBold(),
+                                    // fontWeight: pw.FontWeight.bold,
+                                    color: PdfColors.black,
+                                  ),
+                                ),
+                                pw.SizedBox(height: 3),
+
+                                pw.Text(
+                                  "Creating custom designs for clients worldwide including logos, social media graphics, and branding materials. Delivered projects that improved client engagement and brand visibility\n\n ",
+                                  style: pw.TextStyle(
+                                    fontSize: 11,
+                                    // fontWeight: pw.FontWeight.bold,
+                                    color: PdfColors.black,
+                                  ),
+                                ),
+                                pw.Text(
+                                  "Previous Company / Internship\n ",
+                                  style: pw.TextStyle(
+                                    font: pw.Font.timesBold(),
+                                    fontSize: 13,
+                                    // fontWeight: pw.FontWeight.bold,
+                                    color: PdfColors.black,
+                                  ),
+                                ),
+                                pw.SizedBox(height: 3),
+                                pw.Text(
+                                  "Assisted in designing marketing campaigns, brochures, and web graphics. Collaborated with the design team to develop creative solutions for client projects\n\n",
+                                  style: pw.TextStyle(
+                                    fontSize: 11,
+                                    // fontWeight: pw.FontWeight.bold,
+                                    color: PdfColors.black,
+                                  ),
+                                ),
+                                pw.Text(
+                                  "Tools & Skills ",
+                                  style: pw.TextStyle(
+                                    font: pw.Font.timesBold(),
+                                    fontSize: 13,
+                                    // fontWeight: pw.FontWeight.bold,
+                                    color: PdfColors.black,
+                                  ),
+                                ),
+                                pw.SizedBox(height: 3),
+
+                                pw.Text(
+                                  "Adobe Photoshop, Illustrator, Figma, Canva, After Effects, Branding, UI/UX Design, Typography, Digital Illustratio.\n\n\n ",
+                                  style: pw.TextStyle(
+                                    fontSize: 11,
+                                    // fontWeight: pw.FontWeight.bold,
+                                    color: PdfColors.black,
+                                  ),
+                                ),
+                              ],
                             ),
                           ),
                         ],
@@ -296,9 +330,10 @@ class Resume1Screen extends StatelessWidget {
           pw.Text(
             title,
             style: pw.TextStyle(
+              // font: pw.Font.courierBold(),
               fontSize: 16,
               // fontWeight: pw.FontWeight.bold,
-              font: pw.Font.helvetica(),
+              font: pw.Font.helveticaBold(),
               color: dark ? PdfColors.black : PdfColors.black,
             ),
           ),

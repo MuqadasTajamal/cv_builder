@@ -29,7 +29,7 @@ class Cv1Screen extends StatelessWidget {
                   "ARHAM SARWAR",
                   style: pw.TextStyle(
                     fontSize: 35,
-                    font: pw.Font.timesBold(),
+                    font: pw.Font.courierBold(),
                     fontWeight: pw.FontWeight.bold,
                   ),
                 ),
@@ -354,7 +354,7 @@ class Cv1Screen extends StatelessWidget {
                 pw.SizedBox(height: 10),
                 pw.Text(
                   "Mobile Applications",
-                  style: pw.TextStyle(fontSize: 14, color: PdfColors.grey600),
+                  style: pw.TextStyle(fontSize: 14, color: PdfColors.grey800),
                 ),
                 pw.SizedBox(height: 10),
 
@@ -634,7 +634,7 @@ class Cv1Screen extends StatelessWidget {
                 ),
                 pw.Text(
                   "Website + Backend",
-                  style: pw.TextStyle(fontSize: 14, color: PdfColors.grey500),
+                  style: pw.TextStyle(fontSize: 14, color: PdfColors.grey800),
                 ),
                 pw.SizedBox(height: 10),
 
@@ -1365,7 +1365,8 @@ class Cv1Screen extends StatelessWidget {
         title,
         style: pw.TextStyle(
           fontSize: 16,
-          // font: pw.Font.courierBold(),
+          fontWeight: pw.FontWeight.bold,
+          font: pw.Font.courierBoldOblique(),
           color: PdfColors.black,
         ),
       ),
@@ -1390,6 +1391,7 @@ class Cv1Screen extends StatelessWidget {
                 child: pw.Text(
                   title,
                   style: pw.TextStyle(
+                    font: pw.Font.helveticaBoldOblique(),
                     fontWeight: pw.FontWeight.bold,
                     color: PdfColors.black,
                   ),
@@ -1401,9 +1403,6 @@ class Cv1Screen extends StatelessWidget {
           pw.SizedBox(height: 3),
           pw.Text(date, style: const pw.TextStyle(fontSize: 12)),
           pw.SizedBox(height: 5),
-          pw.Row(children: [
-            ],
-          ),
           pw.Text(description, style: const pw.TextStyle(fontSize: 12)),
         ],
       ),
@@ -1428,6 +1427,7 @@ class Cv1Screen extends StatelessWidget {
                 child: pw.Text(
                   school,
                   style: pw.TextStyle(
+                    font: pw.Font.times(),
                     fontWeight: pw.FontWeight.bold,
                     color: PdfColors.black,
                   ),

@@ -83,6 +83,9 @@ flutter:
     - family: Roboto
       fonts:
         - asset: fonts/roboto.ttf
+    - family: Noto
+      fonts:
+        - asset: fonts/noto.ttf
   #       - asset: fonts/Schyler-Italic.ttf
   #         style: italic
   #   - family: Trajan Pro

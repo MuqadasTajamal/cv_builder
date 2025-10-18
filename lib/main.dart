@@ -1,3 +1,4 @@
+import 'package:cv_builder/cvz3_screen.dart';
 import 'package:cv_builder/view/cvtemplate.dart/cv1_screen.dart';
 import 'package:cv_builder/view/cvtemplate.dart/cv2_screen.dart';
 import 'package:cv_builder/view/cvtemplate.dart/cv3_screen.dart';
@@ -5,9 +6,7 @@ import 'package:cv_builder/view/cvtemplate.dart/cv4_screen.dart';
 import 'package:cv_builder/view/cvtemplate.dart/cv5_screen.dart';
 import 'package:cv_builder/view/resume.dart/resume1_screen.dart';
 import 'package:cv_builder/view/resume.dart/resume2_screen.dart';
-import 'package:cv_builder/view/resume.dart/resume3_screen.dart';
 import 'package:cv_builder/view/resume.dart/resume4_screen.dart';
-import 'package:cv_builder/view/resume.dart/resume5_screen.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -24,7 +23,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         // fontFamily: "fonts/Roboto.ttf"
       ),
-      home: Cv3Screen(),
+      home: Cvz3Screen(),
     );
   }
 }

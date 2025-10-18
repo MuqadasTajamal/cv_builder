@@ -201,6 +201,7 @@ class Cv3Screen extends StatelessWidget {
                     pw.Text(
                       "ARHAM SARWAR",
                       style: pw.TextStyle(
+                        font: pw.Font.timesBold(),
                         fontSize: 26,
                         fontWeight: pw.FontWeight.bold,
                       ),
@@ -531,26 +532,15 @@ class Cv3Screen extends StatelessWidget {
               description: "-Git, GitHub, GitLab, Bitbucket",
             ),
 
-            pw.SizedBox(height: 10),
-            pw.Container(
-              height: 2.5,
-              width: 150,
-              color: PdfColor.fromHex("#A2383F"),
-            ),
             pw.Divider(height: 2, color: PdfColor.fromHex("#A2383F")),
-            pw.Container(
-              height: 2.5,
-              width: 150,
-              color: PdfColor.fromHex("#A2383F"),
-            ),
-            pw.SizedBox(height: 6),
+
             _buildJobEntry(
               title: "PROJECT",
               subtitle: "Sendsorta",
               location: "",
               date: "Complete Functional App",
               description:
-                  "SENDSORTA is a dedicated parent-carer app that providespersonalized guidance, 24/7 support, and expert-ledresources for raising children with special needs.",
+                  "SENDSORTA is a dedicated parent-carer app that providespersonalized guidance, 24/7 support, and expert-ledresources for raising children with special needs.\n\n\n\n\n",
             ),
             _buildJobEntry(
               title: "",
@@ -715,15 +705,6 @@ class Cv3Screen extends StatelessWidget {
                   "Bargain Exchange is your ultimate platform for buying and selling, offering a diverse range of categories from electronics to fashion and collectibles\n\n\n\n\n",
             ),
 
-            // _buildJobEntry(
-            //   title: "",
-
-            //   subtitle: "ohReady",
-            //   location: "",
-            //   date: "Complete Functional App",
-            //   description:
-            //       "With Oh Ready you can order food from your mobile phone in your town. OhReady will delivery your food at your door step",
-            // ),
             _buildJobEntry(
               title: "",
 
@@ -832,6 +813,7 @@ class Cv3Screen extends StatelessWidget {
                     fontSize: 16,
                     fontWeight: pw.FontWeight.bold,
                     color: PdfColors.black,
+                    font: pw.Font.timesBold(),
 
                     // color: PdfColor.fromHex("#A2383F"),
                   ),
@@ -875,6 +857,7 @@ class Cv3Screen extends StatelessWidget {
                   style: pw.TextStyle(
                     fontSize: 16,
                     fontWeight: pw.FontWeight.bold,
+                    font: pw.Font.timesBold(),
                     color: PdfColors.black,
 
                     // color: PdfColor.fromHex("#A2383F"),
@@ -892,6 +875,8 @@ class Cv3Screen extends StatelessWidget {
                         fontSize: 14,
                         fontWeight: pw.FontWeight.bold,
                         color: PdfColors.black,
+                        font: pw.Font.timesBold(),
+
                         // color: PdfColor.fromHex("#A2383F"),
                       ),
                     ),

@@ -31,6 +31,7 @@ class Resume2Screen extends StatelessWidget {
                     child: pw.Text(
                       "Janna Gardner",
                       style: pw.TextStyle(
+                        font: pw.Font.timesBold(),
                         fontSize: 24,
                         fontWeight: pw.FontWeight.bold,
                         color: PdfColors.black,
@@ -113,6 +114,7 @@ class Resume2Screen extends StatelessWidget {
         style: pw.TextStyle(
           fontSize: 16,
           letterSpacing: 2,
+          font: pw.Font.helveticaBold(),
           fontWeight: pw.FontWeight.bold,
           color: PdfColors.black,
         ),
@@ -134,11 +136,17 @@ class Resume2Screen extends StatelessWidget {
         children: [
           pw.Text(
             "$title _ $company",
-            style: pw.TextStyle(fontWeight: pw.FontWeight.bold),
+            style: pw.TextStyle(
+              fontWeight: pw.FontWeight.bold,
+              font: pw.Font.courierBold(),
+            ),
           ),
           pw.SizedBox(height: 3),
 
-          pw.Text("$location . $date", style: const pw.TextStyle(fontSize: 10)),
+          pw.Text(
+            "$location . $date",
+            style: pw.TextStyle(fontSize: 10, font: pw.Font.helvetica()),
+          ),
           pw.Text(description, style: const pw.TextStyle(fontSize: 12)),
         ],
       ),

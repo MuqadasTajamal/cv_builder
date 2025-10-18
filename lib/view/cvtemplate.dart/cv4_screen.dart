@@ -120,7 +120,6 @@ class _Cv4ScreenState extends State<Cv4Screen> {
 
       'period': 'April 2020 - Sept 2022',
       'bullets': [
-        'Worked as a Freelance Flutter Developer delivering high-quality Flutter and backend solutions.',
         'Completed strong projects with smooth delivery and stable client satisfaction.',
         'Maintained a strong reputation with clean communication and technical delivery.',
       ],
@@ -131,7 +130,6 @@ class _Cv4ScreenState extends State<Cv4Screen> {
       'bullets': [
         'Developed a responsive digital marketplace for online stores.',
         'Integrated Firebase backend and real-time database.',
-        'Improved app performance by 40% using state management and caching.',
       ],
     },
     {
@@ -139,7 +137,6 @@ class _Cv4ScreenState extends State<Cv4Screen> {
       'period': 'Present',
       'bullets': [
         'Developed a Flutter mobile app for students to find jobs.',
-        'Built Flutter web and admin panels for employers to post jobs and manage features.',
         'Managed end-to-end deployment and platform scalability.',
       ],
     },
@@ -896,10 +893,10 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                 ),
 
                 Padding(
-                  padding: const EdgeInsets.all(16),
+                  padding: const EdgeInsets.all(14),
                   child: SingleChildScrollView(
                     child: Container(
-                      padding: EdgeInsets.only(top: 40, left: 30, right: 30),
+                      padding: EdgeInsets.only(top: 40, left: 30, right: 20),
                       margin: EdgeInsets.all(20),
                       color: Color(0xff0D2742),
                       // height: 800,
@@ -970,43 +967,43 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                             "Things Right | 2015\n\nAward for Excellence",
                             style: TextStyle(color: Colors.white, fontSize: 9),
                           ),
-                          SizedBox(height: 16),
-                          Divider(color: Colors.white, thickness: 2),
-                          SizedBox(height: 6),
-                          Text(
-                            "Portfolio",
-                            style: TextStyle(
-                              fontWeight: FontWeight.bold,
-                              color: Colors.white,
-                            ),
-                          ),
-                          SizedBox(height: 6),
-                          Text(
-                            "www.myportfolio.com",
-                            style: TextStyle(color: Colors.white, fontSize: 9),
-                          ),
+                          // SizedBox(height: 16),
+                          // Divider(color: Colors.white, thickness: 2),
+                          // SizedBox(height: 6),
+                          // Text(
+                          //   "Portfolio",
+                          //   style: TextStyle(
+                          //     fontWeight: FontWeight.bold,
+                          //     color: Colors.white,
+                          //   ),
+                          // ),
+                          // SizedBox(height: 6),
+                          // Text(
+                          //   "www.myportfolio.com",
+                          //   style: TextStyle(color: Colors.white, fontSize: 9),
+                          // ),
 
-                          SizedBox(height: 10),
-                          Divider(color: Colors.white, thickness: 2),
-                          SizedBox(height: 16),
+                          // SizedBox(height: 10),
+                          // Divider(color: Colors.white, thickness: 2),
+                          // SizedBox(height: 16),
 
-                          Text(
-                            "Languages",
-                            style: TextStyle(
-                              fontWeight: FontWeight.bold,
-                              color: Colors.white,
-                            ),
-                          ),
-                          SizedBox(height: 5),
-                          for (var l in languages1)
-                            Text(
-                              ". $l",
-                              style: TextStyle(
-                                color: Colors.white,
-                                fontSize: 10,
-                              ),
-                            ),
-                          SizedBox(height: 30),
+                          // Text(
+                          //   "Languages",
+                          //   style: TextStyle(
+                          //     fontWeight: FontWeight.bold,
+                          //     color: Colors.white,
+                          //   ),
+                          // ),
+                          // SizedBox(height: 5),
+                          // for (var l in languages1)
+                          //   Text(
+                          //     ". $l",
+                          //     style: TextStyle(
+                          //       color: Colors.white,
+                          //       fontSize: 10,
+                          //     ),
+                          //   ),
+                          // SizedBox(height: 30),
                         ],
                       ),
                     ),
@@ -1042,6 +1039,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
     final pw.Font ttfBold = await PdfGoogleFonts.openSansBold();
 
     // ---- SIDEBAR ----
+
     pw.Widget buildSidebar({bool includeInfo = false}) {
       return pw.Container(
         padding: pw.EdgeInsets.only(top: 40, left: 20, right: 20),
@@ -1055,7 +1053,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                     "Contact Info",
                     style: pw.TextStyle(
                       fontSize: 15,
-
+                      font: pw.Font.timesBold(),
                       fontWeight: pw.FontWeight.bold,
                       color: PdfColors.white,
                     ),
@@ -1092,74 +1090,96 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                   pw.Text(
                     'EDUCATION',
                     style: pw.TextStyle(
-                      font: ttfBold,
+                      font: pw.Font.timesBold(),
                       fontSize: 15,
                       color: PdfColors.white,
                     ),
                   ),
                   pw.SizedBox(height: 6),
-                  ...education.map(
-                    (edu) => pw.Padding(
-                      padding: const pw.EdgeInsets.only(bottom: 6),
-                      child: pw.Column(
-                        crossAxisAlignment: pw.CrossAxisAlignment.start,
-                        children: [
-                          pw.Text(
-                            '${edu['degree']}',
-                            style: pw.TextStyle(
-                              fontSize: 9,
-                              font: ttfBold,
-                              color: PdfColors.white,
+
+                  // 🔹 Added padding around education section
+                  pw.Padding(
+                    padding: pw.EdgeInsets.symmetric(horizontal: 5),
+                    child: pw.Column(
+                      crossAxisAlignment: pw.CrossAxisAlignment.start,
+                      children: [
+                        ...education.map(
+                          (edu) => pw.Padding(
+                            padding: const pw.EdgeInsets.only(
+                              bottom: 6,
+                              right: 0,
                             ),
-                          ),
-                          pw.Text(
-                            '${edu['institution']}',
-                            style: pw.TextStyle(
-                              fontSize: 9,
-                              font: ttfBold,
-                              color: PdfColors.white,
-                            ),
-                          ),
-                          pw.Text(
-                            '${edu['period']}',
-                            style: pw.TextStyle(
-                              fontSize: 9,
-                              font: ttf,
-                              color: PdfColors.white,
-                            ),
-                          ),
-                          ...((edu['details'] as List<String>).map(
-                            (b) => pw.Row(
+                            child: pw.Column(
+                              crossAxisAlignment: pw.CrossAxisAlignment.start,
                               children: [
                                 pw.Text(
-                                  '•',
+                                  '${edu['degree']}',
                                   style: pw.TextStyle(
-                                    font: ttf,
                                     fontSize: 9,
+                                    font: ttfBold,
                                     color: PdfColors.white,
                                   ),
                                 ),
                                 pw.Text(
-                                  '$b',
+                                  '${edu['institution']}',
                                   style: pw.TextStyle(
-                                    font: ttf,
                                     fontSize: 9,
+                                    font: ttfBold,
                                     color: PdfColors.white,
                                   ),
                                 ),
+                                pw.Text(
+                                  '${edu['period']}',
+                                  style: pw.TextStyle(
+                                    fontSize: 9,
+                                    font: ttf,
+                                    color: PdfColors.white,
+                                  ),
+                                ),
+                                ...((edu['details'] as List<String>).map(
+                                  (b) => pw.Padding(
+                                    padding: pw.EdgeInsets.only(right: 14),
+                                    child: pw.Row(
+                                      mainAxisAlignment:
+                                          pw.MainAxisAlignment.start,
+                                      children: [
+                                        pw.Text(
+                                          '• ',
+                                          style: pw.TextStyle(
+                                            font: ttf,
+                                            fontSize: 9,
+                                            color: PdfColors.white,
+                                          ),
+                                        ),
+                                        pw.Expanded(
+                                          child: pw.Text(
+                                            '$b',
+                                            style: pw.TextStyle(
+                                              font: ttf,
+                                              fontSize: 9,
+                                              color: PdfColors.white,
+                                            ),
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                )),
                               ],
                             ),
-                          )),
-                        ],
-                      ),
+                          ),
+                        ),
+                      ],
                     ),
                   ),
+
                   pw.SizedBox(height: 10),
                   pw.Divider(height: 2, color: PdfColors.white),
                   pw.SizedBox(height: 10),
                   pw.Text(
                     "Certifications",
                     style: pw.TextStyle(
+                      font: pw.Font.timesBold(),
                       fontWeight: pw.FontWeight.bold,
                       color: PdfColors.white,
                     ),
@@ -1180,6 +1200,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                   pw.Text(
                     "Awards",
                     style: pw.TextStyle(
+                      font: pw.Font.timesBold(),
                       fontWeight: pw.FontWeight.bold,
                       color: PdfColors.white,
                     ),
@@ -1195,6 +1216,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                   pw.Text(
                     "Portfolio",
                     style: pw.TextStyle(
+                      font: pw.Font.timesBold(),
                       fontWeight: pw.FontWeight.bold,
                       color: PdfColors.white,
                     ),
@@ -1210,6 +1232,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                   pw.Text(
                     "Languages",
                     style: pw.TextStyle(
+                      font: pw.Font.timesBold(),
                       fontWeight: pw.FontWeight.bold,
                       color: PdfColors.white,
                     ),
@@ -1225,6 +1248,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                   pw.Text(
                     "Hobbies",
                     style: pw.TextStyle(
+                      font: pw.Font.timesBold(),
                       fontWeight: pw.FontWeight.bold,
                       color: PdfColors.white,
                     ),
@@ -1290,7 +1314,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                         pw.Text(
                           nameLine1,
                           style: pw.TextStyle(
-                            font: ttfBold,
+                            font: pw.Font.timesBold(),
                             fontSize: 30,
                             color: PdfColors.black,
                           ),
@@ -1312,7 +1336,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                 pw.Text(
                   summary,
                   style: pw.TextStyle(
-                    font: ttfBold,
+                    font: pw.Font.times(),
                     fontSize: 10,
                     color: PdfColors.black,
                   ),
@@ -1322,8 +1346,8 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                 pw.Divider(height: 2, color: PdfColor.fromHex("#0C2742")),
                 pw.SizedBox(height: 10),
                 pw.Text(
-                  'Skills & Strength',
-                  style: pw.TextStyle(font: ttfBold, fontSize: 15),
+                  'SkILLS & STRENGHT',
+                  style: pw.TextStyle(font: pw.Font.timesBold(), fontSize: 15),
                 ),
                 pw.SizedBox(height: 9),
 
@@ -1358,7 +1382,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                                     child: pw.Text(
                                       skill.trim(),
                                       style: pw.TextStyle(
-                                        font: ttf,
+                                        font: pw.Font.times(),
                                         fontSize: 10,
                                       ),
                                     ),
@@ -1379,7 +1403,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
 
                 pw.Text(
                   'EXPERIENCE',
-                  style: pw.TextStyle(font: ttfBold, fontSize: 15),
+                  style: pw.TextStyle(font: pw.Font.timesBold(), fontSize: 15),
                 ),
                 pw.SizedBox(height: 6),
                 ...experience.map(
@@ -1390,12 +1414,18 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                       children: [
                         pw.Text(
                           exp['role']!,
-                          style: pw.TextStyle(font: ttfBold, fontSize: 11),
+                          style: pw.TextStyle(
+                            font: pw.Font.timesBold(),
+                            fontSize: 11,
+                          ),
                         ),
+                        pw.SizedBox(height: 3),
+
                         pw.Text(
                           ' ${exp['period']}',
                           style: pw.TextStyle(fontSize: 9, font: ttfBold),
                         ),
+
                         ...((exp['bullets'] as List<String>).map(
                           (b) => pw.Row(
                             children: [
@@ -1441,12 +1471,19 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                       children: [
                         pw.Text(
                           exp1['role']!,
-                          style: pw.TextStyle(font: ttfBold, fontSize: 11),
+                          style: pw.TextStyle(
+                            font: pw.Font.timesBold(),
+                            fontSize: 11,
+                          ),
                         ),
+                        pw.SizedBox(height: 3),
+
                         pw.Text(
                           ' ${exp1['period']}',
                           style: pw.TextStyle(fontSize: 9, font: ttfBold),
                         ),
+                        pw.SizedBox(height: 3),
+
                         ...((exp1['bullets'] as List<String>).map(
                           (b) => pw.Row(
                             children: [
@@ -1492,12 +1529,19 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                       children: [
                         pw.Text(
                           exp1['role']!,
-                          style: pw.TextStyle(font: ttfBold, fontSize: 11),
+                          style: pw.TextStyle(
+                            font: pw.Font.timesBold(),
+                            fontSize: 11,
+                          ),
                         ),
+                        pw.SizedBox(height: 3),
+
                         pw.Text(
                           ' ${exp1['period']}',
                           style: pw.TextStyle(fontSize: 9, font: ttfBold),
                         ),
+                        pw.SizedBox(height: 3),
+
                         ...((exp1['bullets'] as List<String>).map(
                           (b) => pw.Row(
                             children: [
@@ -1522,7 +1566,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                 pw.SizedBox(height: 10),
                 pw.Text(
                   'PROJECTS',
-                  style: pw.TextStyle(font: ttfBold, fontSize: 15),
+                  style: pw.TextStyle(font: pw.Font.timesBold(), fontSize: 15),
                 ),
                 pw.SizedBox(height: 6),
                 ...projects.map(
@@ -1533,8 +1577,12 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                       children: [
                         pw.Text(
                           p['title']!,
-                          style: pw.TextStyle(font: ttfBold, fontSize: 11),
+                          style: pw.TextStyle(
+                            font: pw.Font.timesBold(),
+                            fontSize: 11,
+                          ),
                         ),
+                        pw.SizedBox(height: 3),
                         pw.Text(
                           p['subtitle']!,
                           style: pw.TextStyle(font: ttf, fontSize: 9),
@@ -1570,8 +1618,13 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                       children: [
                         pw.Text(
                           p['title']!,
-                          style: pw.TextStyle(font: ttfBold, fontSize: 11),
+                          style: pw.TextStyle(
+                            font: pw.Font.timesBold(),
+                            fontSize: 11,
+                          ),
                         ),
+                        pw.SizedBox(height: 3),
+
                         pw.Text(
                           p['subtitle']!,
                           style: pw.TextStyle(font: ttf, fontSize: 9),
@@ -1607,8 +1660,13 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                       children: [
                         pw.Text(
                           p['title']!,
-                          style: pw.TextStyle(font: ttfBold, fontSize: 11),
+                          style: pw.TextStyle(
+                            font: pw.Font.timesBold(),
+                            fontSize: 11,
+                          ),
                         ),
+                        pw.SizedBox(height: 3),
+
                         pw.Text(
                           p['subtitle']!,
                           style: pw.TextStyle(font: ttf, fontSize: 9),
@@ -1645,8 +1703,13 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                       children: [
                         pw.Text(
                           p['title']!,
-                          style: pw.TextStyle(font: ttfBold, fontSize: 11),
+                          style: pw.TextStyle(
+                            font: pw.Font.timesBold(),
+                            fontSize: 11,
+                          ),
                         ),
+                        pw.SizedBox(height: 3),
+
                         pw.Text(
                           p['subtitle']!,
                           style: pw.TextStyle(font: ttf, fontSize: 9),
@@ -1662,7 +1725,7 @@ class _Cv4ScreenState extends State<Cv4Screen> {
 
                 pw.Text(
                   'CORE SKILLS',
-                  style: pw.TextStyle(font: ttfBold, fontSize: 15),
+                  style: pw.TextStyle(font: pw.Font.timesBold(), fontSize: 15),
                 ),
                 ...coreSkill.map(
                   (p) => pw.Padding(
@@ -1672,8 +1735,13 @@ class _Cv4ScreenState extends State<Cv4Screen> {
                       children: [
                         pw.Text(
                           p['title']!,
-                          style: pw.TextStyle(font: ttfBold, fontSize: 11),
+                          style: pw.TextStyle(
+                            font: pw.Font.timesBold(),
+                            fontSize: 11,
+                          ),
                         ),
+                        pw.SizedBox(height: 3),
+
                         pw.Text(
                           p['subtitle']!,
                           style: pw.TextStyle(font: ttf, fontSize: 9),

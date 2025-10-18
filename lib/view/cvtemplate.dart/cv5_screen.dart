@@ -38,6 +38,7 @@ class Cv5Screen extends StatelessWidget {
                       "ARHAM SARWAR",
                       style: pw.TextStyle(
                         fontSize: 24,
+                        font: pw.Font.courierBold(),
                         fontWeight: pw.FontWeight.bold,
                         color: PdfColors.black,
                       ),
@@ -681,6 +682,7 @@ class Cv5Screen extends StatelessWidget {
       child: pw.Text(
         title,
         style: pw.TextStyle(
+          font: pw.Font.courierBold(),
           fontSize: 16,
           letterSpacing: 2,
           fontWeight: pw.FontWeight.bold,
@@ -1380,6 +1382,7 @@ class Cv5Screen extends StatelessWidget {
                 child: pw.Text(
                   title,
                   style: pw.TextStyle(
+                    font: pw.Font.timesBold(),
                     fontWeight: pw.FontWeight.bold,
                     color: PdfColors.black,
                   ),

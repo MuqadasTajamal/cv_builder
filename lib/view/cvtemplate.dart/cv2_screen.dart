@@ -904,6 +904,8 @@ class _Cv2ScreenState extends State<Cv2Screen> {
                     pw.Text(
                       "SUMMARY",
                       style: pw.TextStyle(
+                        font: pw.Font.courierBoldOblique(),
+
                         color: PdfColors.white,
                         fontWeight: pw.FontWeight.bold,
                         fontSize: 14,
@@ -919,6 +921,7 @@ class _Cv2ScreenState extends State<Cv2Screen> {
                     pw.Text(
                       "QUALIFICATIONS",
                       style: pw.TextStyle(
+                        font: pw.Font.courierBoldOblique(),
                         color: PdfColors.white,
                         fontWeight: pw.FontWeight.bold,
                         fontSize: 14,
@@ -952,6 +955,7 @@ class _Cv2ScreenState extends State<Cv2Screen> {
                     pw.Text(
                       "LANGUAGES",
                       style: pw.TextStyle(
+                        font: pw.Font.courierBoldOblique(),
                         color: PdfColors.white,
                         fontWeight: pw.FontWeight.bold,
                         fontSize: 14,
@@ -1003,7 +1007,7 @@ class _Cv2ScreenState extends State<Cv2Screen> {
             child: pw.Column(
               crossAxisAlignment: pw.CrossAxisAlignment.start,
               children: [
-                pw.SizedBox(height: 20),
+                pw.SizedBox(height: 15),
                 pw.Text(
                   nameLine1,
                   style: pw.TextStyle(
@@ -1018,11 +1022,15 @@ class _Cv2ScreenState extends State<Cv2Screen> {
                   width: double.infinity,
                   color: PdfColor.fromHex("#9C8B85"),
                 ),
-                pw.SizedBox(height: 10),
+                pw.SizedBox(height: 7),
 
                 pw.Text(
                   'EDUCATION',
-                  style: pw.TextStyle(font: ttfBold, fontSize: 15),
+                  style: pw.TextStyle(
+                    // font: ttfBold,
+                    font: pw.Font.courierBoldOblique(),
+                    fontSize: 19,
+                  ),
                 ),
                 pw.SizedBox(height: 6),
                 ...education.map(
@@ -1033,11 +1041,18 @@ class _Cv2ScreenState extends State<Cv2Screen> {
                       children: [
                         pw.Text(
                           '${edu['degree']}',
-                          style: pw.TextStyle(fontSize: 9, font: ttfBold),
+                          style: pw.TextStyle(
+                            fontSize: 9,
+                            // font: pw.Font.hselvetica(),
+                            // fontSize: 19,
+                          ),
                         ),
                         pw.Text(
                           '${edu['institution']}',
-                          style: pw.TextStyle(fontSize: 9, font: ttfBold),
+                          style: pw.TextStyle(
+                            fontSize: 9,
+                            // font: pw.Font.helveticaBoldOblique(),
+                          ),
                         ),
                         pw.Text(
                           '${edu['period']}',
@@ -1052,7 +1067,10 @@ class _Cv2ScreenState extends State<Cv2Screen> {
                               ),
                               pw.Text(
                                 '$b',
-                                style: pw.TextStyle(font: ttf, fontSize: 9),
+                                style: pw.TextStyle(
+                                  font: pw.Font.timesBold(),
+                                  fontSize: 9,
+                                ),
                               ),
                             ],
                           ),
@@ -1063,10 +1081,13 @@ class _Cv2ScreenState extends State<Cv2Screen> {
                 ),
                 pw.SizedBox(height: 10),
                 pw.Divider(height: 2, color: PdfColor.fromHex("#9C8B85")),
-                pw.SizedBox(height: 10),
+                pw.SizedBox(height: 7),
                 pw.Text(
                   'EXPERIENCE',
-                  style: pw.TextStyle(font: ttfBold, fontSize: 15),
+                  style: pw.TextStyle(
+                    font: pw.Font.courierBoldOblique(),
+                    fontSize: 19,
+                  ),
                 ),
                 pw.SizedBox(height: 6),
                 ...experience.map(
@@ -1169,7 +1190,10 @@ class _Cv2ScreenState extends State<Cv2Screen> {
 
                 pw.Text(
                   'PROJECTS',
-                  style: pw.TextStyle(font: ttfBold, fontSize: 15),
+                  style: pw.TextStyle(
+                    font: pw.Font.courierBoldOblique(),
+                    fontSize: 19,
+                  ),
                 ),
                 pw.SizedBox(height: 6),
                 ...projects.map(

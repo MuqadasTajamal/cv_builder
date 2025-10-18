@@ -68,6 +68,7 @@ class Resume5Screen extends StatelessWidget {
                             "STEPHEN COLBERT",
                             style: pw.TextStyle(
                               fontSize: 20,
+                              font: pw.Font.helveticaBold(),
                               fontWeight: pw.FontWeight.bold,
                               color: PdfColors.white,
                             ),
@@ -84,6 +85,7 @@ class Resume5Screen extends StatelessWidget {
                             "CONTACT",
                             style: pw.TextStyle(
                               fontSize: 15,
+                              font: pw.Font.helveticaBold(),
                               fontWeight: pw.FontWeight.bold,
                               color: PdfColors.white,
                             ),
@@ -99,6 +101,7 @@ class Resume5Screen extends StatelessWidget {
                           pw.Text(
                             "SKILLS",
                             style: pw.TextStyle(
+                              font: pw.Font.helveticaBold(),
                               fontSize: 15,
                               fontWeight: pw.FontWeight.bold,
                               color: PdfColors.white,
@@ -116,6 +119,7 @@ class Resume5Screen extends StatelessWidget {
                           pw.Text(
                             "SOCIAL",
                             style: pw.TextStyle(
+                              font: pw.Font.helveticaBold(),
                               fontSize: 15,
                               fontWeight: pw.FontWeight.bold,
                               color: PdfColors.white,
@@ -158,29 +162,267 @@ class Resume5Screen extends StatelessWidget {
                       pw.Container(height: 2, color: PdfColors.blue300),
                       pw.SizedBox(height: 20),
                       sectionTitle("WORK EXPERIENCE"),
-                      timelineItem(
-                        "2019 - 2020",
-                        "Lorem ipsum dolor sit amet.",
-                      ),
-                      timelineItem(
-                        "2020 - 2021",
-                        "Lorem ipsum dolor sit amet.",
-                      ),
-                      timelineItem(
-                        "2021 - Present",
-                        "Lorem ipsum dolor sit amet.",
-                      ),
                       pw.SizedBox(height: 10),
 
+                      pw.Row(
+                        mainAxisAlignment: pw.MainAxisAlignment.start,
+                        crossAxisAlignment: pw.CrossAxisAlignment.start,
+
+                        children: [
+                          pw.Column(
+                            // crossAxisAlignment: pw.CrossAxisAlignment.start,
+                            mainAxisAlignment: pw.MainAxisAlignment.start,
+                            children: [
+                              pw.Container(
+                                height: 10,
+                                width: 10,
+                                decoration: pw.BoxDecoration(
+                                  shape: pw.BoxShape.circle,
+                                  color: PdfColors.blue300,
+                                ),
+                              ),
+                              pw.Container(
+                                height: 60,
+                                width: 2,
+                                color: PdfColors.blue300,
+                              ),
+                              pw.Container(
+                                height: 10,
+                                width: 10,
+                                decoration: pw.BoxDecoration(
+                                  shape: pw.BoxShape.circle,
+                                  color: PdfColors.blue300,
+                                ),
+                              ),
+                              pw.Container(
+                                height: 60,
+                                width: 2,
+                                color: PdfColors.blue300,
+                              ),
+                              pw.Container(
+                                height: 10,
+                                width: 10,
+                                decoration: pw.BoxDecoration(
+                                  shape: pw.BoxShape.circle,
+                                  color: PdfColors.blue300,
+                                ),
+                              ),
+                              pw.Container(
+                                height: 50,
+                                width: 2,
+                                color: PdfColors.blue300,
+                              ),
+                            ],
+                          ),
+
+                          pw.SizedBox(width: 10),
+
+                          pw.Column(
+                            crossAxisAlignment: pw.CrossAxisAlignment.start,
+                            mainAxisAlignment: pw.MainAxisAlignment.start,
+                            children: [
+                              pw.Text(
+                                "2010 - 2021 ",
+                                style: pw.TextStyle(
+                                  fontSize: 11,
+                                  color: PdfColors.black,
+                                ),
+                              ),
+                              pw.SizedBox(height: 6),
+                              pw.Text(
+                                "Lorem ipsum dolor sit amet.",
+                                style: pw.TextStyle(
+                                  fontSize: 13,
+                                  font: pw.Font.timesBold(),
+                                  color: PdfColors.black,
+                                ),
+                              ),
+                              pw.SizedBox(height: 4),
+                              pw.Text(
+                                "Lorem ipsum dolor sit amet consectetur adipisicing elit.\nNostrum, voluptatibus!",
+                                style: const pw.TextStyle(
+                                  fontSize: 10,
+                                  color: PdfColors.grey700,
+                                ),
+                              ),
+                              pw.SizedBox(height: 10),
+
+                              pw.Text(
+                                "2010 - 2021 ",
+                                style: pw.TextStyle(
+                                  fontSize: 11,
+                                  color: PdfColors.black,
+                                ),
+                              ),
+                              pw.SizedBox(height: 6),
+                              pw.Text(
+                                "Lorem ipsum dolor sit amet.",
+                                style: pw.TextStyle(
+                                  fontSize: 13,
+                                  font: pw.Font.timesBold(),
+                                  color: PdfColors.black,
+                                ),
+                              ),
+                              pw.SizedBox(height: 4),
+                              pw.Text(
+                                "Lorem ipsum dolor sit amet consectetur adipisicing elit.\nNostrum, voluptatibus!",
+                                style: const pw.TextStyle(
+                                  fontSize: 10,
+                                  color: PdfColors.grey700,
+                                ),
+                              ),
+                              pw.SizedBox(height: 10),
+
+                              pw.Text(
+                                "2010 - 2021 ",
+                                style: pw.TextStyle(
+                                  fontSize: 11,
+                                  color: PdfColors.black,
+                                ),
+                              ),
+                              pw.SizedBox(height: 6),
+                              pw.Text(
+                                "Lorem ipsum dolor sit amet.",
+                                style: pw.TextStyle(
+                                  fontSize: 13,
+                                  font: pw.Font.timesBold(),
+                                  color: PdfColors.black,
+                                ),
+                              ),
+                              pw.SizedBox(height: 4),
+                              pw.Text(
+                                "Lorem ipsum dolor sit amet consectetur adipisicing elit.\nNostrum, voluptatibus!",
+                                style: const pw.TextStyle(
+                                  fontSize: 10,
+                                  color: PdfColors.grey700,
+                                ),
+                              ),
+                            ],
+                          ),
+                          // ),
+                        ],
+                      ),
+
+                      pw.SizedBox(height: 20),
                       pw.Container(height: 2, color: PdfColors.blue300),
                       pw.SizedBox(height: 20),
                       sectionTitle("EDUCATION"),
-                      timelineItem(
-                        "2010 - 2021",
-                        "Web Designing (Texas University)",
-                      ),
-                      timelineItem("2000 - 2010", "Texas International School"),
                       pw.SizedBox(height: 10),
+
+                      pw.Row(
+                        mainAxisAlignment: pw.MainAxisAlignment.start,
+                        crossAxisAlignment: pw.CrossAxisAlignment.start,
+
+                        children: [
+                          pw.Column(
+                            // crossAxisAlignment: pw.CrossAxisAlignment.start,
+                            mainAxisAlignment: pw.MainAxisAlignment.start,
+                            children: [
+                              pw.Container(
+                                height: 10,
+                                width: 10,
+                                decoration: pw.BoxDecoration(
+                                  shape: pw.BoxShape.circle,
+                                  color: PdfColors.blue300,
+                                ),
+                              ),
+                              pw.Container(
+                                height: 60,
+                                width: 2,
+                                color: PdfColors.blue300,
+                              ),
+                              pw.Container(
+                                height: 10,
+                                width: 10,
+                                decoration: pw.BoxDecoration(
+                                  shape: pw.BoxShape.circle,
+                                  color: PdfColors.blue300,
+                                ),
+                              ),
+                              pw.Container(
+                                height: 50,
+                                width: 2,
+                                color: PdfColors.blue300,
+                              ),
+                              // pw.Container(
+                              //   height: 10,
+                              //   width: 10,
+                              //   decoration: pw.BoxDecoration(
+                              //     shape: pw.BoxShape.circle,
+                              //     color: PdfColors.blue300,
+                              //   ),
+                              // ),
+                              // pw.Container(
+                              //   height: 50,
+                              //   width: 2,
+                              //   color: PdfColors.blue300,
+                              // ),
+                            ],
+                          ),
+
+                          pw.SizedBox(width: 10),
+
+                          pw.Column(
+                            crossAxisAlignment: pw.CrossAxisAlignment.start,
+                            mainAxisAlignment: pw.MainAxisAlignment.start,
+                            children: [
+                              pw.Text(
+                                "2010 - 2021 ",
+                                style: pw.TextStyle(
+                                  fontSize: 11,
+                                  color: PdfColors.black,
+                                ),
+                              ),
+                              pw.SizedBox(height: 6),
+                              pw.Text(
+                                "Web Designing (Texas University)",
+                                style: pw.TextStyle(
+                                  fontSize: 13,
+                                  font: pw.Font.timesBold(),
+                                  color: PdfColors.black,
+                                ),
+                              ),
+                              pw.SizedBox(height: 4),
+                              pw.Text(
+                                "Lorem ipsum dolor sit amet consectetur adipisicing elit.\nNostrum, voluptatibus!",
+                                style: const pw.TextStyle(
+                                  fontSize: 10,
+                                  color: PdfColors.grey700,
+                                ),
+                              ),
+                              pw.SizedBox(height: 10),
+
+                              pw.Text(
+                                "2010 - 2021 ",
+                                style: pw.TextStyle(
+                                  fontSize: 11,
+                                  color: PdfColors.black,
+                                ),
+                              ),
+                              pw.SizedBox(height: 6),
+                              pw.Text(
+                                "Texas International School",
+                                style: pw.TextStyle(
+                                  fontSize: 13,
+                                  font: pw.Font.timesBold(),
+                                  color: PdfColors.black,
+                                ),
+                              ),
+                              pw.SizedBox(height: 4),
+                              pw.Text(
+                                "Lorem ipsum dolor sit amet consectetur adipisicing elit.\nNostrum, voluptatibus!",
+                                style: const pw.TextStyle(
+                                  fontSize: 10,
+                                  color: PdfColors.grey700,
+                                ),
+                              ),
+                            ],
+                          ),
+                          // ),
+                        ],
+                      ),
+
+                      pw.SizedBox(height: 20),
 
                       pw.Container(height: 2, color: PdfColors.blue300),
                       pw.SizedBox(height: 20),
@@ -228,6 +470,7 @@ class Resume5Screen extends StatelessWidget {
       text,
       style: pw.TextStyle(
         color: PdfColors.blue300,
+        font: pw.Font.helveticaBold(),
         fontWeight: pw.FontWeight.bold,
         fontSize: 16,
       ),
@@ -277,7 +520,7 @@ class Resume5Screen extends StatelessWidget {
             pw.SizedBox(height: 1),
             pw.Text(
               "Lorem ipsum dolor sit amet consectetur adipisicing elit.\n Nostrum, voluptatibus!",
-              style: const pw.TextStyle(fontSize: 9, color: PdfColors.grey600),
+              style: const pw.TextStyle(fontSize: 9, color: PdfColors.grey700),
             ),
           ],
         ),
@@ -332,7 +575,7 @@ class Resume5Screen extends StatelessWidget {
       ),
       child: pw.Text(
         text,
-        style: const pw.TextStyle(fontSize: 12, color: PdfColors.blue300),
+        style: const pw.TextStyle(fontSize: 12, color: PdfColors.blue400),
       ),
     );
   }

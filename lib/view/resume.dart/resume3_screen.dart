@@ -153,7 +153,7 @@ class _Resume3ScreenState extends State<Resume3Screen> {
           title,
           style: pw.TextStyle(fontSize: 12, fontWeight: pw.FontWeight.bold),
         ),
-        pw.SizedBox(height: 4),
+        pw.SizedBox(height: 5),
         ...bullets.map((b) => pw.Bullet(text: b)),
       ],
     );
